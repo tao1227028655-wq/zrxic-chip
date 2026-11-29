@@ -106,6 +106,35 @@ header{position:sticky;top:0;z-index:60;background:#fff;box-shadow:0 2px 14px rg
 .add:hover{background:var(--accent);color:#fff}
 .add.done{background:#eaf7ee;border-color:var(--ok);color:var(--ok)}
 
+
+/* product detail modal (LCSC-style) */
+.detail-mask{position:fixed;inset:0;background:rgba(16,32,52,.55);z-index:200;display:none;align-items:center;justify-content:center;padding:20px}
+.detail-mask.open{display:flex}
+.detail{background:#fff;border-radius:12px;width:min(1080px,96vw);max-height:92vh;overflow:hidden;box-shadow:0 24px 70px rgba(10,30,60,.3);display:flex;flex-direction:column}
+.detail-hd{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;border-bottom:1px solid var(--border);background:#f8fbff}
+.detail-hd h3{font-size:1.05rem;color:#16263d;font-weight:800}
+.detail-close{border:none;background:none;font-size:1.5rem;color:var(--text2);cursor:pointer;line-height:1}
+.detail-body{display:grid;grid-template-columns:1.1fr .9fr;gap:0;overflow:auto}
+.detail-left{padding:22px;border-right:1px solid var(--border)}
+.detail-right{padding:22px;background:#fcfdff}
+.detail-thumb{height:180px;background:#f4f9ff;border:1px solid #e6f0fb;border-radius:10px;display:grid;place-items:center;margin-bottom:18px}
+.detail-thumb svg{width:110px;height:110px}
+.param-t{width:100%;border-collapse:collapse;font-size:.88rem}
+.param-t td{padding:9px 12px;border-bottom:1px solid var(--border)}
+.param-t td:first-child{color:var(--text2);width:42%;background:#f8fafc}
+.param-t td:last-child{color:#16263d;font-weight:600}
+.d-brand{color:var(--accent);font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.5px}
+.d-mpn{font-size:1.5rem;font-weight:800;color:#16263d;margin:6px 0 14px;word-break:break-all}
+.d-price{font-size:1.7rem;color:var(--accent2);font-weight:800;margin:18px 0 4px}
+.d-note{font-size:.76rem;color:var(--text2)}
+.d-actions{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.d-pdf{margin-top:22px}
+.d-pdf h4{font-size:.9rem;color:#16263d;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.pdf-frame{width:100%;height:360px;border:1px solid var(--border);border-radius:8px;background:#f4f7fb}
+.pdf-fallback{font-size:.8rem;color:var(--text2);margin-top:8px}
+.detail-sec-t{font-size:.78rem;letter-spacing:1px;text-transform:uppercase;color:var(--text2);font-weight:700;margin-bottom:12px}
+@media(max-width:820px){.detail-body{grid-template-columns:1fr}.detail-left{border-right:none;border-bottom:1px solid var(--border)}}
+
 /* catalog */
 .layout{display:grid;grid-template-columns:225px 1fr;gap:24px;margin-top:26px}
 .side h3{font-size:.74rem;letter-spacing:1px;text-transform:uppercase;color:var(--text2);background:#fff;border:1px solid var(--border);border-bottom:none;padding:11px 12px 0;margin:16px 0 0;border-radius:9px 9px 0 0}
@@ -342,6 +371,28 @@ textarea:focus{border-color:var(--accent);background:#fff}
   <div class="fbot"><span>© 2026 Shenzhen Zhirui Xin Electronics Co., Ltd. — ZRXIC</span><span data-i="footNote">All prices are subject to inquiry and confirmation.</span></div>
 </div></footer>
 
+
+<div class="detail-mask" id="detailMask" onclick="if(event.target.id==='detailMask')closeDetail()">
+ <div class="detail">
+  <div class="detail-hd"><h3 id="dTitle">Part detail</h3><button class="detail-close" onclick="closeDetail()">×</button></div>
+  <div class="detail-body">
+   <div class="detail-left">
+    <div class="detail-thumb" id="dThumb"></div>
+    <div class="detail-sec-t" id="dSpecTitle">Specifications</div>
+    <table class="param-t" id="dParams"></table>
+    <div class="d-pdf" id="dPdfBox"><h4 id="dPdfTitle">Datasheet</h4><div id="dPdfContent"></div></div>
+   </div>
+   <div class="detail-right">
+    <div class="d-brand" id="dBrand"></div>
+    <div class="d-mpn" id="dMpn"></div>
+    <table class="param-t" id="dMeta"></table>
+    <div class="d-price" id="dPrice"></div><div class="d-note" id="dPriceNote"></div>
+    <div class="d-actions"><button class="btn btn-p" id="dAdd"></button></div>
+   </div>
+  </div>
+ </div>
+</div>
+
 <div class="drawer" id="drawer"><div class="panel">
   <button class="close" onclick="closeCart()">×</button>
   <h2 data-i="drawTitle">Your RFQ List</h2>
@@ -354,34 +405,34 @@ textarea:focus{border-color:var(--accent);background:#fff}
 <script>
 /* ---------- i18n ---------- */
 const PARTS=[
- ["Hitano","MFR025FTB-47R","Resistor"],
- ["KLS Electronic","KLS6-MF-1/4W-33R-F","Resistor"],
- ["Infineon","IKW40N120H3FKSA1","IGBT"],
- ["Vishay","VS-60EPU04-N3","Diode"],
- ["Yageo","SQP500JB-56R","Resistor"],
- ["TDK","CK45-B3FD222KYGNA","Capacitor"],
- ["Infineon","IRF640NPBF","MOSFET"],
- ["Diodes","ZTX653","Transistor"],
- ["Lite-on","LTV-817-A","Optocoupler"],
- ["-","49S 0.20T","Crystal"],
- ["-","OL7272LF","IC"],
- ["LS/LG","G7M-DR60A","Module"],
- ["DUCATI Energia","416.17.25","Module"],
- ["DUCATI Energia","416.15.25","Module"],
- ["Danfoss","071N0808","Module"],
- ["BRAHMA","TGRD71 18047053","Module"],
- ["MediaTek","MT8766V","IC"],
- ["IXYS","DAA200X1800NA","Diode"],
- ["MediaTek","MT9800GLPTCH","IC"],
- ["Espressif","ESP32-S3R8","MCU / WiFi"],
- ["Analog Devices","HMC8205BF10","IC"],
- ["Xilinx","SM-K26-XCL2GI-ED","FPGA Module"],
- ["Broadcom","BCM89830A0BWMLG","IC"],
- ["Skyworks","SI2400-KS","IC"],
- ["Panasonic","MA2C85600E","IC"],
- ["Analog Devices","AD7960BCPZ","ADC"],
- ["Microchip","PIC16F870-I/SP","MCU"],
- ["STMicroelectronics","STM32G441KBU6","MCU"]
+ ["Hitano","MFR025FTB-47R","Resistor","Axial","金属膜电阻 47Ω 1/4W ±1%","https://hitano.com.tw/?p=3322",""],
+ ["KLS Electronic","KLS6-MF-1/4W-33R-F","Resistor","Axial","金属膜电阻 33Ω 1/4W ±1%","",""],
+ ["Infineon","IKW40N120H3FKSA1","IGBT","TO-247-3","1200V 40A IGBT，带反并联二极管，Vce(sat) 2.05V，483W","https://www.infineon.com/part/IKW40N120H3",""],
+ ["Vishay","VS-60EPU04-N3","Diode","TO-247-2","快恢复二极管 400V 60A，Trr 85ns，Vf 1.05V@60A","https://www.vishay.com/doc?94022","C335784"],
+ ["Yageo","SQP500JB-56R","Resistor","Axial 22x9.5mm","水泥电阻 56Ω ±5% 5W，阻燃绕线","https://www.digikey.com/en/products/detail/yageo/SQP500JB-56R/18673","C1364737"],
+ ["TDK","CK45-B3FD222KYGNA","Capacitor","Disc D12.5mm P7.5mm","高压陶瓷电容 2.2nF(2200pF) ±10% 3kVDC，B 特性","https://product.tdk.com.cn/zh/search/capacitor/ceramic/lead-disc/info?part_no=CK45-B3FD222KYGNA",""],
+ ["Infineon","IRF640NPBF","MOSFET","TO-220","N 沟道 MOSFET 200V 18A，Rds(on) 150mΩ@10V，150W","https://www.infineon.com/assets/row/public/documents/24/49/infineon-irf640n-datasheet-en.pdf",""],
+ ["Diodes","ZTX653","Transistor","TO-92-3","NPN 中功率晶体管 100V 2A 1W，fT 175MHz","https://www.diodes.com/assets/Datasheets/ZTX652.pdf",""],
+ ["Lite-on","LTV-817-A","Optocoupler","DIP-4","单通道晶体管输出光耦，隔离 5000Vrms，CTR 80-160%，Vceo 35V","https://www.arrow.com/en/products/ltv-817-a/lite-on-technology.html",""],
+ ["-","49S 0.20T","Crystal","HC-49S","直插晶振，频率/负载参数以原厂规格书为准","",""],
+ ["-","OL7272LF","IC","-","集成电路，详细参数以原厂规格书为准","",""],
+ ["LS/LG","G7M-DR60A","Module","-","GLOFA-GM7 主控模块，36 点 DC 输入 / 24 点继电器输出，AC100-240V","https://www.ls-electric.com/upload/customer/download/229/gm7Mainunit_sheet.pdf",""],
+ ["DUCATI Energia","416.17.25","Module","-","燃烧控制器模块，参数以原厂规格书为准","",""],
+ ["DUCATI Energia","416.15.25","Module","-","燃烧控制器模块，参数以原厂规格书为准","",""],
+ ["Danfoss","071N0808","Module","-","燃烧器控制部件，参数以原厂规格书为准","",""],
+ ["BRAHMA","TGRD71 18047053","Module","-","TGRD71 系列燃烧控制器，参数以原厂规格书为准","",""],
+ ["MediaTek","MT8766V","IC","BGA","4G LTE Cat-4 IoT SoC，四核 Cortex-A53/A55 2GHz，14nm，FHD+@60Hz，WiFi5/BT5/GNSS","https://www.mediatek.com/iot/modem-based-iot/mt8766",""],
+ ["IXYS","DAA200X1800NA","Diode","SOT-227B","雪崩整流二极管模块(2 路独立) 1800V 100A×2，Vf 1.24V@100A","https://www.digikey.com/en/products/detail/ixys/DAA200X1800NA/11305008",""],
+ ["MediaTek","MT9800GLPTCH","IC","BGA","联发科集成电路，详细参数以原厂规格书为准","",""],
+ ["Espressif","ESP32-S3R8","MCU / WiFi","QFN-56 7x7mm","双核 LX7 240MHz，Wi-Fi + BLE5，8MB PSRAM，45 GPIO","https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf",""],
+ ["Analog Devices","HMC8205BF10","IC","LDCC-10","RF 功率放大器 3-6GHz，Psat 46dBm，增益 28dB，50V","https://www.analog.com/media/en/technical-documentation/data-sheets/hmc8205bf10.pdf",""],
+ ["Xilinx","SM-K26-XCL2GI-ED","FPGA Module","SOM 77x60mm","Kria K26 工业级 SOM，Zynq UltraScale+，4GB DDR4/16GB eMMC，-40~100℃","https://www.amd.com/en/products/system-on-modules/kria/k26/k26i-industrial.html",""],
+ ["Broadcom","BCM89830A0BWMLG","IC","BGA","单口车载以太网收发器(1000BASE-T1)","https://www.digikey.com/en/products/detail/broadcom-limited/BCM89830A0BWMLG/16677244",""],
+ ["Skyworks","SI2400-KS","IC","SOIC-16","ISOmodem 调制解调器 2.4kbps，3-5.25V，V.21/V.22/V.23（停产）","https://www.digikey.com/en/products/detail/skyworks-solutions-inc/SI2400-KS/680825",""],
+ ["Panasonic","MA2C85600E","IC","DO-34","通用/波段开关二极管 35V 100mA，Vf 1V@100mA（停产）","https://www.digikey.com/en/products/detail/panasonic-industry/MA2C85600E/822323",""],
+ ["Analog Devices","AD7960BCPZ","ADC","LFCSP-32 5x5mm","18 位 5MSPS SAR ADC，真差分 ±4.096V/±5V，SNR 99dB，LVDS 接口","https://www.analog.com/media/en/technical-documentation/data-sheets/AD7960.pdf",""],
+ ["Microchip","PIC16F870-I/SP","MCU","DIP-28","8 位 MCU 20MHz，3.5KB Flash/128B RAM，22 IO，5x10b ADC","https://ww1.microchip.com/downloads/en/DeviceDoc/41291G.pdf",""],
+ ["STMicroelectronics","STM32G441KBU6","MCU","UFQFPN-32 5x5mm","Cortex-M4 170MHz，128KB Flash/32KB SRAM，FPU/CORDIC/FMAC","https://www.st.com/en/microcontrollers-microprocessors/stm32g441kbu6.html",""]
 ];
 const CAT_EN=["Resistor","IGBT","Diode","Capacitor","MOSFET","Transistor","Optocoupler","Crystal","IC","Module","MCU / WiFi","FPGA Module","ADC","MCU"];
 const CAT_ICON={Resistor:"🔧",IGBT:"⚡",Diode:"⏚",Capacitor:"▮",MOSFET:"🔲",Transistor:"🔺",Optocoupler:"💡",Crystal:"💎",IC:"🧠",Module:"📦","MCU / WiFi":"📶","FPGA Module":"🖥️",ADC:"🎚️",MCU:"🧩"};
@@ -482,6 +533,13 @@ const I={
   mailSub:"Запрос цены — ZRXIC",mailHead:"Здравствуйте, ZRXIC,",mailBody:"Прошу рассчитать следующие артикулы:",mailTarget:"Целевое количество / страна:",mailRegard:"С уважением,"
  }
 };
+
+const DETAIL_I18N={
+ en:{spec:"Specifications",brand:"Brand",mpn:"Part Number",pkg:"Package",cat:"Category",datasheet:"Datasheet",datasheetNote:"Official datasheet / product page from the manufacturer. Right-click to save PDF.",noDs:"Datasheet available on request",add:"Add to RFQ",added:"Added",price:"Price",onReq:"On request",lcsc:"Ref. No."},
+ zh:{spec:"商品参数",brand:"品牌",mpn:"商品型号",pkg:"商品封装",cat:"商品目录",datasheet:"数据手册",datasheetNote:"原厂官方数据手册 / 产品页，右键可另存 PDF。",noDs:"数据手册可询价获取",add:"加入询价单",added:"已加入",price:"价格",onReq:"询价",lcsc:"商品编号"},
+ ru:{spec:"Характеристики",brand:"Бренд",mpn:"Артикул",pkg:"Корпус",cat:"Категория",datasheet:"Datasheet",datasheetNote:"Официальный datasheet производителя. Правый клик — сохранить PDF.",noDs:"Datasheet по запросу",add:"В запрос",added:"Добавлено",price:"Цена",onReq:"По запросу",lcsc:"№ позиции"}
+};
+function dt(k){return (DETAIL_I18N[lang]&&DETAIL_I18N[lang][k])||DETAIL_I18N.en[k]||k}
 const CAT_I18N={en:{},zh:{},ru:{}};
 CAT_EN.forEach(function(c,idx){CAT_I18N.en[c]=c});
 ["电阻","IGBT","二极管","电容","MOSFET","晶体管","光耦","晶振","IC","模块","MCU/WiFi","FPGA模块","ADC","MCU"].forEach(function(v,i){CAT_I18N.zh[CAT_EN[i]]=v});
@@ -532,7 +590,7 @@ function card(p,feat){
    '<div class="brand">'+(p[0]==='-'?'—':p[0])+'</div><div class="mpn">'+p[1]+'</div>'+
    '<span class="cat-tag">'+tc(p[2])+'</span>'+
    '<div class="price">'+t('priceOnReq')+'<small>'+t('quote24')+'</small></div>'+
-   '<button class="add '+(ini?'done':'')+'" onclick="addPart(this)" data-m="'+key.replace(/'/g,"\\'")+'">'+(ini?t('added'):'+ '+t('add'))+'</button></div>';
+   '<button class="add '+(ini?'done':'')+'" onclick="event.stopPropagation();addPart(this)" data-m="'+key.replace(/'/g,"\\'")+'">'+(ini?t('added'):'+ '+t('add'))+'</button></div>';
 }
 function render(){
   var list=filtered();
@@ -549,6 +607,39 @@ function renderBrands(){
   var bs=uniq(PARTS.map(function(p){return p[0]}).filter(function(b){return b!=='-'}));
   document.getElementById('brandWall').innerHTML=bs.map(function(b){return '<div class="brand-chip">'+b+'</div>'}).join('');
 }
+
+function openDetail(m){
+  var p=PARTS.find(function(x){return x[1]===m});if(!p)return;
+  document.getElementById('dTitle').textContent=p[1];
+  document.getElementById('dThumb').innerHTML=catIconSvg(p[2],CAT_ICON[p[2]]||'🧩');
+  document.getElementById('dSpecTitle').textContent=dt('spec');
+  document.getElementById('dParams').innerHTML='<tr><td>'+dt('brand')+'</td><td>'+(p[0]==='-'?'—':p[0])+'</td></tr>'+
+    '<tr><td>'+dt('cat')+'</td><td>'+tc(p[2])+'</td></tr>'+
+    '<tr><td>'+dt('pkg')+'</td><td>'+(p[3]||'—')+'</td></tr>'+
+    '<tr><td>'+dt('spec')+'</td><td>'+(p[4]||'—')+'</td></tr>'+
+    (p[6]?'<tr><td>'+dt('lcsc')+'</td><td>'+p[6]+'</td></tr>':'');
+  document.getElementById('dMeta').innerHTML='<tr><td>'+dt('brand')+'</td><td>'+(p[0]==='-'?'—':p[0])+'</td></tr>'+
+    '<tr><td>'+dt('cat')+'</td><td>'+tc(p[2])+'</td></tr>'+
+    '<tr><td>'+dt('pkg')+'</td><td>'+(p[3]||'—')+'</td></tr>';
+  document.getElementById('dBrand').textContent=p[0]==='-'?'—':p[0];
+  document.getElementById('dMpn').textContent=p[1];
+  document.getElementById('dPrice').textContent=dt('onReq');
+  document.getElementById('dPriceNote').textContent=t('quote24');
+  var btn=document.getElementById('dAdd');
+  btn.textContent=cart.has(p[1])?dt('added'):'+ '+dt('add');
+  btn.onclick=function(){cart.has(p[1])?cart.delete(p[1]):cart.add(p[1]);updateBadge();render();renderFeatured();openDetail(p[1])};
+  document.getElementById('dPdfTitle').textContent=dt('datasheet');
+  var box=document.getElementById('dPdfContent');
+  if(p[5]){
+    box.innerHTML='<iframe class="pdf-frame" src="'+p[5]+'" title="datasheet" loading="lazy"></iframe>'+
+      '<div class="pdf-fallback">'+dt('datasheetNote')+' <a href="'+p[5]+'" target="_blank" rel="noopener">↗ PDF</a></div>';
+  }else{
+    box.innerHTML='<div class="pdf-fallback">'+dt('noDs')+'</div>';
+  }
+  document.getElementById('detailMask').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeDetail(){document.getElementById('detailMask').classList.remove('open');document.body.style.overflow=''}
 function addPart(el){var m=el.dataset.m;cart.has(m)?cart.delete(m):cart.add(m);updateBadge();render();renderFeatured()}
 function updateBadge(){document.getElementById('badge').textContent=cart.size}
 function openCart(){
