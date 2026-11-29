@@ -93,7 +93,7 @@ header{position:sticky;top:0;z-index:60;background:#fff;box-shadow:0 2px 14px rg
 .prod-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
 
 /* product card */
-.card{background:#fff;border:1px solid var(--border);border-radius:10px;padding:16px;display:flex;flex-direction:column;min-height:216px;transition:.2s;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.card{background:#fff;border:1px solid var(--border);border-radius:10px;padding:16px;display:flex;flex-direction:column;min-height:216px;transition:.2s;position:relative;overflow:hidden;box-shadow:var(--shadow);cursor:pointer}
 .card:hover{border-color:var(--accent);transform:translateY(-3px);box-shadow:0 12px 28px rgba(20,50,90,.13)}
 .thumb{height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:#f4f9ff;border-radius:8px;border:1px solid #e6f0fb}
 .badge-new{position:absolute;top:10px;right:10px;font-size:.62rem;color:#fff;background:var(--accent2);padding:2px 8px;border-radius:20px;font-weight:700}
@@ -180,6 +180,34 @@ header{position:sticky;top:0;z-index:60;background:#fff;box-shadow:0 2px 14px rg
 .contact{background:linear-gradient(135deg,#eef5ff,#f8fbff);text-align:center}
 .contact .btn{margin-top:24px}
 
+
+/* brand strip (LCSC-style top banner, ZRXIC branding) */
+.brandstrip{background:linear-gradient(90deg,#eaf2ff 0%,#eef5ff 50%,#eaf2ff 100%);border-bottom:1px solid #dbe8fb;overflow:hidden}
+.brandstrip .wrap{display:flex;align-items:center;gap:14px;height:38px}
+.bs-lead{font-weight:800;color:#1b4f9c;font-size:.86rem;white-space:nowrap;letter-spacing:.3px}
+.bs-lead em{font-style:normal;color:var(--orange)}
+.bs-btn{background:var(--accent);color:#fff;border-radius:20px;padding:5px 14px;font-size:.76rem;font-weight:700;white-space:nowrap;cursor:pointer;text-decoration:none;box-shadow:0 2px 8px rgba(22,104,220,.2)}
+.bs-btn:hover{background:#0f57bd;color:#fff}
+.bs-marquee{flex:1;overflow:hidden;position:relative;height:100%;display:flex;align-items:center;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.bs-track{display:flex;gap:34px;white-space:nowrap;animation:bsScroll 34s linear infinite}
+.bs-marquee:hover .bs-track{animation-play-state:paused}
+.bs-track span{font-size:.82rem;font-weight:700;color:#3c5b86;letter-spacing:.3px}
+@keyframes bsScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* floating side toolbar (LCSC-style, ZRXIC actions) */
+.floatbar{position:fixed;right:14px;top:50%;transform:translateY(-50%);z-index:70;display:flex;flex-direction:column;gap:1px;background:#fff;border:1px solid var(--border);border-radius:12px;box-shadow:0 6px 24px rgba(20,50,90,.14);overflow:hidden;transition:transform .25s}
+.floatbar.collapsed{transform:translateY(-50%) translateX(calc(100% + 16px))}
+.fb-item{width:58px;min-height:60px;border:none;background:#fff;color:var(--text2);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;cursor:pointer;font-size:.68rem;line-height:1.15;padding:8px 2px;transition:.18s;border-bottom:1px solid #f0f3f8}
+.fb-item:last-child{border-bottom:none}
+.fb-item:hover{background:#eef5ff;color:var(--accent)}
+.fb-item svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.fb-toggle{width:58px;min-height:38px;border:none;background:var(--accent);color:#fff;cursor:pointer;font-size:.68rem;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.fb-toggle:hover{background:#0f57bd}
+.floatbar.collapsed .fb-main{display:none}
+.fb-handle{display:none;width:40px;min-height:96px;background:var(--accent);color:#fff;border:none;cursor:pointer;writing-mode:vertical-rl;letter-spacing:3px;font-size:.72rem;border-radius:10px 0 0 10px;align-items:center;justify-content:center}
+.floatbar.collapsed .fb-handle{display:flex}
+@media(max-width:900px){.floatbar{right:6px}.fb-item{width:50px;min-height:54px}.brandstrip .bs-marquee{display:none}}
+
 /* footer */
 footer{border-top:1px solid var(--border);background:#fff;padding:40px 0 22px}
 .foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;margin-bottom:28px}
@@ -231,6 +259,13 @@ textarea:focus{border-color:var(--accent);background:#fff}
     <span data-i="langLabel">Language</span>
     <button data-lang="zh">中文</button><button data-lang="en" class="on">EN</button><button data-lang="ru">RU</button>
   </div>
+</div></div>
+
+
+<div class="brandstrip"><div class="wrap">
+  <span class="bs-lead" data-i-html="bsLead">ZRXIC <em>Original picks</em> · fast quotes</span>
+  <a href="#catalog" class="bs-btn" data-i="bsBtn">Select parts →</a>
+  <div class="bs-marquee"><div class="bs-track" id="bsTrack"></div></div>
 </div></div>
 
 <header>
@@ -372,6 +407,20 @@ textarea:focus{border-color:var(--accent);background:#fff}
 </div></footer>
 
 
+
+<div class="floatbar" id="floatbar">
+  <div class="fb-main">
+    <button class="fb-item" onclick="fbQuote()" title="RFQ"><svg viewBox="0 0 24 24"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg><span data-i="fbQuote">Quote</span></button>
+    <button class="fb-item" onclick="fbService()" title="Service"><svg viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="2" y="14" width="4" height="7" rx="1"/><rect x="18" y="14" width="4" height="7" rx="1"/></svg><span data-i="fbService">Service</span></button>
+    <button class="fb-item" onclick="location.href='#brands'" title="Brands"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg><span data-i="fbBrands">Brands</span></button>
+    <button class="fb-item" onclick="fbMobile()" title="Mobile"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><span data-i="fbMobile">Mobile</span></button>
+    <button class="fb-item" onclick="fbFeedback()" title="Feedback"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span data-i="fbFeedback">Feedback</span></button>
+    <button class="fb-toggle" onclick="document.getElementById('floatbar').classList.add('collapsed')" data-i="fbCollapse">Collapse ▲</button>
+  </div>
+  <button class="fb-handle" onclick="document.getElementById('floatbar').classList.remove('collapsed')" data-i="fbExpand">Open</button>
+  <button class="fb-item" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Top" style="border-top:1px solid var(--border)"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg><span data-i="fbTop">Top</span></button>
+</div>
+
 <div class="detail-mask" id="detailMask" onclick="if(event.target.id==='detailMask')closeDetail()">
  <div class="detail">
   <div class="detail-hd"><h3 id="dTitle">Part detail</h3><button class="detail-close" onclick="closeDetail()">×</button></div>
@@ -433,13 +482,74 @@ const PARTS=[
  ["Analog Devices","AD7960BCPZ","ADC","LFCSP-32 5x5mm","18 位 5MSPS SAR ADC，真差分 ±4.096V/±5V，SNR 99dB，LVDS 接口","https://www.analog.com/media/en/technical-documentation/data-sheets/AD7960.pdf",""],
  ["Microchip","PIC16F870-I/SP","MCU","DIP-28","8 位 MCU 20MHz，3.5KB Flash/128B RAM，22 IO，5x10b ADC","https://ww1.microchip.com/downloads/en/DeviceDoc/41291G.pdf",""],
  ["STMicroelectronics","STM32G441KBU6","MCU","UFQFPN-32 5x5mm","Cortex-M4 170MHz，128KB Flash/32KB SRAM，FPU/CORDIC/FMAC","https://www.st.com/en/microcontrollers-microprocessors/stm32g441kbu6.html",""]
+
+ ["R+O","SR560","Diode","DO-201AD","肖特基二极管 · DO-201AD · 立创编号 C47345501","","C47345501"]
+ ["R+O","SR340","Diode","DO-201AD","肖特基二极管 · DO-201AD · 立创编号 C47345506","","C47345506"]
+ ["R+O","1N5822","Diode","DO-201AD","肖特基二极管 · DO-201AD · 立创编号 C47345510","","C47345510"]
+ ["R+O","SR3200","Diode","DO-201AD","肖特基二极管 · DO-201AD · 立创编号 C47345512","","C47345512"]
+ ["Analog Devices","AD7192BRUZ-REEL","ADC","TSSOP-24","模数转换芯片ADC · TSSOP-24 · 立创编号 C392902","","C392902"]
+ ["Analog Devices","AD7124-4BRUZ-RL7","ADC","TSSOP-24","模数转换芯片ADC · TSSOP-24 · 立创编号 C462194","","C462194"]
+ ["IDCHIP","AD24C02","IC","SOT-23-5","EEPROM · SOT-23-5 · 立创编号 C5125083","","C5125083"]
+ ["Analog Devices","AD8605ARTZ-REEL7","IC","SOT-23-5","精密运放 · SOT-23-5 · 立创编号 C9641","","C9641"]
+ ["Analog Devices","AD7689BCPZRL7","ADC","LFCSP-20(4x4)","模数转换芯片ADC · LFCSP-20(4x4) · 立创编号 C706705","","C706705"]
+ ["Analog Devices","AD623ARZ-R7","IC","SOIC-8","仪表放大器 · SOIC-8 · 立创编号 C9676","","C9676"]
+ ["Analog Devices","AD7190BRUZ-REEL","ADC","TSSOP-24","模拟前端(AFE) · TSSOP-24 · 立创编号 C19566","","C19566"]
+ ["Analog Devices","AD8628ARTZ-REEL7","IC","SOT-23-5","精密运放 · SOT-23-5 · 立创编号 C29309","","C29309"]
+ ["Analog Devices","AD7606BSTZ","ADC","LQFP-64(10x10)","ADC/DAC-专用型 · LQFP-64(10x10) · 立创编号 C398827","","C398827"]
+ ["Analog Devices","AD7124-8BCPZ-RL7","ADC","LFCSP-32(5x5)","模数转换芯片ADC · LFCSP-32(5x5) · 立创编号 C578388","","C578388"]
+ ["Analog Devices","AD8066ARZ-R7","IC","SOIC-8","FET输入运放 · SOIC-8 · 立创编号 C9647","","C9647"]
+ ["Analog Devices","AD8310ARMZ-REEL7","IC","MSOP-8","特殊功能放大器 · MSOP-8 · 立创编号 C42711","","C42711"]
+ ["Analog Devices","AD5791BRUZ","ADC","TSSOP-20","数模转换芯片DAC · TSSOP-20 · 立创编号 C578299","","C578299"]
+ ["Analog Devices","AD620ARZ-REEL","IC","SOIC-8","仪表放大器 · SOIC-8 · 立创编号 C253558","","C253558"]
+ ["Analog Devices","AD7792BRUZ-REEL","ADC","TSSOP-16","模数转换芯片ADC · TSSOP-16 · 立创编号 C27992","","C27992"]
+ ["Analog Devices","AD8421ARZ-R7","IC","SOIC-8","仪表放大器 · SOIC-8 · 立创编号 C392903","","C392903"]
+ ["Analog Devices","AD7616BSTZ","ADC","LQFP-80(14x14)","模数转换芯片ADC · LQFP-80(14x14) · 立创编号 C90062","","C90062"]
+ ["Analog Devices","AD7799BRUZ-REEL","ADC","TSSOP-16","模数转换芯片ADC · TSSOP-16 · 立创编号 C9670","","C9670"]
+ ["Analog Devices","AD8603AUJZ-REEL7","IC","TSOT-23-5","精密运放 · TSOT-23-5 · 立创编号 C14937","","C14937"]
+ ["Analog Devices","AD7606BSTZ-RL","ADC","LQFP-64(10x10)","ADC/DAC-专用型 · LQFP-64(10x10) · 立创编号 C16725","","C16725"]
+ ["Analog Devices","AD8253ARMZ-R7","IC","MSOP-10","仪表放大器 · MSOP-10 · 立创编号 C33836","","C33836"]
+ ["Analog Devices","AD7682BCPZRL7","ADC","LFCSP-20(4x4)","模数转换芯片ADC · LFCSP-20(4x4) · 立创编号 C408274","","C408274"]
+ ["Analog Devices","AD7606BBSTZ","ADC","LQFP-64(10x10)","ADC/DAC-专用型 · LQFP-64(10x10) · 立创编号 C443885","","C443885"]
+ ["Analog Devices","AD8616ARMZ-REEL","IC","MSOP-8","精密运放 · MSOP-8 · 立创编号 C495278","","C495278"]
+ ["Analog Devices","AD7124-8BCPZ","ADC","LFCSP-32(5x5)","模数转换芯片ADC · LFCSP-32(5x5) · 立创编号 C97314","","C97314"]
+ ["Analog Devices","AD8221ARZ-R7","IC","SOIC-8","仪表放大器 · SOIC-8 · 立创编号 C13342","","C13342"]
+ ["STMicroelectronics","STM32F103C8T6","MCU","LQFP-48(7x7)","单片机(MCU/MPU/SOC) · LQFP-48(7x7) · 立创编号 C8734","","C8734"]
+ ["STMicroelectronics","STM32F030F4P6TR","MCU","TSSOP-20","单片机(MCU/MPU/SOC) · TSSOP-20 · 立创编号 C89040","","C89040"]
+ ["STMicroelectronics","STM32F030C8T6","MCU","LQFP-48(7x7)","单片机(MCU/MPU/SOC) · LQFP-48(7x7) · 立创编号 C23922","","C23922"]
+ ["STMicroelectronics","STM32F407VET6","MCU","LQFP-100(14x14)","单片机(MCU/MPU/SOC) · LQFP-100(14x14) · 立创编号 C28730","","C28730"]
+ ["STMicroelectronics","STM32F103CBT6","MCU","LQFP-48(7x7)","单片机(MCU/MPU/SOC) · LQFP-48(7x7) · 立创编号 C8304","","C8304"]
+ ["STMicroelectronics","STM32F103RCT6","MCU","LQFP-64(10x10)","单片机(MCU/MPU/SOC) · LQFP-64(10x10) · 立创编号 C8323","","C8323"]
+ ["STMicroelectronics","STM32G031G8U6","MCU","UFQFPN-28(4x4)","单片机(MCU/MPU/SOC) · UFQFPN-28(4x4) · 立创编号 C432211","","C432211"]
+ ["STMicroelectronics","STM32F030K6T6","MCU","LQFP-32(7x7)","单片机(MCU/MPU/SOC) · LQFP-32(7x7) · 立创编号 C46830","","C46830"]
+ ["STMicroelectronics","STM32G030C8T6","MCU","LQFP-48(7x7)","单片机(MCU/MPU/SOC) · LQFP-48(7x7) · 立创编号 C529329","","C529329"]
+ ["STMicroelectronics","STM32G070CBT6","MCU","LQFP-48(7x7)","单片机(MCU/MPU/SOC) · LQFP-48(7x7) · 立创编号 C529338","","C529338"]
+ ["STMicroelectronics","STM32F103RET6","MCU","LQFP-64(10x10)","单片机(MCU/MPU/SOC) · LQFP-64(10x10) · 立创编号 C8322","","C8322"]
+ ["STMicroelectronics","STM32L051C8T6","MCU","LQFP-48(7x7)","单片机(MCU/MPU/SOC) · LQFP-48(7x7) · 立创编号 C110878","","C110878"]
+ ["STMicroelectronics","STM32F407VGT6","MCU","LQFP-100(14x14)","单片机(MCU/MPU/SOC) · LQFP-100(14x14) · 立创编号 C12345","","C12345"]
+ ["STMicroelectronics","STM32G030K8T6","MCU","LQFP-32(7x7)","单片机(MCU/MPU/SOC) · LQFP-32(7x7) · 立创编号 C431631","","C431631"]
+ ["STMicroelectronics","STM32G070RBT6","MCU","LQFP-64(10x10)","单片机(MCU/MPU/SOC) · LQFP-64(10x10) · 立创编号 C529340","","C529340"]
+ ["STMicroelectronics","STM32G431CBT6","MCU","LQFP-48(7x7)","单片机(MCU/MPU/SOC) · LQFP-48(7x7) · 立创编号 C529355","","C529355"]
+ ["STMicroelectronics","STM32F103VET6","MCU","LQFP-100(14x14)","单片机(MCU/MPU/SOC) · LQFP-100(14x14) · 立创编号 C8308","","C8308"]
+ ["STMicroelectronics","STM32F103VCT6","MCU","LQFP-100(14x14)","单片机(MCU/MPU/SOC) · LQFP-100(14x14) · 立创编号 C8313","","C8313"]
+ ["STMicroelectronics","STM32F103RBT6","MCU","LQFP-64(10x10)","单片机(MCU/MPU/SOC) · LQFP-64(10x10) · 立创编号 C8735","","C8735"]
+ ["STMicroelectronics","STM32F405RGT6","MCU","LQFP-64(10x10)","单片机(MCU/MPU/SOC) · LQFP-64(10x10) · 立创编号 C15742","","C15742"]
+ ["STMicroelectronics","STM32F407ZGT6","MCU","LQFP-144(20x20)","单片机(MCU/MPU/SOC) · LQFP-144(20x20) · 立创编号 C19156","","C19156"]
+ ["STMicroelectronics","STM32F407ZET6","MCU","LQFP-144(20x20)","单片机(MCU/MPU/SOC) · LQFP-144(20x20) · 立创编号 C36869","","C36869"]
+ ["STMicroelectronics","STM32G431CBU6","MCU","UFQFPN-48(7x7)","单片机(MCU/MPU/SOC) · UFQFPN-48(7x7) · 立创编号 C529356","","C529356"]
+ ["STMicroelectronics","STM32F030CCT6","MCU","LQFP-48(7x7)","单片机(MCU/MPU/SOC) · LQFP-48(7x7) · 立创编号 C81787","","C81787"]
+ ["STMicroelectronics","STM32L151C8T6A","MCU","LQFP-48(7x7)","单片机(MCU/MPU/SOC) · LQFP-48(7x7) · 立创编号 C95578","","C95578"]
+ ["STMicroelectronics","STM32F303CBT6","MCU","LQFP-48(7x7)","单片机(MCU/MPU/SOC) · LQFP-48(7x7) · 立创编号 C108516","","C108516"]
+ ["STMicroelectronics","STM32H750VBT6","MCU","LQFP-100(14x14)","单片机(MCU/MPU/SOC) · LQFP-100(14x14) · 立创编号 C404010","","C404010"]
+ ["STMicroelectronics","STM32G431RBT6","MCU","LQFP-64(10x10)","单片机(MCU/MPU/SOC) · LQFP-64(10x10) · 立创编号 C431633","","C431633"]
+ ["STMicroelectronics","STM32F107VCT6","MCU","LQFP-100(14x14)","单片机(MCU/MPU/SOC) · LQFP-100(14x14) · 立创编号 C8315","","C8315"]
+ ["STMicroelectronics","STM32F105RCT6","MCU","LQFP-64(10x10)","单片机(MCU/MPU/SOC) · LQFP-64(10x10) · 立创编号 C8345","","C8345"]
 ];
 const CAT_EN=["Resistor","IGBT","Diode","Capacitor","MOSFET","Transistor","Optocoupler","Crystal","IC","Module","MCU / WiFi","FPGA Module","ADC","MCU"];
 const CAT_ICON={Resistor:"🔧",IGBT:"⚡",Diode:"⏚",Capacitor:"▮",MOSFET:"🔲",Transistor:"🔺",Optocoupler:"💡",Crystal:"💎",IC:"🧠",Module:"📦","MCU / WiFi":"📶","FPGA Module":"🖥️",ADC:"🎚️",MCU:"🧩"};
 const CAT_DESC_EN={Resistor:"Fixed & SMD resistors",IGBT:"Insulated gate bipolar transistors",Diode:"Rectifier & power diodes",Capacitor:"Ceramic, electrolytic & film",MOSFET:"Power MOSFETs",Transistor:"Bipolar & small-signal",Optocoupler:"Optocouplers & isolators",Crystal:"Crystals & oscillators",IC:"Integrated circuits",Module:"Power & control modules","MCU / WiFi":"Wireless microcontrollers","FPGA Module":"FPGA boards & modules",ADC:"Analog-to-digital converters",MCU:"Microcontrollers"};
 
 const I={
- en:{
+ en:{ bsLead:"ZRXIC <em>Original picks</em> · fast quotes",bsBtn:"Select parts →",fbQuote:"Quote",fbService:"Service",fbBrands:"Brands",fbMobile:"Mobile",fbFeedback:"Feedback",fbCollapse:"Collapse ▲",fbExpand:"Open",fbTop:"Top",
   topSlogan:"Original components · Shenzhen & Hong Kong · Worldwide delivery", langLabel:"Language", logoSub:"ELECTRONIC COMPONENTS", rfqList:"RFQ List",
   navHome:"Home",navFeatured:"Featured",navCatalog:"All Parts",navCategories:"Categories",navBrands:"Brands",navWhy:"Why Us",navAbout:"About",navContact:"Contact",
   heroEyebrow:"AUTHORIZED INDEPENDENT DISTRIBUTOR",heroTitle:"Original components.<br><span class=\"g\">One quick inquiry.</span>",
@@ -470,7 +580,7 @@ const I={
   drawTitle:"Your RFQ List",drawSub:"Add part numbers, then send them to us for a quote.",drawNote:"Paste your target quantity, target price or full BOM here.",drawSend:"Send inquiry to ZRXIC",
   mailSub:"RFQ — ZRXIC Store",mailHead:"Hello ZRXIC,",mailBody:"Please quote the following part numbers:",mailTarget:"Target quantity / destination:",mailRegard:"Best regards,"
  },
- zh:{
+ zh:{ bsLead:"ZRXIC <em>原厂精选</em> · 快速报价",bsBtn:"立即选料 →",fbQuote:"询价",fbService:"客服",fbBrands:"芯媒体",fbMobile:"手机看",fbFeedback:"反馈",fbCollapse:"收起 ▲",fbExpand:"展开",fbTop:"顶部",
   topSlogan:"原装元器件 · 深圳&香港 · 全球发货",langLabel:"语言",logoSub:"电子元器件",rfqList:"询价清单",
   navHome:"首页",navFeatured:"热门型号",navCatalog:"全部型号",navCategories:"产品分类",navBrands:"品牌",navWhy:"选择我们",navAbout:"关于我们",navContact:"联系我们",
   heroEyebrow:"独立授权分销商",heroTitle:"原装元器件。<br><span class=\"g\">一次快速询价。</span>",
@@ -501,7 +611,7 @@ const I={
   drawTitle:"您的询价清单",drawSub:"添加型号后发送给我们获取报价。",drawNote:"在此粘贴目标数量、目标价或完整 BOM。",drawSend:"发送询价至 ZRXIC",
   mailSub:"询价 — ZRXIC",mailHead:"您好 ZRXIC，",mailBody:"请报以下型号的价格：",mailTarget:"目标数量 / 目的地：",mailRegard:"此致"
  },
- ru:{
+ ru:{ bsLead:"ZRXIC <em>Оригинальные подборки</em> · быстрый котиров",bsBtn:"Выбрать позиции →",fbQuote:"Запрос",fbService:"Поддержка",fbBrands:"Бренды",fbMobile:"Мобильная",fbFeedback:"Отзыв",fbCollapse:"Свернуть ▲",fbExpand:"Открыть",fbTop:"Наверх",
   topSlogan:"Оригинальные компоненты · Шэньчжэнь и Гонконг · Доставка по миру",langLabel:"Язык",logoSub:"ЭЛЕКТРОННЫЕ КОМПОНЕНТЫ",rfqList:"Запрос цены",
   navHome:"Главная",navFeatured:"Популярное",navCatalog:"Все позиции",navCategories:"Категории",navBrands:"Бренды",navWhy:"Почему мы",navAbout:"О нас",navContact:"Контакты",
   heroEyebrow:"НЕЗАВИСИМЫЙ АВТОРИЗОВАННЫЙ ДИСТРИБЬЮТОР",heroTitle:"Оригинальные компоненты.<br><span class=\"g\">Один быстрый запрос.</span>",
@@ -585,7 +695,7 @@ function filtered(){
 }
 function card(p,feat){
   var key=p[1],ini=cart.has(key);
-  return '<div class="card">'+(feat?'<span class="badge-new">★</span>':'')+
+  return '<div class="card" onclick="openDetail(\''+key.replace(/'/g,"\\'")+'\')">'+(feat?'<span class="badge-new">★</span>':'')+
    '<div class="thumb">'+catIconSvg()+'</div>'+
    '<div class="brand">'+(p[0]==='-'?'—':p[0])+'</div><div class="mpn">'+p[1]+'</div>'+
    '<span class="cat-tag">'+tc(p[2])+'</span>'+
@@ -658,6 +768,18 @@ function sendRFQ(){
 }
 document.getElementById('q').addEventListener('input',render);
 document.getElementById('drawer').addEventListener('click',function(e){if(e.target.id==='drawer')closeCart()});
+
+// brand marquee (objective brand names, no LCSC logo/assets)
+(function(){
+var bs=uniq(PARTS.map(function(p){return p[0]}).filter(function(b){return b&&b!=='-'}));
+var shown=bs.slice(0,18);var html=shown.concat(shown).map(function(b){return '<span>'+b+'</span>'}).join('');
+document.getElementById('bsTrack').innerHTML=html;
+})();
+function fbQuote(){openCart()}
+function fbService(){location.href='#contact'}
+function fbFeedback(){window.location.href='mailto:zhouguitao@zrxic-chip.com?subject='+encodeURIComponent(t('mailSub'))+'&body='+encodeURIComponent(t('mailHead'))}
+function fbMobile(){window.open('https://www.zrxic-chip.com/?lang='+lang,'_blank')}
+
 try{var urlLng=new URLSearchParams(location.search).get('lang');var sv=localStorage.getItem('zrxic_lang');if(urlLng&&I[urlLng])lang=urlLng;else if(sv&&I[sv])lang=sv}catch(e){}
 applyLang();updateBadge();
 </script>
