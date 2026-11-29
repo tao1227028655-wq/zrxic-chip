@@ -1,65 +1,574 @@
 <!DOCTYPE html>
-<html lang="mul">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="google-site-verification" content="cMliF3zd5xQvodDG0g-CXjH3_JHeuXgTm5nM3yaI5bw" />
-    <meta name="robots" content="index, follow">
-    <title>Zhirui Xin Electronics | ZRXI CHIP | Electronic Components Shenzhen</title>
-    <meta name="description" content="Shenzhen Zhirui Xin Electronics - Direct supply of ICs, transistors, capacitors, connectors from Shenzhen & Hong Kong. Free BOM quotation in 24h.">
-    <link rel="canonical" href="https://www.zrxic-chip.com/">
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; background: linear-gradient(135deg, #060f1e 0%, #0f2744 40%, #1a3f6b 100%); color: #fff; min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; }
-        .box { max-width: 700px; padding: 40px 24px; }
-        .logo { font-size: 2.2rem; font-weight: 800; margin-bottom: 8px; }
-        .logo span { color: #e6751a; }
-        .tagline { color: #8ab4d6; font-size: 1.1rem; margin-bottom: 40px; }
-        .langs { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; }
-        .lang-card { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 10px; padding: 28px 36px; text-decoration: none; color: #fff; transition: .25s; min-width: 150px; }
-        .lang-card:hover { background: rgba(255,255,255,.12); border-color: #e6751a; transform: translateY(-2px); }
-        .lang-card .flag { font-size: 2.6rem; margin-bottom: 10px; }
-        .lang-card .name { font-size: 1.2rem; font-weight: 700; }
-        .lang-card .sub { font-size: .8rem; color: #8ab4d6; margin-top: 4px; }
-        .cta { margin-top: 50px; }
-        .cta a { color: #8ab4d6; text-decoration: none; font-size: .9rem; }
-        .cta a:hover { color: #e6751a; }
-    </style>
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>ZRXIC — Electronic Components Suppliers | Original ICs, RFQ in 24h</title>
+<meta name="description" content="ZRXIC (Shenzhen Zhirui Xin Electronics) — original electronic components distributor. ICs, MCU, memory, passives, power, connectors. Search by part number, send BOM, get a quote in 24h. Delivery to Russia & CIS in 7-14 days.">
+<meta name="keywords" content="electronic components, IC distributor, Shenzhen components supplier, BOM quote, original chips, радиокомпоненты, электронные компоненты оптом">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="canonical" href="https://www.zrxic-chip.com/">
+<style>
+:root{--bg:#f4f7fb;--bg2:#fff;--panel:#fff;--panel2:#f8fafc;--accent:#1668dc;--accent2:#ff4d4f;--orange:#ff7a1a;--text:#2b3a4d;--text2:#7c8a9d;--border:#e4eaf2;--ok:#16a34a;--shadow:0 2px 12px rgba(20,50,90,.06)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;color:var(--text);background:var(--bg);line-height:1.6;overflow-x:hidden}
+a{color:var(--accent);text-decoration:none}
+.wrap{max-width:1280px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:6px;padding:11px 24px;font-weight:600;font-size:.92rem;cursor:pointer;border:none;transition:.2s;text-decoration:none}
+.btn-p{background:var(--accent);color:#fff;box-shadow:0 3px 10px rgba(22,104,220,.22)}
+.btn-p:hover{background:#0f57bd;transform:translateY(-1px)}
+.btn-o{border:1px solid var(--accent);color:var(--accent);background:#fff}
+.btn-o:hover{background:#eef5ff}
+.sec{padding:64px 0}
+.eyebrow{color:var(--accent);font-size:.78rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:8px}
+h2.sec-t{font-size:2rem;color:#16263d;font-weight:800;line-height:1.2;margin-bottom:10px}
+.sec-sub{color:var(--text2);max-width:640px;font-size:.98rem}
+.center{text-align:center}.center .sec-sub{margin:0 auto}
+
+/* top bar */
+.topbar{background:#eef2f7;border-bottom:1px solid var(--border);font-size:.78rem;color:var(--text2)}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;height:32px}
+.topbar a{color:var(--text2)}
+.langs{display:flex;gap:5px;align-items:center}
+.langs button{background:none;border:none;color:var(--text2);cursor:pointer;font-size:.78rem;padding:2px 8px;border-radius:4px}
+.langs button:hover{color:var(--accent)}
+.langs button.on{color:#fff;background:var(--accent)}
+
+/* header */
+header{position:sticky;top:0;z-index:60;background:#fff;box-shadow:0 2px 14px rgba(20,50,90,.08)}
+.hbar{display:flex;align-items:center;gap:22px;height:72px}
+.logo{font-size:1.5rem;font-weight:800;color:var(--accent);white-space:nowrap;letter-spacing:-.5px}
+.logo span{color:var(--orange)}
+.logo small{display:block;font-size:.58rem;font-weight:600;color:var(--text2);letter-spacing:1.2px;line-height:1}
+.search{flex:1;position:relative;max-width:520px;margin-left:auto}
+.search input{width:100%;background:#f5f8fc;border:1px solid var(--border);border-radius:8px;color:var(--text);padding:12px 18px 12px 42px;font-size:.95rem;outline:none;transition:.2s}
+.search input:focus{border-color:var(--accent);background:#fff;box-shadow:0 0 0 3px rgba(22,104,220,.08)}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);opacity:.55;stroke:var(--accent)}
+.hact{display:flex;align-items:center;gap:10px}
+.cartbtn{position:relative;border:1px solid var(--accent);background:#fff;color:var(--accent);border-radius:8px;padding:10px 14px;cursor:pointer;font-size:.88rem;white-space:nowrap;display:flex;align-items:center;gap:8px;font-weight:600}
+.cartbtn:hover{background:#eef5ff}
+.badge{background:var(--accent2);color:#fff;border-radius:50%;font-size:.68rem;min-width:20px;height:20px;display:grid;place-items:center;padding:0 5px;font-weight:700}
+.nav{display:flex;gap:2px;height:44px;align-items:center;border-top:1px solid var(--border);overflow-x:auto}
+.nav a{color:var(--text);font-size:.88rem;padding:6px 14px;border-radius:6px;transition:.2s;white-space:nowrap}
+.nav a:hover{color:var(--accent);background:#eef5ff}
+
+/* hero */
+.hero{position:relative;padding:70px 0 56px;overflow:hidden;background:linear-gradient(135deg,#eaf4ff 0%,#f5faff 55%,#fff 100%)}
+.hero:after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(22,104,220,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(22,104,220,.04) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,rgba(0,0,0,.5),transparent 85%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}
+.hero h1{font-size:2.8rem;color:#16263d;font-weight:800;line-height:1.15;letter-spacing:-1px;margin-bottom:18px}
+.hero h1 .g{background:linear-gradient(135deg,#1668dc,#00a0e9,#ff7a1a);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero .lead{font-size:1.05rem;color:#4a5b70;max-width:600px;margin-bottom:26px}
+.hero .actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+.trust{display:flex;gap:24px;flex-wrap:wrap}
+.trust div{display:flex;align-items:center;gap:7px;font-size:.85rem;color:#5a6b80}
+.hero-card{background:#fff;border:1px solid var(--border);border-radius:14px;padding:24px;box-shadow:0 14px 40px rgba(20,50,90,.12)}
+.hero-card h3{color:#16263d;font-size:.95rem;margin-bottom:14px;display:flex;align-items:center;gap:9px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(22,163,74,.13)}
+.mini-row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--border);font-size:.85rem}
+.mini-row:last-child{border:none}
+.mini-row .mpn{color:#16263d;font-weight:700}
+.mini-row .br{color:var(--accent);font-size:.75rem}
+.mini-row .rq{color:var(--accent2);font-size:.75rem;font-weight:600}
+
+/* stat strip */
+.stats{border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:#fff}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);padding:22px 24px}
+.stat{text-align:center;border-right:1px solid var(--border)}
+.stat:last-child{border:none}
+.stat b{display:block;font-size:1.8rem;color:var(--accent);font-weight:800}
+.stat span{font-size:.8rem;color:var(--text2)}
+
+/* category tiles */
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+.cat{background:#fff;border:1px solid var(--border);border-radius:10px;padding:18px;cursor:pointer;transition:.2s;box-shadow:var(--shadow)}
+.cat:hover{border-color:var(--accent);transform:translateY(-3px);box-shadow:0 10px 24px rgba(22,104,220,.13)}
+.cat .ic{width:44px;height:44px;border-radius:9px;background:#eff6ff;display:grid;place-items:center;font-size:1.4rem;margin-bottom:10px}
+.cat b{display:block;color:#16263d;font-size:.96rem;margin-bottom:3px}
+.cat span{font-size:.76rem;color:var(--text2)}
+
+/* featured */
+.featured{background:#f0f4f9}
+.prod-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
+
+/* product card */
+.card{background:#fff;border:1px solid var(--border);border-radius:10px;padding:16px;display:flex;flex-direction:column;min-height:216px;transition:.2s;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.card:hover{border-color:var(--accent);transform:translateY(-3px);box-shadow:0 12px 28px rgba(20,50,90,.13)}
+.thumb{height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:#f4f9ff;border-radius:8px;border:1px solid #e6f0fb}
+.badge-new{position:absolute;top:10px;right:10px;font-size:.62rem;color:#fff;background:var(--accent2);padding:2px 8px;border-radius:20px;font-weight:700}
+.brand{color:var(--accent);font-size:.74rem;font-weight:700;text-transform:uppercase;letter-spacing:.4px}
+.mpn{color:#15253b;font-size:1rem;font-weight:700;margin:5px 0;word-break:break-all;line-height:1.35}
+.cat-tag{display:inline-block;font-size:.7rem;color:#5a6b80;background:#f0f4f9;padding:2px 9px;border-radius:5px;align-self:flex-start}
+.price{margin-top:auto;padding-top:12px;font-weight:800;font-size:1rem;color:var(--accent2)}
+.price small{display:block;font-size:.7rem;color:var(--text2);font-weight:400}
+.add{margin-top:10px;width:100%;border:1px solid var(--accent);background:#fff;color:var(--accent);border-radius:6px;padding:9px;cursor:pointer;font-size:.85rem;font-weight:600;transition:.2s}
+.add:hover{background:var(--accent);color:#fff}
+.add.done{background:#eaf7ee;border-color:var(--ok);color:var(--ok)}
+
+/* catalog */
+.layout{display:grid;grid-template-columns:225px 1fr;gap:24px;margin-top:26px}
+.side h3{font-size:.74rem;letter-spacing:1px;text-transform:uppercase;color:var(--text2);background:#fff;border:1px solid var(--border);border-bottom:none;padding:11px 12px 0;margin:16px 0 0;border-radius:9px 9px 0 0}
+.side h3:first-child{margin-top:0}
+.filters{background:#fff;border:1px solid var(--border);border-radius:0 0 9px 9px;padding:7px 0 7px}
+.filters button{display:block;width:100%;text-align:left;background:none;border:none;color:var(--text);padding:7px 12px;cursor:pointer;font-size:.86rem}
+.filters button:hover,.filters button.on{background:#eef5ff;color:var(--accent)}
+.filters .cnt{float:right;color:var(--text2);font-size:.74rem}
+.count{color:var(--text2);font-size:.86rem;margin-bottom:14px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.empty{color:var(--text2);text-align:center;padding:50px 0;grid-column:1/-1;background:#fff;border:1px dashed var(--border);border-radius:10px}
+
+/* brands */
+.brand-wall{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;justify-content:center}
+.brand-chip{border:1px solid var(--border);background:#fff;border-radius:8px;padding:12px 20px;color:#3a4a60;font-weight:700;font-size:.9rem;box-shadow:var(--shadow)}
+
+/* why */
+.why{background:#fff}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.why-item{background:#fff;border:1px solid var(--border);border-radius:10px;padding:22px;box-shadow:var(--shadow);transition:.2s}
+.why-item:hover{border-color:rgba(22,104,220,.35);box-shadow:0 10px 24px rgba(20,50,90,.1)}
+.why-item .ic{font-size:1.6rem;margin-bottom:10px}
+.why-item h3{color:#16263d;font-size:1rem;margin-bottom:6px}
+.why-item p{color:var(--text2);font-size:.86rem}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px;counter-reset:s}
+.step{position:relative;padding:22px 18px;background:#fff;border:1px solid var(--border);border-radius:10px;box-shadow:var(--shadow)}
+.step:before{counter-increment:s;content:counter(s);position:absolute;top:-14px;left:18px;width:30px;height:30px;background:var(--accent);color:#fff;font-weight:800;border-radius:50%;display:grid;place-items:center;box-shadow:0 3px 10px rgba(22,104,220,.3)}
+.step h3{color:#16263d;margin:8px 0 6px;font-size:.96rem}
+.step p{color:var(--text2);font-size:.85rem}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.about-box{background:#fff;border:1px solid var(--border);border-radius:14px;padding:28px;box-shadow:0 10px 30px rgba(20,50,90,.09)}
+.about-box p{color:var(--text2);margin-bottom:12px}
+.about-box b{color:#16263d}
+.kv{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--border);font-size:.88rem}
+.kv:last-child{border:none}
+.kv span:first-child{color:var(--text2);min-width:100px}
+
+/* contact */
+.contact{background:linear-gradient(135deg,#eef5ff,#f8fbff);text-align:center}
+.contact .btn{margin-top:24px}
+
+/* footer */
+footer{border-top:1px solid var(--border);background:#fff;padding:40px 0 22px}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;margin-bottom:28px}
+.foot h4{color:#16263d;font-size:.95rem;margin-bottom:12px}
+.foot p,.foot a{color:var(--text2);font-size:.85rem;display:block;margin-bottom:7px}
+.foot a:hover{color:var(--accent)}
+.fbot{border-top:1px solid var(--border);padding-top:18px;display:flex;justify-content:space-between;color:var(--text2);font-size:.78rem;flex-wrap:wrap;gap:10px}
+
+/* drawer */
+.drawer{position:fixed;inset:0;background:rgba(15,35,60,.45);z-index:100;display:none;align-items:stretch;justify-content:flex-end;backdrop-filter:blur(3px)}
+.drawer.open{display:flex}
+.panel{width:min(460px,100%);background:#fff;border-left:1px solid var(--border);padding:28px;overflow:auto}
+.panel h2{color:#16263d;margin-bottom:4px}
+.panel .ph{color:var(--text2);font-size:.85rem;margin-bottom:20px}
+.close{float:right;cursor:pointer;color:var(--text2);font-size:1.6rem;background:none;border:none;line-height:1}
+.item{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--border);padding:12px 0}
+.item b{color:#16263d;font-size:.9rem;word-break:break-all}
+.item span{color:var(--text2);font-size:.76rem}
+.item button{background:none;border:none;color:var(--accent2);cursor:pointer;font-size:.8rem}
+textarea{width:100%;min-height:110px;background:#f8fafc;border:1px solid var(--border);border-radius:8px;color:var(--text);padding:12px;margin-top:18px;font-family:inherit;font-size:.9rem;outline:none}
+textarea:focus{border-color:var(--accent);background:#fff}
+
+@media(max-width:900px){
+ .hero .wrap,.about{grid-template-columns:1fr;gap:30px}
+ .hero h1{font-size:2.2rem}
+ .stats .wrap{grid-template-columns:repeat(2,1fr);gap:16px}
+ .prod-grid{grid-template-columns:repeat(2,1fr)}
+ .cats{grid-template-columns:repeat(2,1fr)}
+ .why-grid,.steps{grid-template-columns:repeat(2,1fr)}
+ .layout{grid-template-columns:1fr}
+ .side{display:none}
+ .foot{grid-template-columns:1fr 1fr}
+}
+@media(max-width:560px){
+ .hero h1{font-size:1.8rem}
+ .prod-grid,.cats,.why-grid,.steps,.foot{grid-template-columns:1fr}
+ .topbar .wrap{font-size:.7rem}
+ .search{max-width:none}
+ .logo small{display:none}
+ .sec{padding:52px 0}
+}
+</style>
 </head>
 <body>
-<div class="box">
-    <div class="logo">ZRXI<span>CHIP</span></div>
-    <p class="tagline">Electronic Components &bull; Shenzhen &amp; Hong Kong</p>
 
-    <div class="langs">
-        <a href="/ru/" class="lang-card">
-            <div class="flag">&#x1F1F7;&#x1F1FA;</div>
-            <div class="name">Русский</div>
-            <div class="sub">Russian / Русский язык</div>
-        </a>
-        <a href="/en/" class="lang-card">
-            <div class="flag">&#x1F1EC;&#x1F1E7;</div>
-            <div class="name">English</div>
-            <div class="sub">English language</div>
-        </a>
-        <a href="/zh/" class="lang-card">
-            <div class="flag">&#x1F1E8;&#x1F1F3;</div>
-            <div class="name">中文</div>
-            <div class="sub">Chinese language</div>
-        </a>
-        <a href="/catalog_prototype.html" class="lang-card" style="border-color:#22d3ee;">
-            <div class="flag">📦</div>
-            <div class="name" style="color:#22d3ee">Product Catalog</div>
-            <div class="sub">Browse parts &amp; request a quote</div>
-        </a>
-    </div>
+<div class="topbar"><div class="wrap">
+  <span id="topSlogan">Original components · Shenzhen &amp; Hong Kong · Worldwide delivery</span>
+  <div class="langs">
+    <span data-i="langLabel">Language</span>
+    <button data-lang="zh">中文</button><button data-lang="en" class="on">EN</button><button data-lang="ru">RU</button>
+  </div>
+</div></div>
 
-    <div class="cta">
-        <p style="margin-bottom:6px;">Contact us directly:</p>
-        <a href="mailto:zhouguitao@zrxic-chip.com">zhouguitao@zrxic-chip.com</a>
-        &nbsp;|&nbsp; +86 159 7692 7163
+<header>
+  <div class="wrap hbar">
+    <div class="logo">ZRXI<span>CHIP</span><small data-i="logoSub">ELECTRONIC COMPONENTS</small></div>
+    <div class="search">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg>
+      <input id="q" placeholder="Search by part number or brand, e.g. IRF640" autocomplete="off">
     </div>
-</div>
+    <div class="hact">
+      <button class="cartbtn" onclick="openCart()">📋 <span data-i="rfqList">RFQ List</span> <span class="badge" id="badge">0</span></button>
+    </div>
+  </div>
+  <div class="wrap nav">
+    <a href="#home" data-i="navHome">Home</a>
+    <a href="#featured" data-i="navFeatured">Featured</a>
+    <a href="#catalog" data-i="navCatalog">All Parts</a>
+    <a href="#categories" data-i="navCategories">Categories</a>
+    <a href="#brands" data-i="navBrands">Brands</a>
+    <a href="#why" data-i="navWhy">Why Us</a>
+    <a href="#about" data-i="navAbout">About</a>
+    <a href="#contact" data-i="navContact">Contact</a>
+  </div>
+</header>
+
+<section class="hero" id="home"><div class="wrap">
+  <div>
+    <div class="eyebrow" data-i="heroEyebrow">AUTHORIZED INDEPENDENT DISTRIBUTOR</div>
+    <h1 data-i-html="heroTitle">Original components.<br><span class="g">One quick inquiry.</span></h1>
+    <p class="lead" data-i="heroLead">ICs, MCUs, memory, passives, power devices and connectors from Shenzhen &amp; Hong Kong. Search by part number, add to your RFQ list — we confirm stock and send our best price within 24 hours.</p>
+    <div class="actions">
+      <a href="#catalog" class="btn btn-p" data-i="heroCta1">Browse parts →</a>
+      <a href="#contact" class="btn btn-o" data-i="heroCta2">Send a BOM</a>
+    </div>
+    <div class="trust">
+      <div>✅ <span data-i="t1">100% original parts</span></div>
+      <div>⚡ <span data-i="t2">Quote in 24 hours</span></div>
+      <div>📦 <span data-i="t3">7–14 days to Russia / CIS</span></div>
+    </div>
+  </div>
+  <div class="hero-card">
+    <h3><span class="dot"></span><span data-i="liveTitle">In-demand parts today</span></h3>
+    <div id="heroRows"></div>
+  </div>
+</div></section>
+
+<div class="stats"><div class="wrap">
+  <div class="stat"><b>28+</b><span data-i="s1">Parts in stock list</span></div>
+  <div class="stat"><b>24h</b><span data-i="s2">Quotation turnaround</span></div>
+  <div class="stat"><b>7–14d</b><span data-i="s3">Delivery to RU / CIS</span></div>
+  <div class="stat"><b>1 pc</b><span data-i="s4">Trial orders accepted</span></div>
+</div></div>
+
+<section class="sec" id="categories"><div class="wrap">
+  <div class="center"><div class="eyebrow" data-i="catEyebrow">PRODUCT RANGE</div><h2 class="sec-t" data-i="catTitle">Find what you need</h2><p class="sec-sub" data-i="catSub">Browse by category. Can't find your part? Send us the full BOM — we source hard-to-find components.</p></div>
+  <div class="cats" id="catTiles"></div>
+</div></section>
+
+<section class="sec featured" id="featured"><div class="wrap">
+  <div style="display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:14px">
+    <div><div class="eyebrow" data-i="featEyebrow">POPULAR SEARCHES</div><h2 class="sec-t" data-i="featTitle">Featured parts</h2><p class="sec-sub" data-i="featSub">Frequently requested components. Every price is confirmed by inquiry.</p></div>
+    <a href="#catalog" class="btn btn-o" data-i="featAll">View all parts →</a>
+  </div>
+  <div class="prod-grid" id="featGrid"></div>
+</div></section>
+
+<section class="sec" id="catalog"><div class="wrap">
+  <div class="center"><div class="eyebrow" data-i="catEyebrow2">FULL CATALOG</div><h2 class="sec-t" data-i="catTitle2">Component catalog</h2><p class="sec-sub" data-i="catSub2">Search, filter and build your RFQ list. All prices are on request.</p></div>
+  <div class="layout">
+    <aside class="side">
+      <h3 data-i="filterCat">CATEGORY</h3><div class="filters" id="catFilters"></div>
+      <h3 data-i="filterBrand">BRAND</h3><div class="filters" id="brandFilters"></div>
+    </aside>
+    <main>
+      <div class="count"><span id="count"></span><span data-i="priceNote">Price on request · Quote within 24h</span></div>
+      <div class="grid" id="grid"></div>
+    </main>
+  </div>
+</div></section>
+
+<section class="sec" id="brands"><div class="wrap">
+  <div class="center"><div class="eyebrow" data-i="brandEyebrow">BRANDS WE SUPPLY</div><h2 class="sec-t" data-i="brandTitle">Trusted manufacturers</h2><p class="sec-sub" data-i="brandSub">We source original parts from leading global brands and their authorized channels.</p></div>
+  <div class="brand-wall" id="brandWall"></div>
+</div></section>
+
+<section class="sec why" id="why"><div class="wrap">
+  <div class="center"><div class="eyebrow" data-i="whyEyebrow">WHY ZRXIC</div><h2 class="sec-t" data-i="whyTitle">Why work with us</h2><p class="sec-sub" data-i="whySub">A sourcing partner built for speed, authenticity and flexible quantities.</p></div>
+  <div class="why-grid">
+    <div class="why-item"><div class="ic">🔍</div><h3 data-i="w1t">Original &amp; traceable</h3><p data-i="w1d">We supply genuine components with traceable sourcing. Photos and datasheets available on request.</p></div>
+    <div class="why-item"><div class="ic">⚡</div><h3 data-i="w2t">24-hour quotation</h3><p data-i="w2d">Send a part number or full BOM — our team confirms availability and pricing within one business day.</p></div>
+    <div class="why-item"><div class="ic">📦</div><h3 data-i="w3t">Small orders welcome</h3><p data-i="w3d">From a single piece for prototypes to production volumes — trial orders are no problem.</p></div>
+    <div class="why-item"><div class="ic">🌍</div><h3 data-i="w4t">Russia &amp; CIS delivery</h3><p data-i="w4d">Reliable shipping to Russia, Kazakhstan and the CIS in 7–14 days, with full documentation support.</p></div>
+    <div class="why-item"><div class="ic">🧾</div><h3 data-i="w5t">Full documentation</h3><p data-i="w5d">Invoices, packing lists and customs documents prepared for smooth import clearance.</p></div>
+    <div class="why-item"><div class="ic">🤝</div><h3 data-i="w6t">Dedicated support</h3><p data-i="w6d">One account manager for your inquiries, follow-ups and repeat orders — responsive and personal.</p></div>
+  </div>
+</div></section>
+
+<section class="sec" id="process"><div class="wrap">
+  <div class="center"><div class="eyebrow" data-i="prEyebrow">HOW IT WORKS</div><h2 class="sec-t" data-i="prTitle">From inquiry to delivery</h2><p class="sec-sub" data-i="prSub">A simple, transparent process designed around your BOM.</p></div>
+  <div class="steps">
+    <div class="step"><h3 data-i="p1t">Search or send BOM</h3><p data-i="p1d">Find parts in the catalog or paste your full BOM in the RFQ list.</p></div>
+    <div class="step"><h3 data-i="p2t">Get a quote</h3><p data-i="p2d">We confirm stock and send our best price within 24 hours.</p></div>
+    <div class="step"><h3 data-i="p3t">Confirm &amp; pay</h3><p data-i="p3d">Agree on terms and quantity — flexible payment options available.</p></div>
+    <div class="step"><h3 data-i="p4t">Fast delivery</h3><p data-i="p4d">We ship to Russia and the CIS in 7–14 days with full documents.</p></div>
+  </div>
+</div></section>
+
+<section class="sec" id="about"><div class="wrap about">
+  <div><div class="eyebrow" data-i="abEyebrow">ABOUT US</div><h2 class="sec-t" data-i="abTitle">Shenzhen Zhirui Xin Electronics</h2>
+    <p style="color:var(--text2);margin:16px 0" data-i="abP1">ZRXIC is a Shenzhen-based supplier of original electronic components, serving distributors, factories and repair businesses across Russia and the CIS. Our dual warehouse in Shenzhen and Hong Kong lets us source and ship quickly.</p>
+    <p style="color:var(--text2);margin-bottom:20px" data-i="abP2">We focus on ICs, microcontrollers, memory, passive components, power devices and connectors — and we're happy to source hard-to-find parts on request.</p>
+    <a href="#contact" class="btn btn-p" data-i="abCta">Work with us →</a>
+  </div>
+  <div class="about-box">
+    <div class="kv"><span data-i="kvName">Company</span><b>Shenzhen Zhirui Xin Electronics Co., Ltd.</b></div>
+    <div class="kv"><span data-i="kvBrand">Brand</span><b>ZRXIC / ZRXI CHIP</b></div>
+    <div class="kv"><span data-i="kvLoc">Location</span><b data-i="kvLocV">Shenzhen + Hong Kong, China</b></div>
+    <div class="kv"><span data-i="kvMarket">Markets</span><b data-i="kvMarketV">Russia, Kazakhstan, CIS</b></div>
+    <div class="kv"><span data-i="kvEmail">Email</span><b>zhouguitao@zrxic-chip.com</b></div>
+    <div class="kv"><span data-i="kvWeb">Website</span><b>www.zrxic-chip.com</b></div>
+  </div>
+</div></section>
+
+<section class="sec contact" id="contact"><div class="wrap">
+  <div class="eyebrow" data-i="ctEyebrow">LET'S TALK</div><h2 class="sec-t" data-i="ctTitle">Send your BOM — get a quote in 24h</h2>
+  <p class="sec-sub" data-i="ctSub">Tell us the part numbers and quantities. We'll reply with availability and our best price.</p>
+  <div style="margin-top:22px;color:#fff;font-size:1.05rem">📧 zhouguitao@zrxic-chip.com &nbsp;·&nbsp; 📞 +86 159 7692 7163</div>
+  <div><button class="btn btn-p" onclick="openCart()" data-i="ctBtn">Build RFQ list</button> <a href="mailto:zhouguitao@zrxic-chip.com?subject=BOM%20inquiry%20to%20ZRXIC" class="btn btn-o" data-i="ctBtn2">Email us directly</a></div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="foot">
+    <div><div class="logo">ZRXI<span>CHIP</span></div><p style="margin-top:12px" data-i="footDesc">Original electronic components from Shenzhen &amp; Hong Kong. Prices confirmed by inquiry.</p></div>
+    <div><h4 data-i="footExplore">Explore</h4><a href="#catalog" data-i="navCatalog">All Parts</a><a href="#categories" data-i="navCategories">Categories</a><a href="#brands" data-i="navBrands">Brands</a><a href="#about" data-i="navAbout">About</a></div>
+    <div><h4 data-i="footService">Service</h4><a href="#process" data-i="prTitle">How it works</a><a href="#why" data-i="navWhy">Why Us</a><a href="#contact" data-i="navContact">Contact</a><a href="#" onclick="openCart();return false" data-i="rfqList">RFQ List</a></div>
+    <div><h4 data-i="footContact">Contact</h4><a href="mailto:zhouguitao@zrxic-chip.com">zhouguitao@zrxic-chip.com</a><a href="tel:+8615976927163">+86 159 7692 7163</a><span>Shenzhen · Hong Kong</span></div>
+  </div>
+  <div class="fbot"><span>© 2026 Shenzhen Zhirui Xin Electronics Co., Ltd. — ZRXIC</span><span data-i="footNote">All prices are subject to inquiry and confirmation.</span></div>
+</div></footer>
+
+<div class="drawer" id="drawer"><div class="panel">
+  <button class="close" onclick="closeCart()">×</button>
+  <h2 data-i="drawTitle">Your RFQ List</h2>
+  <p class="ph" data-i="drawSub">Add part numbers, then send them to us for a quote.</p>
+  <div id="items"></div>
+  <textarea id="note" placeholder="Paste your target quantity, target price or full BOM here." data-i-ph="drawNote"></textarea>
+  <button class="btn btn-p send" onclick="sendRFQ()" data-i="drawSend">Send inquiry to ZRXIC</button>
+</div></div>
+
+<script>
+/* ---------- i18n ---------- */
+const PARTS=[
+ ["Hitano","MFR025FTB-47R","Resistor"],
+ ["KLS Electronic","KLS6-MF-1/4W-33R-F","Resistor"],
+ ["Infineon","IKW40N120H3FKSA1","IGBT"],
+ ["Vishay","VS-60EPU04-N3","Diode"],
+ ["Yageo","SQP500JB-56R","Resistor"],
+ ["TDK","CK45-B3FD222KYGNA","Capacitor"],
+ ["Infineon","IRF640NPBF","MOSFET"],
+ ["Diodes","ZTX653","Transistor"],
+ ["Lite-on","LTV-817-A","Optocoupler"],
+ ["-","49S 0.20T","Crystal"],
+ ["-","OL7272LF","IC"],
+ ["LS/LG","G7M-DR60A","Module"],
+ ["DUCATI Energia","416.17.25","Module"],
+ ["DUCATI Energia","416.15.25","Module"],
+ ["Danfoss","071N0808","Module"],
+ ["BRAHMA","TGRD71 18047053","Module"],
+ ["MediaTek","MT8766V","IC"],
+ ["IXYS","DAA200X1800NA","Diode"],
+ ["MediaTek","MT9800GLPTCH","IC"],
+ ["Espressif","ESP32-S3R8","MCU / WiFi"],
+ ["Analog Devices","HMC8205BF10","IC"],
+ ["Xilinx","SM-K26-XCL2GI-ED","FPGA Module"],
+ ["Broadcom","BCM89830A0BWMLG","IC"],
+ ["Skyworks","SI2400-KS","IC"],
+ ["Panasonic","MA2C85600E","IC"],
+ ["Analog Devices","AD7960BCPZ","ADC"],
+ ["Microchip","PIC16F870-I/SP","MCU"],
+ ["STMicroelectronics","STM32G441KBU6","MCU"]
+];
+const CAT_EN=["Resistor","IGBT","Diode","Capacitor","MOSFET","Transistor","Optocoupler","Crystal","IC","Module","MCU / WiFi","FPGA Module","ADC","MCU"];
+const CAT_ICON={Resistor:"🔧",IGBT:"⚡",Diode:"⏚",Capacitor:"▮",MOSFET:"🔲",Transistor:"🔺",Optocoupler:"💡",Crystal:"💎",IC:"🧠",Module:"📦","MCU / WiFi":"📶","FPGA Module":"🖥️",ADC:"🎚️",MCU:"🧩"};
+const CAT_DESC_EN={Resistor:"Fixed & SMD resistors",IGBT:"Insulated gate bipolar transistors",Diode:"Rectifier & power diodes",Capacitor:"Ceramic, electrolytic & film",MOSFET:"Power MOSFETs",Transistor:"Bipolar & small-signal",Optocoupler:"Optocouplers & isolators",Crystal:"Crystals & oscillators",IC:"Integrated circuits",Module:"Power & control modules","MCU / WiFi":"Wireless microcontrollers","FPGA Module":"FPGA boards & modules",ADC:"Analog-to-digital converters",MCU:"Microcontrollers"};
+
+const I={
+ en:{
+  topSlogan:"Original components · Shenzhen & Hong Kong · Worldwide delivery", langLabel:"Language", logoSub:"ELECTRONIC COMPONENTS", rfqList:"RFQ List",
+  navHome:"Home",navFeatured:"Featured",navCatalog:"All Parts",navCategories:"Categories",navBrands:"Brands",navWhy:"Why Us",navAbout:"About",navContact:"Contact",
+  heroEyebrow:"AUTHORIZED INDEPENDENT DISTRIBUTOR",heroTitle:"Original components.<br><span class=\"g\">One quick inquiry.</span>",
+  heroLead:"ICs, MCUs, memory, passives, power devices and connectors from Shenzhen & Hong Kong. Search by part number, add to your RFQ list — we confirm stock and send our best price within 24 hours.",
+  heroCta1:"Browse parts →",heroCta2:"Send a BOM",t1:"100% original parts",t2:"Quote in 24 hours",t3:"7–14 days to Russia / CIS",liveTitle:"In-demand parts today",
+  s1:"Parts in stock list",s2:"Quotation turnaround",s3:"Delivery to RU / CIS",s4:"Trial orders accepted",
+  catEyebrow:"PRODUCT RANGE",catTitle:"Find what you need",catSub:"Browse by category. Can't find your part? Send us the full BOM — we source hard-to-find components.",
+  featEyebrow:"POPULAR SEARCHES",featTitle:"Featured parts",featSub:"Frequently requested components. Every price is confirmed by inquiry.",featAll:"View all parts →",
+  catEyebrow2:"FULL CATALOG",catTitle2:"Component catalog",catSub2:"Search, filter and build your RFQ list. All prices are on request.",
+  filterCat:"CATEGORY",filterBrand:"BRAND",priceNote:"Price on request · Quote within 24h",all:"All",allBrands:"All brands",searchPh:"Search by part number or brand, e.g. IRF640",
+  partsWord:"parts",partWord:"part",inList:"in list",priceOnReq:"Price on request",quote24:"Quote within 24 hours",add:"Add to RFQ",added:"✓ In RFQ list",noMatch:"No parts match. Send us your BOM — we source hard-to-find parts.",
+  brandEyebrow:"BRANDS WE SUPPLY",brandTitle:"Trusted manufacturers",brandSub:"We source original parts from leading global brands and their authorized channels.",
+  whyEyebrow:"WHY ZRXIC",whyTitle:"Why work with us",whySub:"A sourcing partner built for speed, authenticity and flexible quantities.",
+  w1t:"Original & traceable",w1d:"We supply genuine components with traceable sourcing. Photos and datasheets available on request.",
+  w2t:"24-hour quotation",w2d:"Send a part number or full BOM — our team confirms availability and pricing within one business day.",
+  w3t:"Small orders welcome",w3d:"From a single piece for prototypes to production volumes — trial orders are no problem.",
+  w4t:"Russia & CIS delivery",w4d:"Reliable shipping to Russia, Kazakhstan and the CIS in 7–14 days, with full documentation support.",
+  w5t:"Full documentation",w5d:"Invoices, packing lists and customs documents prepared for smooth import clearance.",
+  w6t:"Dedicated support",w6d:"One account manager for your inquiries, follow-ups and repeat orders — responsive and personal.",
+  prEyebrow:"HOW IT WORKS",prTitle:"From inquiry to delivery",prSub:"A simple, transparent process designed around your BOM.",
+  p1t:"Search or send BOM",p1d:"Find parts in the catalog or paste your full BOM in the RFQ list.",p2t:"Get a quote",p2d:"We confirm stock and send our best price within 24 hours.",p3t:"Confirm & pay",p3d:"Agree on terms and quantity — flexible payment options available.",p4t:"Fast delivery",p4d:"We ship to Russia and the CIS in 7–14 days with full documents.",
+  abEyebrow:"ABOUT US",abTitle:"Shenzhen Zhirui Xin Electronics",
+  abP1:"ZRXIC is a Shenzhen-based supplier of original electronic components, serving distributors, factories and repair businesses across Russia and the CIS. Our dual warehouse in Shenzhen and Hong Kong lets us source and ship quickly.",
+  abP2:"We focus on ICs, microcontrollers, memory, passive components, power devices and connectors — and we're happy to source hard-to-find parts on request.",
+  abCta:"Work with us →",kvName:"Company",kvBrand:"Brand",kvLoc:"Location",kvLocV:"Shenzhen + Hong Kong, China",kvMarket:"Markets",kvMarketV:"Russia, Kazakhstan, CIS",kvEmail:"Email",kvWeb:"Website",
+  ctEyebrow:"LET'S TALK",ctTitle:"Send your BOM — get a quote in 24h",ctSub:"Tell us the part numbers and quantities. We'll reply with availability and our best price.",ctBtn:"Build RFQ list",ctBtn2:"Email us directly",
+  footDesc:"Original electronic components from Shenzhen & Hong Kong. Prices confirmed by inquiry.",footExplore:"Explore",footService:"Service",footContact:"Contact",footNote:"All prices are subject to inquiry and confirmation.",
+  drawTitle:"Your RFQ List",drawSub:"Add part numbers, then send them to us for a quote.",drawNote:"Paste your target quantity, target price or full BOM here.",drawSend:"Send inquiry to ZRXIC",
+  mailSub:"RFQ — ZRXIC Store",mailHead:"Hello ZRXIC,",mailBody:"Please quote the following part numbers:",mailTarget:"Target quantity / destination:",mailRegard:"Best regards,"
+ },
+ zh:{
+  topSlogan:"原装元器件 · 深圳&香港 · 全球发货",langLabel:"语言",logoSub:"电子元器件",rfqList:"询价清单",
+  navHome:"首页",navFeatured:"热门型号",navCatalog:"全部型号",navCategories:"产品分类",navBrands:"品牌",navWhy:"选择我们",navAbout:"关于我们",navContact:"联系我们",
+  heroEyebrow:"独立授权分销商",heroTitle:"原装元器件。<br><span class=\"g\">一次快速询价。</span>",
+  heroLead:"来自深圳与香港的 IC、单片机、存储器、被动件、功率器件和连接器。按型号搜索，加入询价清单——我们确认库存并在 24 小时内报出最优价格。",
+  heroCta1:"浏览型号 →",heroCta2:"发送 BOM",t1:"100% 原装正品",t2:"24 小时报价",t3:"7–14 天送达俄罗斯/独联体",liveTitle:"今日热门型号",
+  s1:"现货型号",s2:"报价时效",s3:"送达俄罗斯/独联体",s4:"支持小批量试单",
+  catEyebrow:"产品范围",catTitle:"快速找到所需",catSub:"按分类浏览。找不到型号？把完整 BOM 发给我们——我们代寻难寻料号。",
+  featEyebrow:"热门搜索",featTitle:"精选型号",featSub:"客户常查元器件，所有价格均以询价确认为准。",featAll:"查看全部 →",
+  catEyebrow2:"完整目录",catTitle2:"元器件目录",catSub2:"搜索、筛选并建立询价清单，所有价格需询价。",
+  filterCat:"分类",filterBrand:"品牌",priceNote:"价格需询价 · 24 小时内报价",all:"全部",allBrands:"全部品牌",searchPh:"按型号或品牌搜索，例如 IRF640",
+  partsWord:"款型号",partWord:"款型号",inList:"在列表中",priceOnReq:"价格需询价",quote24:"24 小时内报价",add:"加入询价",added:"✓ 已在询价清单",noMatch:"未找到匹配型号。把 BOM 发给我们——我们代寻难寻料号。",
+  brandEyebrow:"供应品牌",brandTitle:"值得信赖的厂商",brandSub:"我们从全球领先品牌及其授权渠道采购原装器件。",
+  whyEyebrow:"为什么选 ZRXIC",whyTitle:"与我们合作的理由",whySub:"以速度、正品和灵活数量为核心的采购伙伴。",
+  w1t:"原装可追溯",w1d:"我们供应来源可追溯的正品元器件，可按要求提供实拍与数据手册。",
+  w2t:"24 小时报价",w2d:"发来型号或完整 BOM——团队在一个工作日内确认库存与价格。",
+  w3t:"支持小批量",w3d:"从样品单片到量产批量，试单完全没问题。",
+  w4t:"俄罗斯/独联体配送",w4d:"7–14 天可靠送达俄罗斯、哈萨克斯坦及独联体，提供完整清关单据。",
+  w5t:"单据齐全",w5d:"发票、装箱单与报关文件齐备，助您顺利进口清关。",
+  w6t:"专属服务",w6d:"从询价、跟单到复购，由一位客户经理专人对接，响应及时。",
+  prEyebrow:"合作流程",prTitle:"从询价到收货",prSub:"围绕您的 BOM 设计的简单透明流程。",
+  p1t:"搜索或发 BOM",p1d:"在目录中找型号，或在询价清单粘贴完整 BOM。",p2t:"获取报价",p2d:"我们确认库存并在 24 小时内报出最优价格。",p3t:"确认付款",p3d:"敲定条款与数量——提供灵活付款方式。",p4t:"快速发货",p4d:"7–14 天送达俄罗斯及独联体，单据齐全。",
+  abEyebrow:"关于我们",abTitle:"深圳智锐鑫电子",
+  abP1:"ZRXIC 是总部位于深圳的原装电子元器件供应商，服务于俄罗斯及独联体的分销商、工厂和维修企业。深圳与香港双仓布局让我们能快速采购与发货。",
+  abP2:"我们专注 IC、单片机、存储器、被动件、功率器件和连接器——也可按需求代寻难寻料号。",
+  abCta:"与我们合作 →",kvName:"公司",kvBrand:"品牌",kvLoc:"所在地",kvLocV:"中国 深圳 + 香港",kvMarket:"市场",kvMarketV:"俄罗斯、哈萨克斯坦、独联体",kvEmail:"邮箱",kvWeb:"网站",
+  ctEyebrow:"联系我们",ctTitle:"发送 BOM——24 小时内报价",ctSub:"告诉我们型号与数量，我们回复库存情况与最优价格。",ctBtn:"建立询价清单",ctBtn2:"直接发邮件",
+  footDesc:"来自深圳与香港的原装电子元器件，价格以询价确认为准。",footExplore:"导航",footService:"服务",footContact:"联系",footNote:"所有价格需询价并以最终确认为准。",
+  drawTitle:"您的询价清单",drawSub:"添加型号后发送给我们获取报价。",drawNote:"在此粘贴目标数量、目标价或完整 BOM。",drawSend:"发送询价至 ZRXIC",
+  mailSub:"询价 — ZRXIC",mailHead:"您好 ZRXIC，",mailBody:"请报以下型号的价格：",mailTarget:"目标数量 / 目的地：",mailRegard:"此致"
+ },
+ ru:{
+  topSlogan:"Оригинальные компоненты · Шэньчжэнь и Гонконг · Доставка по миру",langLabel:"Язык",logoSub:"ЭЛЕКТРОННЫЕ КОМПОНЕНТЫ",rfqList:"Запрос цены",
+  navHome:"Главная",navFeatured:"Популярное",navCatalog:"Все позиции",navCategories:"Категории",navBrands:"Бренды",navWhy:"Почему мы",navAbout:"О нас",navContact:"Контакты",
+  heroEyebrow:"НЕЗАВИСИМЫЙ АВТОРИЗОВАННЫЙ ДИСТРИБЬЮТОР",heroTitle:"Оригинальные компоненты.<br><span class=\"g\">Один быстрый запрос.</span>",
+  heroLead:"Микросхемы, микроконтроллеры, память, пассивные элементы, силовые приборы и разъёмы из Шэньчжэня и Гонконга. Найдите артикул, добавьте в список запросов — мы подтвердим наличие и пришлём лучшую цену в течение 24 часов.",
+  heroCta1:"Смотреть позиции →",heroCta2:"Отправить BOM",t1:"100% оригинальные детали",t2:"Расчёт за 24 часа",t3:"7–14 дней в РФ и СНГ",liveTitle:"Популярные позиции сегодня",
+  s1:"Позиций на складе",s2:"Срок расчёта",s3:"Доставка в РФ / СНГ",s4:"Принимаем малые заказы",
+  catEyebrow:"АССОРТИМЕНТ",catTitle:"Найдите нужное",catSub:"Выберите категорию. Не нашли деталь? Пришлите полный BOM — подберём редкие позиции.",
+  featEyebrow:"ЧАСТО ИЩУТ",featTitle:"Популярные позиции",featSub:"Запрашиваемые компоненты. Цена каждой позиции уточняется по запросу.",featAll:"Все позиции →",
+  catEyebrow2:"ПОЛНЫЙ КАТАЛОГ",catTitle2:"Каталог компонентов",catSub2:"Ищите, фильтруйте и формируйте запрос. Все цены — по запросу.",
+  filterCat:"КАТЕГОРИЯ",filterBrand:"БРЕНД",priceNote:"Цена по запросу · Расчёт за 24 часа",all:"Все",allBrands:"Все бренды",searchPh:"Поиск по артикулу или бренду, напр. IRF640",
+  partsWord:"позиций",partWord:"позиция",inList:"в списке",priceOnReq:"Цена по запросу",quote24:"Расчёт за 24 часа",add:"В запрос",added:"✓ В списке запросов",noMatch:"Ничего не найдено. Пришлите BOM — подберём редкие позиции.",
+  brandEyebrow:"ПОСТАВЛЯЕМЫЕ БРЕНДЫ",brandTitle:"Надёжные производители",brandSub:"Мы поставляем оригинальные детали ведущих мировых брендов через авторизованные каналы.",
+  whyEyebrow:"ПОЧЕМУ ZRXIC",whyTitle:"Почему выбирают нас",whySub:"Партнёр по закупкам, ориентированный на скорость, подлинность и гибкие объёмы.",
+  w1t:"Оригинал и происхождение",w1d:"Поставляем подлинные компоненты с подтверждённым происхождением. Фото и даташиты — по запросу.",
+  w2t:"Расчёт за 24 часа",w2d:"Пришлите артикул или полный BOM — команда подтвердит наличие и цену за один рабочий день.",
+  w3t:"Малые заказы",w3d:"От одной штуки для прототипа до серийных объёмов — пробные заказы возможны.",
+  w4t:"Доставка в РФ и СНГ",w4d:"Надёжная доставка в Россию, Казахстан и страны СНГ за 7–14 дней с полным пакетом документов.",
+  w5t:"Полные документы",w5d:"Счета, упаковочные листы и таможенные документы для бесперебойного.import.",
+  w6t:"Персональная поддержка",w6d:"Один менеджер по всем запросам, сопровождению и повторным заказам — быстро и лично.",
+  prEyebrow:"КАК МЫ РАБОТАЕМ",prTitle:"От запроса до доставки",prSub:"Простой и прозрачный процесс вокруг вашего BOM.",
+  p1t:"Поиск или BOM",p1d:"Найдите деталь в каталоге или вставьте полный BOM в список запросов.",p2t:"Получить цену",p2d:"Подтверждаем наличие и присылаем лучшую цену за 24 часа.",p3t:"Подтверждение и оплата",p3d:"Согласовываем условия и количество — гибкие варианты оплаты.",p4t:"Быстрая доставка",p4d:"Отправляем в РФ и СНГ за 7–14 дней с полными документами.",
+  abEyebrow:"О КОМПАНИИ",abTitle:"Шэньчжэньская Zhirui Xin Electronics",
+  abP1:"ZRXIC — поставщик оригинальных электронных компонентов из Шэньчжэня, обслуживающий дистрибьюторов, заводы и сервисы по всей России и СНГ. Два склада в Шэньчжэне и Гонконге позволяют быстро закупать и отправлять.",
+  abP2:"Мы специализируемся на микросхемах, микроконтроллерах, памяти, пассивных компонентах, силовых приборах и разъёмах — и подбираем редкие детали по запросу.",
+  abCta:"Сотрудничать →",kvName:"Компания",kvBrand:"Бренд",kvLoc:"Расположение",kvLocV:"Шэньчжэнь + Гонконг, Китай",kvMarket:"Рынки",kvMarketV:"Россия, Казахстан, СНГ",kvEmail:"Email",kvWeb:"Сайт",
+  ctEyebrow:"СВЯЖИТЕСЬ С НАМИ",ctTitle:"Пришлите BOM — цена за 24 часа",ctSub:"Сообщите артикулы и количество. Мы ответим по наличию и лучшей цене.",ctBtn:"Сформировать запрос",ctBtn2:"Написать на email",
+  footDesc:"Оригинальные компоненты из Шэньчжэня и Гонконга. Цены уточняются по запросу.",footExplore:"Навигация",footService:"Сервис",footContact:"Контакты",footNote:"Все цены уточняются и подтверждаются по запросу.",
+  drawTitle:"Ваш список запросов",drawSub:"Добавьте артикулы и отправьте их нам для расчёта.",drawNote:"Вставьте целевое количество, целевую цену или полный BOM.",drawSend:"Отправить запрос в ZRXIC",
+  mailSub:"Запрос цены — ZRXIC",mailHead:"Здравствуйте, ZRXIC,",mailBody:"Прошу рассчитать следующие артикулы:",mailTarget:"Целевое количество / страна:",mailRegard:"С уважением,"
+ }
+};
+const CAT_I18N={en:{},zh:{},ru:{}};
+CAT_EN.forEach(function(c,idx){CAT_I18N.en[c]=c});
+["电阻","IGBT","二极管","电容","MOSFET","晶体管","光耦","晶振","IC","模块","MCU/WiFi","FPGA模块","ADC","MCU"].forEach(function(v,i){CAT_I18N.zh[CAT_EN[i]]=v});
+["Резистор","IGBT","Диод","Конденсатор","МОП-транзистор","Транзистор","Оптрон","Кварц","Микросхема","Модуль","MCU / WiFi","FPGA-модуль","АЦП","MCU"].forEach(function(v,i){CAT_I18N.ru[CAT_EN[i]]=v});
+const CAT_D={en:CAT_DESC_EN,zh:["固定电阻与贴片电阻","绝缘栅双极晶体管","整流与功率二极管","陶瓷、电解与薄膜电容","功率 MOSFET","双极型与小信号晶体管","光耦与隔离器","晶振与振荡器","集成电路","电源与控制模块","无线单片机","FPGA 板卡与模块","模数转换器","微控制器"],ru:["Постоянные и SMD-резисторы","IGBT-транзисторы","Выпрямительные и силовые диоды","Керамические, электролитические и плёночные","Силовые МОП-транзисторы","Биполярные и малосигнальные","Оптроны и изоляторы","Кварцевые резонаторы","Интегральные схемы","Силовые и управляющие модули","Беспроводные микроконтроллеры","FPGA-платы и модули","Аналого-цифровые преобразователи","Микроконтроллеры"]};
+
+let lang='en',cart=new Set(),fCat=null,fBrand=null;
+function t(k){return (I[lang]&&I[lang][k])||I.en[k]||k}
+function tc(c){return (CAT_I18N[lang]&&CAT_I18N[lang][c])||c}
+function td(c){var d=CAT_D[lang];var i=CAT_EN.indexOf(c);return (d&&(Array.isArray(d)?d[i]:d[c]))||CAT_DESC_EN[c]||''}
+function applyLang(){
+  document.documentElement.lang=lang;
+  document.querySelectorAll('[data-i]').forEach(function(el){var k=el.getAttribute('data-i');var v=I[lang]&&I[lang][k];if(v!==undefined)el.textContent=v});
+  document.querySelectorAll('[data-i-html]').forEach(function(el){var v=I[lang]&&I[lang][el.getAttribute('data-i-html')];if(v!==undefined)el.innerHTML=v});
+  document.querySelectorAll('[data-i-ph]').forEach(function(el){var v=I[lang]&&I[lang][el.getAttribute('data-i-ph')];if(v!==undefined)el.placeholder=v});
+  document.getElementById('q').placeholder=t('searchPh');
+  document.querySelectorAll('.langs button').forEach(function(b){b.classList.toggle('on',b.dataset.lang===lang)});
+  buildCatTiles();buildFilters();render();renderFeatured();renderHeroRows();renderBrands();
+}
+document.querySelectorAll('.langs button').forEach(function(b){b.onclick=function(){lang=b.dataset.lang;try{localStorage.setItem('zrxic_lang',lang)}catch(e){};applyLang()}});
+
+function uniq(a){return [...new Set(a)].sort()}
+function catIconSvg(c,icon){return '<svg width="46" height="46" viewBox="0 0 48 48" fill="none"><rect x="9" y="9" width="30" height="30" rx="5" stroke="#00d4ff" stroke-width="1.6"/><rect x="16" y="16" width="16" height="16" rx="3" stroke="#0088bf" stroke-width="1.2"/><path d="M15 4v5M24 4v5M33 4v5M15 39v5M24 39v5M33 39v5M4 15h5M4 24h5M4 33h5M39 15h5M39 24h5M39 33h5" stroke="#00d4ff" stroke-width="1.4" stroke-linecap="round"/></svg>'}
+function buildCatTiles(){
+  var counts={};PARTS.forEach(function(p){counts[p[2]]=(counts[p[2]]||0)+1});
+  CAT_EN.forEach(function(c){if(!counts[c])return});
+  document.getElementById('catTiles').innerHTML=CAT_EN.filter(function(c){return counts[c]}).map(function(c){
+    return '<div class="cat" onclick="pickCat(\''+c.replace(/'/g,"\\'")+'\')"><div class="ic">'+CAT_ICON[c]+'</div><b>'+tc(c)+'</b><span>'+counts[c]+' '+t('partsWord')+'</span></div>';
+  }).join('');
+}
+function pickCat(c){fCat=c;fBrand=null;document.getElementById('catalog').scrollIntoView();buildFilters();render()}
+function buildFilters(){
+  var cf=document.getElementById('catFilters'),bf=document.getElementById('brandFilters');
+  var cats=uniq(PARTS.map(function(p){return p[2]})),brands=uniq(PARTS.map(function(p){return p[0]}).filter(function(b){return b!=='-'}));
+  cf.innerHTML='<button data-c="" class="'+(fCat?'':'on')+'">'+t('all')+' <span class="cnt">'+PARTS.length+'</span></button>'+cats.map(function(c){return '<button data-c="'+c+'" class="'+(fCat===c?'on':'')+'">'+tc(c)+' <span class="cnt">'+PARTS.filter(function(p){return p[2]===c}).length+'</span></button>'}).join('');
+  bf.innerHTML='<button data-b="" class="'+(fBrand?'':'on')+'">'+t('allBrands')+'</button>'+brands.map(function(b){return '<button data-b="'+b+'" class="'+(fBrand===b?'on':'')+'">'+b+'</button>'}).join('');
+  cf.querySelectorAll('button').forEach(function(el){el.onclick=function(){fCat=el.dataset.c||null;cf.querySelectorAll('button').forEach(function(x){x.classList.remove('on')});el.classList.add('on');render()}});
+  bf.querySelectorAll('button').forEach(function(el){el.onclick=function(){fBrand=el.dataset.b||null;bf.querySelectorAll('button').forEach(function(x){x.classList.remove('on')});el.classList.add('on');render()}});
+}
+function filtered(){
+  var q=document.getElementById('q').value.trim().toUpperCase();
+  return PARTS.filter(function(p){return (!fCat||p[2]===fCat)&&(!fBrand||p[0]===fBrand)&&(!q||p[0].toUpperCase().indexOf(q)>=0||p[1].toUpperCase().indexOf(q)>=0)});
+}
+function card(p,feat){
+  var key=p[1],ini=cart.has(key);
+  return '<div class="card">'+(feat?'<span class="badge-new">★</span>':'')+
+   '<div class="thumb">'+catIconSvg()+'</div>'+
+   '<div class="brand">'+(p[0]==='-'?'—':p[0])+'</div><div class="mpn">'+p[1]+'</div>'+
+   '<span class="cat-tag">'+tc(p[2])+'</span>'+
+   '<div class="price">'+t('priceOnReq')+'<small>'+t('quote24')+'</small></div>'+
+   '<button class="add '+(ini?'done':'')+'" onclick="addPart(this)" data-m="'+key.replace(/'/g,"\\'")+'">'+(ini?t('added'):'+ '+t('add'))+'</button></div>';
+}
+function render(){
+  var list=filtered();
+  document.getElementById('count').textContent=list.length+' '+(list.length===1?t('partWord'):t('partsWord'))+' '+t('inList');
+  document.getElementById('grid').innerHTML=list.length?list.map(function(p){return card(p,false)}).join(''):'<div class="empty">'+t('noMatch')+'</div>';
+}
+function renderFeatured(){
+  document.getElementById('featGrid').innerHTML=PARTS.slice(0,4).map(function(p){return card(p,true)}).join('');
+}
+function renderHeroRows(){
+  document.getElementById('heroRows').innerHTML=PARTS.slice(0,5).map(function(p){return '<div class="mini-row"><div><div class="br">'+(p[0]==='-'?'—':p[0])+'</div><div class="mpn">'+p[1]+'</div></div><span class="rq">'+t('priceOnReq')+'</span></div>'}).join('');
+}
+function renderBrands(){
+  var bs=uniq(PARTS.map(function(p){return p[0]}).filter(function(b){return b!=='-'}));
+  document.getElementById('brandWall').innerHTML=bs.map(function(b){return '<div class="brand-chip">'+b+'</div>'}).join('');
+}
+function addPart(el){var m=el.dataset.m;cart.has(m)?cart.delete(m):cart.add(m);updateBadge();render();renderFeatured()}
+function updateBadge(){document.getElementById('badge').textContent=cart.size}
+function openCart(){
+  document.getElementById('items').innerHTML=cart.size?[...cart].map(function(m){
+    var p=PARTS.find(function(x){return x[1]===m});
+    return '<div class="item"><div><b>'+p[1]+'</b><br><span>'+(p[0]==='-'?'—':p[0])+' · '+tc(p[2])+'</span></div><button onclick="rm(\''+m.replace(/'/g,"\\'")+'\')">✕</button></div>';
+  }).join(''):'<div class="empty">'+t('noMatch')+'</div>';
+  document.getElementById('drawer').classList.add('open');
+}
+function rm(m){cart.delete(m);updateBadge();render();renderFeatured();openCart()}
+function closeCart(){document.getElementById('drawer').classList.remove('open')}
+function sendRFQ(){
+  var lines=[...cart].map(function(m){var p=PARTS.find(function(x){return x[1]===m});return (p[0]==='-'?'':p[0]+' ')+p[1]});
+  var body=t('mailHead')+'%0D%0A%0D%0A'+t('mailBody')+'%0D%0A'+lines.map(function(l,i){return (i+1)+'. '+l}).join('%0D%0A')+'%0D%0A%0D%0A'+encodeURIComponent(document.getElementById('note').value)+'%0D%0A%0D%0A'+t('mailTarget')+'%0D%0A%0D%0A'+t('mailRegard');
+  window.location.href='mailto:zhouguitao@zrxic-chip.com?subject='+encodeURIComponent(t('mailSub'))+'&body='+body;
+}
+document.getElementById('q').addEventListener('input',render);
+document.getElementById('drawer').addEventListener('click',function(e){if(e.target.id==='drawer')closeCart()});
+try{var sv=localStorage.getItem('zrxic_lang');if(sv&&I[sv])lang=sv}catch(e){}
+applyLang();updateBadge();
+</script>
 </body>
 </html>
