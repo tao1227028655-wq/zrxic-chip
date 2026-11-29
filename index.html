@@ -146,6 +146,14 @@ header{position:sticky;top:0;z-index:60;background:#fff;box-shadow:0 2px 14px rg
 .d-pdf h4{font-size:.9rem;color:#16263d;margin-bottom:10px;display:flex;align-items:center;gap:8px}
 .pdf-frame{width:100%;height:360px;border:1px solid var(--border);border-radius:8px;background:#f4f7fb}
 .pdf-fallback{font-size:.8rem;color:var(--text2);margin-top:8px}
+.ds-card{display:flex;align-items:center;gap:16px;border:1px solid var(--border);border-radius:10px;padding:20px;background:linear-gradient(135deg,#f8fbff,#eef5ff);min-height:150px}
+.ds-ic{width:56px;height:64px;flex:0 0 56px;background:#fff;border:1px solid #d9e6f7;border-radius:6px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--accent2);font-weight:800;font-size:.72rem;box-shadow:0 2px 8px rgba(20,50,90,.08)}
+.ds-ic svg{width:26px;height:30px;margin-bottom:4px}
+.ds-info{flex:1;min-width:0}
+.ds-info b{display:block;color:#16263d;font-size:1rem;margin-bottom:4px;word-break:break-all}
+.ds-info span{display:block;color:var(--text2);font-size:.8rem;margin-bottom:12px}
+.ds-btn{display:inline-flex;align-items:center;gap:6px;background:var(--accent);color:#fff;border-radius:6px;padding:9px 16px;font-size:.85rem;font-weight:600;text-decoration:none;transition:.2s}
+.ds-btn:hover{background:#0f57bd;color:#fff;transform:translateY(-1px)}
 .detail-sec-t{font-size:.78rem;letter-spacing:1px;text-transform:uppercase;color:var(--text2);font-weight:700;margin-bottom:12px}
 @media(max-width:820px){.detail-body{grid-template-columns:1fr}.detail-left{border-right:none;border-bottom:1px solid var(--border)}}
 
@@ -658,9 +666,9 @@ const I={
 };
 
 const DETAIL_I18N={
- en:{spec:"Specifications",brand:"Brand",mpn:"Part Number",pkg:"Package",cat:"Category",datasheet:"Datasheet",datasheetNote:"Official datasheet / product page from the manufacturer. Right-click to save PDF.",noDs:"Datasheet available on request",add:"Add to RFQ",added:"Added",price:"Price",onReq:"On request",lcsc:"Ref. No."},
- zh:{spec:"商品参数",brand:"品牌",mpn:"商品型号",pkg:"商品封装",cat:"商品目录",datasheet:"数据手册",datasheetNote:"原厂官方数据手册 / 产品页，右键可另存 PDF。",noDs:"数据手册可询价获取",add:"加入询价单",added:"已加入",price:"价格",onReq:"询价",lcsc:"商品编号"},
- ru:{spec:"Характеристики",brand:"Бренд",mpn:"Артикул",pkg:"Корпус",cat:"Категория",datasheet:"Datasheet",datasheetNote:"Официальный datasheet производителя. Правый клик — сохранить PDF.",noDs:"Datasheet по запросу",add:"В запрос",added:"Добавлено",price:"Цена",onReq:"По запросу",lcsc:"№ позиции"}
+ en:{spec:"Specifications",brand:"Brand",mpn:"Part Number",pkg:"Package",cat:"Category",datasheet:"Datasheet",datasheetNote:"Official datasheet from the manufacturer.",openDs:"View manufacturer datasheet ↗",noDs:"Datasheet available on request",add:"Add to RFQ",added:"Added",price:"Price",onReq:"On request",lcsc:"Ref. No."},
+ zh:{spec:"商品参数",brand:"品牌",mpn:"商品型号",pkg:"商品封装",cat:"商品目录",datasheet:"数据手册",datasheetNote:"原厂官方数据手册，点击在新窗口查看。",openDs:"查看原厂数据手册 ↗",noDs:"数据手册可询价获取",add:"加入询价单",added:"已加入",price:"价格",onReq:"询价",lcsc:"商品编号"},
+ ru:{spec:"Характеристики",brand:"Бренд",mpn:"Артикул",pkg:"Корпус",cat:"Категория",datasheet:"Datasheet",datasheetNote:"Официальный datasheet производителя.",openDs:"Открыть datasheet производителя ↗",noDs:"Datasheet по запросу",add:"В запрос",added:"Добавлено",price:"Цена",onReq:"По запросу",lcsc:"№ позиции"}
 };
 function dt(k){return (DETAIL_I18N[lang]&&DETAIL_I18N[lang][k])||DETAIL_I18N.en[k]||k}
 const CAT_I18N={en:{},zh:{},ru:{}};
@@ -754,8 +762,10 @@ function openDetail(m){
   document.getElementById('dPdfTitle').textContent=dt('datasheet');
   var box=document.getElementById('dPdfContent');
   if(p[5]){
-    box.innerHTML='<iframe class="pdf-frame" src="'+p[5]+'" title="datasheet" loading="lazy"></iframe>'+
-      '<div class="pdf-fallback">'+dt('datasheetNote')+' <a href="'+p[5]+'" target="_blank" rel="noopener">↗ PDF</a></div>';
+    var pdfIcon='<svg viewBox="0 0 24 28" fill="none"><path d="M3 1h12l6 6v20H3z" stroke="currentColor" stroke-width="1.6"/><path d="M15 1v6h6" stroke="currentColor" stroke-width="1.6"/><path d="M7 14h10M7 18h10M7 22h6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>';
+    box.innerHTML='<div class="ds-card"><div class="ds-ic">'+pdfIcon+'PDF</div>'+
+      '<div class="ds-info"><b>'+p[0]+' '+p[1]+'</b><span>'+dt('datasheetNote')+'</span>'+
+      '<a class="ds-btn" href="'+p[5]+'" target="_blank" rel="noopener">'+dt('openDs')+'</a></div></div>';
   }else{
     box.innerHTML='<div class="pdf-fallback">'+dt('noDs')+'</div>';
   }
