@@ -1,1 +1,882 @@
-[{"b": "Hitano", "m": "MFR025FTB-47R", "c": "电阻", "q": "100", "p": "轴向插件", "spec": "金属膜电阻 47Ω 1/4W ±1%", "sn": "", "price": "询价"}, {"b": "KLS Electronic", "m": "KLS6-MF-1/4W-33R-F", "c": "电阻", "q": "200", "p": "轴向插件", "spec": "金属膜电阻 33Ω 1/4W ±1%", "sn": "", "price": "询价"}, {"b": "Infineon", "m": "IKW40N120H3FKSA1", "c": "IGBT", "q": "200", "p": "TO-247-3", "spec": "1200V 40A IGBT，带反并联二极管，Vce(sat)2.05V，483W", "sn": "", "price": "询价"}, {"b": "Vishay", "m": "VS-60EPU04-N3", "c": "二极管", "q": "200", "p": "TO-247-2", "spec": "快恢复二极管 400V 60A，Trr 85ns，Vf 1.05V@60A", "sn": "C335784", "price": "询价"}, {"b": "Yageo", "m": "SQP500JB-56R", "c": "电阻", "q": "100", "p": "轴向 22x9.5mm", "spec": "水泥电阻 56Ω ±5% 5W，阻燃绕线", "sn": "C1364737", "price": "询价"}, {"b": "TDK", "m": "CK45-B3FD222KYGNA", "c": "电容", "q": "100", "p": "直插圆板 D12.5mm P7.5mm", "spec": "高压陶瓷电容 2.2nF(2200pF) ±10% 3kVDC，B特性", "sn": "", "price": "询价"}, {"b": "Infineon", "m": "IRF640NPBF", "c": "MOSFET", "q": "120", "p": "TO-220", "spec": "N沟道MOSFET 200V 18A，Rds(on)150mΩ@10V，150W", "sn": "", "price": "询价"}, {"b": "Diodes", "m": "ZTX653", "c": "晶体管", "q": "200", "p": "TO-92-3", "spec": "NPN中功率晶体管 100V 2A 1W，fT 175MHz", "sn": "", "price": "询价"}, {"b": "Lite-on", "m": "LTV-817-A", "c": "光耦", "q": "100", "p": "DIP-4", "spec": "单通道晶体管输出光耦，隔离5000Vrms，CTR 80-160%，Vceo 35V", "sn": "", "price": "询价"}, {"b": "-", "m": "49S 0.20T", "c": "晶振", "q": "200", "p": "HC-49S 直插", "spec": "直插晶振，频率/负载参数以原厂规格书为准", "sn": "", "price": "询价"}, {"b": "-", "m": "OL7272LF", "c": "IC", "q": "10", "p": "-", "spec": "集成电路，详细参数以原厂规格书为准", "sn": "", "price": "询价"}, {"b": "LS/LG", "m": "G7M-DR60A", "c": "PLC模块", "q": "2", "p": "-", "spec": "GLOFA-GM7 主控模块，36点DC输入/24点继电器输出，AC100-240V", "sn": "", "price": "询价"}, {"b": "DUCATI Energia", "m": "416.17.25", "c": "模块", "q": "1", "p": "-", "spec": "燃烧控制器模块，参数以原厂规格书为准", "sn": "", "price": "询价"}, {"b": "DUCATI Energia", "m": "416.15.25", "c": "模块", "q": "1", "p": "-", "spec": "燃烧控制器模块，参数以原厂规格书为准", "sn": "", "price": "询价"}, {"b": "Danfoss", "m": "071N0808", "c": "模块", "q": "1", "p": "-", "spec": "燃烧器控制部件，参数以原厂规格书为准", "sn": "", "price": "询价"}, {"b": "BRAHMA", "m": "TGRD71 18047053", "c": "模块", "q": "2", "p": "-", "spec": "TGRD71 系列燃烧控制器，参数以原厂规格书为准", "sn": "", "price": "询价"}, {"b": "MediaTek", "m": "MT8766V", "c": "IC", "q": "1000", "p": "BGA", "spec": "4G LTE Cat-4 IoT SoC，四核Cortex-A53/A55 2GHz，14nm，FHD+@60Hz，WiFi5/BT5/GNSS", "sn": "", "price": "询价"}, {"b": "IXYS", "m": "DAA200X1800NA", "c": "二极管", "q": "75", "p": "SOT-227B", "spec": "雪崩整流二极管模块(2路独立) 1800V 100A×2，Vf 1.24V@100A", "sn": "", "price": "询价"}, {"b": "MediaTek", "m": "MT9800GLPTCH", "c": "IC", "q": "9200", "p": "BGA", "spec": "联发科集成电路，详细参数以原厂规格书为准", "sn": "", "price": "询价"}, {"b": "Espressif", "m": "ESP32-S3R8", "c": "MCU/WiFi", "q": "100", "p": "QFN-56 7x7mm", "spec": "双核LX7 240MHz，Wi-Fi+BLE5，8MB PSRAM，45 GPIO", "sn": "", "price": "询价"}, {"b": "Analog Devices", "m": "HMC8205BF10", "c": "IC", "q": "500", "p": "LDCC-10", "spec": "RF功率放大器 3-6GHz，Psat 46dBm，增益28dB，50V", "sn": "", "price": "询价"}, {"b": "Xilinx", "m": "SM-K26-XCL2GI-ED", "c": "FPGA模块", "q": "10", "p": "SOM 77x60mm", "spec": "Kria K26工业级SOM，Zynq UltraScale+，4GB DDR4/16GB eMMC，-40~100℃", "sn": "", "price": "询价"}, {"b": "Broadcom", "m": "BCM89830A0BWMLG", "c": "IC", "q": "40000", "p": "BGA", "spec": "单口车载以太网收发器(1000BASE-T1)，媒体/网络应用", "sn": "", "price": "询价"}, {"b": "Skyworks", "m": "SI2400-KS", "c": "IC", "q": "100", "p": "SOIC-16", "spec": "ISOmodem 调制解调器 2.4kbps，3-5.25V，V.21/V.22/V.23（停产）", "sn": "", "price": "询价"}, {"b": "Panasonic", "m": "MA2C85600E", "c": "二极管", "q": "10", "p": "DO-34", "spec": "通用/波段开关二极管 35V 100mA，Vf 1V@100mA（停产）", "sn": "", "price": "询价"}, {"b": "Analog Devices", "m": "AD7960BCPZ", "c": "ADC", "q": "320", "p": "LFCSP-32 5x5mm", "spec": "18位 5MSPS SAR ADC，真差分±4.096V/±5V，SNR 99dB，LVDS接口", "sn": "", "price": "询价"}, {"b": "Microchip", "m": "PIC16F870-I/SP", "c": "MCU", "q": "0", "p": "DIP-28", "spec": "8位MCU 20MHz，3.5KB Flash/128B RAM，22 IO，5x10b ADC", "sn": "", "price": "询价"}, {"b": "STMicroelectronics", "m": "STM32G441KBU6", "c": "MCU", "q": "0", "p": "UFQFPN-32 5x5mm", "spec": "Cortex-M4 170MHz，128KB Flash/32KB SRAM，FPU/CORDIC/FMAC", "sn": "", "price": "询价"}]
+[
+  {
+    "b": "Hitano",
+    "m": "MFR025FTB-47R",
+    "c": "电阻",
+    "q": "100",
+    "p": "轴向插件",
+    "spec": "金属膜电阻 47Ω 1/4W ±1%",
+    "sn": "",
+    "price": "询价"
+  },
+  {
+    "b": "KLS Electronic",
+    "m": "KLS6-MF-1/4W-33R-F",
+    "c": "电阻",
+    "q": "200",
+    "p": "轴向插件",
+    "spec": "金属膜电阻 33Ω 1/4W ±1%",
+    "sn": "",
+    "price": "询价"
+  },
+  {
+    "b": "Infineon",
+    "m": "IKW40N120H3FKSA1",
+    "c": "IGBT",
+    "q": "200",
+    "p": "TO-247-3",
+    "spec": "1200V 40A IGBT，带反并联二极管，Vce(sat)2.05V，483W",
+    "sn": "",
+    "price": "询价"
+  },
+  {
+    "b": "Vishay",
+    "m": "VS-60EPU04-N3",
+    "c": "二极管",
+    "q": "200",
+    "p": "TO-247-2",
+    "spec": "快恢复二极管 400V 60A，Trr 85ns，Vf 1.05V@60A",
+    "sn": "C335784",
+    "price": "询价"
+  },
+  {
+    "b": "Yageo",
+    "m": "SQP500JB-56R",
+    "c": "电阻",
+    "q": "100",
+    "p": "轴向 22x9.5mm",
+    "spec": "水泥电阻 56Ω ±5% 5W，阻燃绕线",
+    "sn": "C1364737",
+    "price": "询价"
+  },
+  {
+    "b": "TDK",
+    "m": "CK45-B3FD222KYGNA",
+    "c": "电容",
+    "q": "100",
+    "p": "直插圆板 D12.5mm P7.5mm",
+    "spec": "高压陶瓷电容 2.2nF(2200pF) ±10% 3kVDC，B特性",
+    "sn": "",
+    "price": "询价"
+  },
+  {
+    "b": "Infineon",
+    "m": "IRF640NPBF",
+    "c": "MOSFET",
+    "q": "120",
+    "p": "TO-220",
+    "spec": "N沟道MOSFET 200V 18A，Rds(on)150mΩ@10V，150W",
+    "sn": "",
+    "price": "询价"
+  },
+  {
+    "b": "Diodes",
+    "m": "ZTX653",
+    "c": "晶体管",
+    "q": "200",
+    "p": "TO-92-3",
+    "spec": "NPN中功率晶体管 100V 2A 1W，fT 175MHz",
+    "sn": "",
+    "price": "询价"
+  },
+  {
+    "b": "Lite-on",
+    "m": "LTV-817-A",
+    "c": "光耦",
+    "q": "100",
+    "p": "DIP-4",
+    "spec": "单通道晶体管输出光耦，隔离5000Vrms，CTR 80-160%，Vceo 35V",
+    "sn": "",
+    "price": "询价"
+  },
+  {
+    "b": "-",
+    "m": "49S 0.20T",
+    "c": "晶振",
+    "q": "200",
+    "p": "HC-49S 直插",
+    "spec": "直插晶振，频率/负载参数以原厂规格书为准",
+    "sn": "",
+    "price": "询价"
+  },
+  {
+    "b": "-",
+    "m": "OL7272LF",
+    "c": "IC",
+    "q": "10",
+    "p": "-",
+    "spec": "集成电路，详细参数以原厂规格书为准",
+    "sn": "",
+    "price": "询价"
+  },
+  {
+    "b": "LS/LG",
+    "m": "G7M-DR60A",
+    "c": "PLC模块",
+    "q": "2",
+    "p": "-",
+    "spec": "GLOFA-GM7 主控模块，36点DC输入/24点继电器输出，AC100-240V",
+    "sn": "",
+    "price": "询价"
+  },
+  {
+    "b": "DUCATI Energia",
+    "m": "416.17.25",
+    "c": "模块",
+    "q": "1",
+    "p": "-",
+    "spec": "燃烧控制器模块，参数以原厂规格书为准",
+    "sn": "",
+    "price": "询价"
+  },
+  {
+    "b": "DUCATI Energia",
+    "m": "416.15.25",
+    "c": "模块",
+    "q": "1",
+    "p": "-",
+    "spec": "燃烧控制器模块，参数以原厂规格书为准",
+    "sn": "",
+    "price": "询价"
+  },
+  {
+    "b": "Danfoss",
+    "m": "071N0808",
+    "c": "模块",
+    "q": "1",
+    "p": "-",
+    "spec": "燃烧器控制部件，参数以原厂规格书为准",
+    "sn": "",
+    "price": "询价"
+  },
+  {
+    "b": "BRAHMA",
+    "m": "TGRD71 18047053",
+    "c": "模块",
+    "q": "2",
+    "p": "-",
+    "spec": "TGRD71 系列燃烧控制器，参数以原厂规格书为准",
+    "sn": "",
+    "price": "询价"
+  },
+  {
+    "b": "MediaTek",
+    "m": "MT8766V",
+    "c": "IC",
+    "q": "1000",
+    "p": "BGA",
+    "spec": "4G LTE Cat-4 IoT SoC，四核Cortex-A53/A55 2GHz，14nm，FHD+@60Hz，WiFi5/BT5/GNSS",
+    "sn": "",
+    "price": "询价"
+  },
+  {
+    "b": "IXYS",
+    "m": "DAA200X1800NA",
+    "c": "二极管",
+    "q": "75",
+    "p": "SOT-227B",
+    "spec": "雪崩整流二极管模块(2路独立) 1800V 100A×2，Vf 1.24V@100A",
+    "sn": "",
+    "price": "询价"
+  },
+  {
+    "b": "MediaTek",
+    "m": "MT9800GLPTCH",
+    "c": "IC",
+    "q": "9200",
+    "p": "BGA",
+    "spec": "联发科集成电路，详细参数以原厂规格书为准",
+    "sn": "",
+    "price": "询价"
+  },
+  {
+    "b": "Espressif",
+    "m": "ESP32-S3R8",
+    "c": "MCU/WiFi",
+    "q": "100",
+    "p": "QFN-56 7x7mm",
+    "spec": "双核LX7 240MHz，Wi-Fi+BLE5，8MB PSRAM，45 GPIO",
+    "sn": "",
+    "price": "询价"
+  },
+  {
+    "b": "Analog Devices",
+    "m": "HMC8205BF10",
+    "c": "IC",
+    "q": "500",
+    "p": "LDCC-10",
+    "spec": "RF功率放大器 3-6GHz，Psat 46dBm，增益28dB，50V",
+    "sn": "",
+    "price": "询价"
+  },
+  {
+    "b": "Xilinx",
+    "m": "SM-K26-XCL2GI-ED",
+    "c": "FPGA模块",
+    "q": "10",
+    "p": "SOM 77x60mm",
+    "spec": "Kria K26工业级SOM，Zynq UltraScale+，4GB DDR4/16GB eMMC，-40~100℃",
+    "sn": "",
+    "price": "询价"
+  },
+  {
+    "b": "Broadcom",
+    "m": "BCM89830A0BWMLG",
+    "c": "IC",
+    "q": "40000",
+    "p": "BGA",
+    "spec": "单口车载以太网收发器(1000BASE-T1)，媒体/网络应用",
+    "sn": "",
+    "price": "询价"
+  },
+  {
+    "b": "Skyworks",
+    "m": "SI2400-KS",
+    "c": "IC",
+    "q": "100",
+    "p": "SOIC-16",
+    "spec": "ISOmodem 调制解调器 2.4kbps，3-5.25V，V.21/V.22/V.23（停产）",
+    "sn": "",
+    "price": "询价"
+  },
+  {
+    "b": "Panasonic",
+    "m": "MA2C85600E",
+    "c": "二极管",
+    "q": "10",
+    "p": "DO-34",
+    "spec": "通用/波段开关二极管 35V 100mA，Vf 1V@100mA（停产）",
+    "sn": "",
+    "price": "询价"
+  },
+  {
+    "b": "Analog Devices",
+    "m": "AD7960BCPZ",
+    "c": "ADC",
+    "q": "320",
+    "p": "LFCSP-32 5x5mm",
+    "spec": "18位 5MSPS SAR ADC，真差分±4.096V/±5V，SNR 99dB，LVDS接口",
+    "sn": "",
+    "price": "询价"
+  },
+  {
+    "b": "Microchip",
+    "m": "PIC16F870-I/SP",
+    "c": "MCU",
+    "q": "0",
+    "p": "DIP-28",
+    "spec": "8位MCU 20MHz，3.5KB Flash/128B RAM，22 IO，5x10b ADC",
+    "sn": "",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32G441KBU6",
+    "c": "MCU",
+    "q": "0",
+    "p": "UFQFPN-32 5x5mm",
+    "spec": "Cortex-M4 170MHz，128KB Flash/32KB SRAM，FPU/CORDIC/FMAC",
+    "sn": "",
+    "price": "询价"
+  },
+  {
+    "b": "R+O",
+    "m": "SR560",
+    "c": "Diode",
+    "q": "",
+    "p": "DO-201AD",
+    "spec": "肖特基二极管 · DO-201AD · 立创编号 C47345501",
+    "sn": "C47345501",
+    "price": "询价"
+  },
+  {
+    "b": "R+O",
+    "m": "SR340",
+    "c": "Diode",
+    "q": "",
+    "p": "DO-201AD",
+    "spec": "肖特基二极管 · DO-201AD · 立创编号 C47345506",
+    "sn": "C47345506",
+    "price": "询价"
+  },
+  {
+    "b": "R+O",
+    "m": "1N5822",
+    "c": "Diode",
+    "q": "",
+    "p": "DO-201AD",
+    "spec": "肖特基二极管 · DO-201AD · 立创编号 C47345510",
+    "sn": "C47345510",
+    "price": "询价"
+  },
+  {
+    "b": "R+O",
+    "m": "SR3200",
+    "c": "Diode",
+    "q": "",
+    "p": "DO-201AD",
+    "spec": "肖特基二极管 · DO-201AD · 立创编号 C47345512",
+    "sn": "C47345512",
+    "price": "询价"
+  },
+  {
+    "b": "Analog Devices",
+    "m": "AD7192BRUZ-REEL",
+    "c": "ADC",
+    "q": "",
+    "p": "TSSOP-24",
+    "spec": "模数转换芯片ADC · TSSOP-24 · 立创编号 C392902",
+    "sn": "C392902",
+    "price": "询价"
+  },
+  {
+    "b": "Analog Devices",
+    "m": "AD7124-4BRUZ-RL7",
+    "c": "ADC",
+    "q": "",
+    "p": "TSSOP-24",
+    "spec": "模数转换芯片ADC · TSSOP-24 · 立创编号 C462194",
+    "sn": "C462194",
+    "price": "询价"
+  },
+  {
+    "b": "IDCHIP",
+    "m": "AD24C02",
+    "c": "IC",
+    "q": "",
+    "p": "SOT-23-5",
+    "spec": "EEPROM · SOT-23-5 · 立创编号 C5125083",
+    "sn": "C5125083",
+    "price": "询价"
+  },
+  {
+    "b": "Analog Devices",
+    "m": "AD8605ARTZ-REEL7",
+    "c": "IC",
+    "q": "",
+    "p": "SOT-23-5",
+    "spec": "精密运放 · SOT-23-5 · 立创编号 C9641",
+    "sn": "C9641",
+    "price": "询价"
+  },
+  {
+    "b": "Analog Devices",
+    "m": "AD7689BCPZRL7",
+    "c": "ADC",
+    "q": "",
+    "p": "LFCSP-20(4x4)",
+    "spec": "模数转换芯片ADC · LFCSP-20(4x4) · 立创编号 C706705",
+    "sn": "C706705",
+    "price": "询价"
+  },
+  {
+    "b": "Analog Devices",
+    "m": "AD623ARZ-R7",
+    "c": "IC",
+    "q": "",
+    "p": "SOIC-8",
+    "spec": "仪表放大器 · SOIC-8 · 立创编号 C9676",
+    "sn": "C9676",
+    "price": "询价"
+  },
+  {
+    "b": "Analog Devices",
+    "m": "AD7190BRUZ-REEL",
+    "c": "ADC",
+    "q": "",
+    "p": "TSSOP-24",
+    "spec": "模拟前端(AFE) · TSSOP-24 · 立创编号 C19566",
+    "sn": "C19566",
+    "price": "询价"
+  },
+  {
+    "b": "Analog Devices",
+    "m": "AD8628ARTZ-REEL7",
+    "c": "IC",
+    "q": "",
+    "p": "SOT-23-5",
+    "spec": "精密运放 · SOT-23-5 · 立创编号 C29309",
+    "sn": "C29309",
+    "price": "询价"
+  },
+  {
+    "b": "Analog Devices",
+    "m": "AD7606BSTZ",
+    "c": "ADC",
+    "q": "",
+    "p": "LQFP-64(10x10)",
+    "spec": "ADC/DAC-专用型 · LQFP-64(10x10) · 立创编号 C398827",
+    "sn": "C398827",
+    "price": "询价"
+  },
+  {
+    "b": "Analog Devices",
+    "m": "AD7124-8BCPZ-RL7",
+    "c": "ADC",
+    "q": "",
+    "p": "LFCSP-32(5x5)",
+    "spec": "模数转换芯片ADC · LFCSP-32(5x5) · 立创编号 C578388",
+    "sn": "C578388",
+    "price": "询价"
+  },
+  {
+    "b": "Analog Devices",
+    "m": "AD8066ARZ-R7",
+    "c": "IC",
+    "q": "",
+    "p": "SOIC-8",
+    "spec": "FET输入运放 · SOIC-8 · 立创编号 C9647",
+    "sn": "C9647",
+    "price": "询价"
+  },
+  {
+    "b": "Analog Devices",
+    "m": "AD8310ARMZ-REEL7",
+    "c": "IC",
+    "q": "",
+    "p": "MSOP-8",
+    "spec": "特殊功能放大器 · MSOP-8 · 立创编号 C42711",
+    "sn": "C42711",
+    "price": "询价"
+  },
+  {
+    "b": "Analog Devices",
+    "m": "AD5791BRUZ",
+    "c": "ADC",
+    "q": "",
+    "p": "TSSOP-20",
+    "spec": "数模转换芯片DAC · TSSOP-20 · 立创编号 C578299",
+    "sn": "C578299",
+    "price": "询价"
+  },
+  {
+    "b": "Analog Devices",
+    "m": "AD620ARZ-REEL",
+    "c": "IC",
+    "q": "",
+    "p": "SOIC-8",
+    "spec": "仪表放大器 · SOIC-8 · 立创编号 C253558",
+    "sn": "C253558",
+    "price": "询价"
+  },
+  {
+    "b": "Analog Devices",
+    "m": "AD7792BRUZ-REEL",
+    "c": "ADC",
+    "q": "",
+    "p": "TSSOP-16",
+    "spec": "模数转换芯片ADC · TSSOP-16 · 立创编号 C27992",
+    "sn": "C27992",
+    "price": "询价"
+  },
+  {
+    "b": "Analog Devices",
+    "m": "AD8421ARZ-R7",
+    "c": "IC",
+    "q": "",
+    "p": "SOIC-8",
+    "spec": "仪表放大器 · SOIC-8 · 立创编号 C392903",
+    "sn": "C392903",
+    "price": "询价"
+  },
+  {
+    "b": "Analog Devices",
+    "m": "AD7616BSTZ",
+    "c": "ADC",
+    "q": "",
+    "p": "LQFP-80(14x14)",
+    "spec": "模数转换芯片ADC · LQFP-80(14x14) · 立创编号 C90062",
+    "sn": "C90062",
+    "price": "询价"
+  },
+  {
+    "b": "Analog Devices",
+    "m": "AD7799BRUZ-REEL",
+    "c": "ADC",
+    "q": "",
+    "p": "TSSOP-16",
+    "spec": "模数转换芯片ADC · TSSOP-16 · 立创编号 C9670",
+    "sn": "C9670",
+    "price": "询价"
+  },
+  {
+    "b": "Analog Devices",
+    "m": "AD8603AUJZ-REEL7",
+    "c": "IC",
+    "q": "",
+    "p": "TSOT-23-5",
+    "spec": "精密运放 · TSOT-23-5 · 立创编号 C14937",
+    "sn": "C14937",
+    "price": "询价"
+  },
+  {
+    "b": "Analog Devices",
+    "m": "AD7606BSTZ-RL",
+    "c": "ADC",
+    "q": "",
+    "p": "LQFP-64(10x10)",
+    "spec": "ADC/DAC-专用型 · LQFP-64(10x10) · 立创编号 C16725",
+    "sn": "C16725",
+    "price": "询价"
+  },
+  {
+    "b": "Analog Devices",
+    "m": "AD8253ARMZ-R7",
+    "c": "IC",
+    "q": "",
+    "p": "MSOP-10",
+    "spec": "仪表放大器 · MSOP-10 · 立创编号 C33836",
+    "sn": "C33836",
+    "price": "询价"
+  },
+  {
+    "b": "Analog Devices",
+    "m": "AD7682BCPZRL7",
+    "c": "ADC",
+    "q": "",
+    "p": "LFCSP-20(4x4)",
+    "spec": "模数转换芯片ADC · LFCSP-20(4x4) · 立创编号 C408274",
+    "sn": "C408274",
+    "price": "询价"
+  },
+  {
+    "b": "Analog Devices",
+    "m": "AD7606BBSTZ",
+    "c": "ADC",
+    "q": "",
+    "p": "LQFP-64(10x10)",
+    "spec": "ADC/DAC-专用型 · LQFP-64(10x10) · 立创编号 C443885",
+    "sn": "C443885",
+    "price": "询价"
+  },
+  {
+    "b": "Analog Devices",
+    "m": "AD8616ARMZ-REEL",
+    "c": "IC",
+    "q": "",
+    "p": "MSOP-8",
+    "spec": "精密运放 · MSOP-8 · 立创编号 C495278",
+    "sn": "C495278",
+    "price": "询价"
+  },
+  {
+    "b": "Analog Devices",
+    "m": "AD7124-8BCPZ",
+    "c": "ADC",
+    "q": "",
+    "p": "LFCSP-32(5x5)",
+    "spec": "模数转换芯片ADC · LFCSP-32(5x5) · 立创编号 C97314",
+    "sn": "C97314",
+    "price": "询价"
+  },
+  {
+    "b": "Analog Devices",
+    "m": "AD8221ARZ-R7",
+    "c": "IC",
+    "q": "",
+    "p": "SOIC-8",
+    "spec": "仪表放大器 · SOIC-8 · 立创编号 C13342",
+    "sn": "C13342",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32F103C8T6",
+    "c": "MCU",
+    "q": "",
+    "p": "LQFP-48(7x7)",
+    "spec": "单片机(MCU/MPU/SOC) · LQFP-48(7x7) · 立创编号 C8734",
+    "sn": "C8734",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32F030F4P6TR",
+    "c": "MCU",
+    "q": "",
+    "p": "TSSOP-20",
+    "spec": "单片机(MCU/MPU/SOC) · TSSOP-20 · 立创编号 C89040",
+    "sn": "C89040",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32F030C8T6",
+    "c": "MCU",
+    "q": "",
+    "p": "LQFP-48(7x7)",
+    "spec": "单片机(MCU/MPU/SOC) · LQFP-48(7x7) · 立创编号 C23922",
+    "sn": "C23922",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32F407VET6",
+    "c": "MCU",
+    "q": "",
+    "p": "LQFP-100(14x14)",
+    "spec": "单片机(MCU/MPU/SOC) · LQFP-100(14x14) · 立创编号 C28730",
+    "sn": "C28730",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32F103CBT6",
+    "c": "MCU",
+    "q": "",
+    "p": "LQFP-48(7x7)",
+    "spec": "单片机(MCU/MPU/SOC) · LQFP-48(7x7) · 立创编号 C8304",
+    "sn": "C8304",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32F103RCT6",
+    "c": "MCU",
+    "q": "",
+    "p": "LQFP-64(10x10)",
+    "spec": "单片机(MCU/MPU/SOC) · LQFP-64(10x10) · 立创编号 C8323",
+    "sn": "C8323",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32G031G8U6",
+    "c": "MCU",
+    "q": "",
+    "p": "UFQFPN-28(4x4)",
+    "spec": "单片机(MCU/MPU/SOC) · UFQFPN-28(4x4) · 立创编号 C432211",
+    "sn": "C432211",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32F030K6T6",
+    "c": "MCU",
+    "q": "",
+    "p": "LQFP-32(7x7)",
+    "spec": "单片机(MCU/MPU/SOC) · LQFP-32(7x7) · 立创编号 C46830",
+    "sn": "C46830",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32G030C8T6",
+    "c": "MCU",
+    "q": "",
+    "p": "LQFP-48(7x7)",
+    "spec": "单片机(MCU/MPU/SOC) · LQFP-48(7x7) · 立创编号 C529329",
+    "sn": "C529329",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32G070CBT6",
+    "c": "MCU",
+    "q": "",
+    "p": "LQFP-48(7x7)",
+    "spec": "单片机(MCU/MPU/SOC) · LQFP-48(7x7) · 立创编号 C529338",
+    "sn": "C529338",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32F103RET6",
+    "c": "MCU",
+    "q": "",
+    "p": "LQFP-64(10x10)",
+    "spec": "单片机(MCU/MPU/SOC) · LQFP-64(10x10) · 立创编号 C8322",
+    "sn": "C8322",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32L051C8T6",
+    "c": "MCU",
+    "q": "",
+    "p": "LQFP-48(7x7)",
+    "spec": "单片机(MCU/MPU/SOC) · LQFP-48(7x7) · 立创编号 C110878",
+    "sn": "C110878",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32F407VGT6",
+    "c": "MCU",
+    "q": "",
+    "p": "LQFP-100(14x14)",
+    "spec": "单片机(MCU/MPU/SOC) · LQFP-100(14x14) · 立创编号 C12345",
+    "sn": "C12345",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32G030K8T6",
+    "c": "MCU",
+    "q": "",
+    "p": "LQFP-32(7x7)",
+    "spec": "单片机(MCU/MPU/SOC) · LQFP-32(7x7) · 立创编号 C431631",
+    "sn": "C431631",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32G070RBT6",
+    "c": "MCU",
+    "q": "",
+    "p": "LQFP-64(10x10)",
+    "spec": "单片机(MCU/MPU/SOC) · LQFP-64(10x10) · 立创编号 C529340",
+    "sn": "C529340",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32G431CBT6",
+    "c": "MCU",
+    "q": "",
+    "p": "LQFP-48(7x7)",
+    "spec": "单片机(MCU/MPU/SOC) · LQFP-48(7x7) · 立创编号 C529355",
+    "sn": "C529355",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32F103VET6",
+    "c": "MCU",
+    "q": "",
+    "p": "LQFP-100(14x14)",
+    "spec": "单片机(MCU/MPU/SOC) · LQFP-100(14x14) · 立创编号 C8308",
+    "sn": "C8308",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32F103VCT6",
+    "c": "MCU",
+    "q": "",
+    "p": "LQFP-100(14x14)",
+    "spec": "单片机(MCU/MPU/SOC) · LQFP-100(14x14) · 立创编号 C8313",
+    "sn": "C8313",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32F103RBT6",
+    "c": "MCU",
+    "q": "",
+    "p": "LQFP-64(10x10)",
+    "spec": "单片机(MCU/MPU/SOC) · LQFP-64(10x10) · 立创编号 C8735",
+    "sn": "C8735",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32F405RGT6",
+    "c": "MCU",
+    "q": "",
+    "p": "LQFP-64(10x10)",
+    "spec": "单片机(MCU/MPU/SOC) · LQFP-64(10x10) · 立创编号 C15742",
+    "sn": "C15742",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32F407ZGT6",
+    "c": "MCU",
+    "q": "",
+    "p": "LQFP-144(20x20)",
+    "spec": "单片机(MCU/MPU/SOC) · LQFP-144(20x20) · 立创编号 C19156",
+    "sn": "C19156",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32F407ZET6",
+    "c": "MCU",
+    "q": "",
+    "p": "LQFP-144(20x20)",
+    "spec": "单片机(MCU/MPU/SOC) · LQFP-144(20x20) · 立创编号 C36869",
+    "sn": "C36869",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32G431CBU6",
+    "c": "MCU",
+    "q": "",
+    "p": "UFQFPN-48(7x7)",
+    "spec": "单片机(MCU/MPU/SOC) · UFQFPN-48(7x7) · 立创编号 C529356",
+    "sn": "C529356",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32F030CCT6",
+    "c": "MCU",
+    "q": "",
+    "p": "LQFP-48(7x7)",
+    "spec": "单片机(MCU/MPU/SOC) · LQFP-48(7x7) · 立创编号 C81787",
+    "sn": "C81787",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32L151C8T6A",
+    "c": "MCU",
+    "q": "",
+    "p": "LQFP-48(7x7)",
+    "spec": "单片机(MCU/MPU/SOC) · LQFP-48(7x7) · 立创编号 C95578",
+    "sn": "C95578",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32F303CBT6",
+    "c": "MCU",
+    "q": "",
+    "p": "LQFP-48(7x7)",
+    "spec": "单片机(MCU/MPU/SOC) · LQFP-48(7x7) · 立创编号 C108516",
+    "sn": "C108516",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32H750VBT6",
+    "c": "MCU",
+    "q": "",
+    "p": "LQFP-100(14x14)",
+    "spec": "单片机(MCU/MPU/SOC) · LQFP-100(14x14) · 立创编号 C404010",
+    "sn": "C404010",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32G431RBT6",
+    "c": "MCU",
+    "q": "",
+    "p": "LQFP-64(10x10)",
+    "spec": "单片机(MCU/MPU/SOC) · LQFP-64(10x10) · 立创编号 C431633",
+    "sn": "C431633",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32F107VCT6",
+    "c": "MCU",
+    "q": "",
+    "p": "LQFP-100(14x14)",
+    "spec": "单片机(MCU/MPU/SOC) · LQFP-100(14x14) · 立创编号 C8315",
+    "sn": "C8315",
+    "price": "询价"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "STM32F105RCT6",
+    "c": "MCU",
+    "q": "",
+    "p": "LQFP-64(10x10)",
+    "spec": "单片机(MCU/MPU/SOC) · LQFP-64(10x10) · 立创编号 C8345",
+    "sn": "C8345",
+    "price": "询价"
+  }
+]
