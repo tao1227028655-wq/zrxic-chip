@@ -567,7 +567,7 @@ function sendRFQ(){
 }
 document.getElementById('q').addEventListener('input',render);
 document.getElementById('drawer').addEventListener('click',function(e){if(e.target.id==='drawer')closeCart()});
-try{var sv=localStorage.getItem('zrxic_lang');if(sv&&I[sv])lang=sv}catch(e){}
+try{var urlLng=new URLSearchParams(location.search).get('lang');var sv=localStorage.getItem('zrxic_lang');if(urlLng&&I[urlLng])lang=urlLng;else if(sv&&I[sv])lang=sv}catch(e){}
 applyLang();updateBadge();
 </script>
 </body>
