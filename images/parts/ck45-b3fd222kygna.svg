@@ -8,6 +8,6 @@
 <rect x="14" y="14" width="372" height="272" rx="10" fill="#fbfcfe" stroke="#e8edf3"/>
 <text x="30" y="42" font-size="13" font-weight="700" fill="#1668dc">ZRXIC</text>
 <text x="370" y="42" text-anchor="end" font-size="10" fill="#98a2b3">Capacitor · Disc D12.5mm P7.5mm</text>
-<rect x="107.0" y="134.0" width="22" height="48" fill="url(#metal)"/><rect x="271.0" y="134.0" width="22" height="48" fill="url(#metal)"/><rect x="128.0" y="133.0" width="150" height="58" rx="4" fill="#1b2430" opacity=".14"/><rect x="125.0" y="129.0" width="150" height="58" rx="4" fill="#d8c9a9"/><text x="200" y="163" text-anchor="middle" font-size="13" fill="#4b5563">CK45-B3FD222KYGN</text>
+<circle cx="200" cy="148" r="68" fill="#d8c9a9" stroke="#aa9874" stroke-width="3"/><path d="M151 193v45M249 193v45" stroke="url(#metal)" stroke-width="6"/><text x="200" y="154" text-anchor="middle" font-size="14" fill="#4b4030">CK45-B3FD222KYGNA</text>
 <text x="200" y="270" text-anchor="middle" font-size="12" fill="#667085">CK45-B3FD222KYGNA</text>
 </svg>

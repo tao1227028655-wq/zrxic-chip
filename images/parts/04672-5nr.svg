@@ -8,6 +8,6 @@
 <rect x="14" y="14" width="372" height="272" rx="10" fill="#fbfcfe" stroke="#e8edf3"/>
 <text x="30" y="42" font-size="13" font-weight="700" fill="#1668dc">ZRXIC</text>
 <text x="370" y="42" text-anchor="end" font-size="10" fill="#98a2b3">Fuse · 1206</text>
-<rect x="108.0" y="133.0" width="22" height="50" fill="url(#metal)"/><rect x="270.0" y="133.0" width="22" height="50" fill="url(#metal)"/><rect x="129.0" y="132.0" width="148" height="60" rx="4" fill="#1b2430" opacity=".14"/><rect x="126.0" y="128.0" width="148" height="60" rx="4" fill="#3b4655"/><text x="200" y="163" text-anchor="middle" font-size="13" fill="#f3f6fa">04672.5NR</text>
+<rect x="112" y="130" width="176" height="56" rx="6" fill="#e8edf2" stroke="#9aa5b1" stroke-width="2"/><rect x="96" y="139" width="24" height="38" fill="url(#metal)"/><rect x="280" y="139" width="24" height="38" fill="url(#metal)"/><path d="M146 158h108" stroke="#9a5b32" stroke-width="4"/><text x="200" y="220" text-anchor="middle" font-size="12" fill="#667085">04672.5NR</text>
 <text x="200" y="270" text-anchor="middle" font-size="12" fill="#667085">04672.5NR</text>
 </svg>

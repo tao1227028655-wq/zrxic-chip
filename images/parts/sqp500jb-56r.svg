@@ -8,6 +8,6 @@
 <rect x="14" y="14" width="372" height="272" rx="10" fill="#fbfcfe" stroke="#e8edf3"/>
 <text x="30" y="42" font-size="13" font-weight="700" fill="#1668dc">ZRXIC</text>
 <text x="370" y="42" text-anchor="end" font-size="10" fill="#98a2b3">Resistor · Axial 22x9.5mm</text>
-<rect x="107.0" y="134.0" width="22" height="48" fill="url(#metal)"/><rect x="271.0" y="134.0" width="22" height="48" fill="url(#metal)"/><rect x="128.0" y="133.0" width="150" height="58" rx="4" fill="#1b2430" opacity=".14"/><rect x="125.0" y="129.0" width="150" height="58" rx="4" fill="#d8c9a9"/><text x="200" y="163" text-anchor="middle" font-size="13" fill="#4b5563">SQP500JB-56R</text>
+<path d="M30.0 158h58M312.0 158h58" stroke="url(#metal)" stroke-width="5"/><rect x="88.0" y="125.0" width="224" height="66" rx="10" fill="#d8c9a9" stroke="#aa9874" stroke-width="2"/><rect x="108.0" y="125.0" width="12" height="66" fill="#8b5e3c"/><rect x="142.0" y="125.0" width="12" height="66" fill="#8b5e3c"/><rect x="176.0" y="125.0" width="12" height="66" fill="#8b5e3c"/><rect x="210.0" y="125.0" width="12" height="66" fill="#8b5e3c"/><rect x="244.0" y="125.0" width="12" height="66" fill="#8b5e3c"/><text x="200" y="163" text-anchor="middle" font-size="13" fill="#3d3324">SQP500JB-56R</text>
 <text x="200" y="270" text-anchor="middle" font-size="12" fill="#667085">SQP500JB-56R</text>
 </svg>

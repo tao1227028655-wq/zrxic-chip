@@ -8,6 +8,6 @@
 <rect x="14" y="14" width="372" height="272" rx="10" fill="#fbfcfe" stroke="#e8edf3"/>
 <text x="30" y="42" font-size="13" font-weight="700" fill="#1668dc">ZRXIC</text>
 <text x="370" y="42" text-anchor="end" font-size="10" fill="#98a2b3">Capacitor · 0805</text>
-<rect x="123.0" y="137.0" width="22" height="42" fill="url(#metal)"/><rect x="255.0" y="137.0" width="22" height="42" fill="url(#metal)"/><rect x="144.0" y="136.0" width="118" height="52" rx="4" fill="#1b2430" opacity=".14"/><rect x="141.0" y="132.0" width="118" height="52" rx="4" fill="#d8c9a9"/><text x="200" y="163" text-anchor="middle" font-size="13" fill="#4b5563">GRM21BR71A106KE5</text>
+<rect x="128" y="112" width="144" height="94" rx="8" fill="#263241" stroke="#111827" stroke-width="3"/><rect x="136" y="102" width="128" height="16" rx="4" fill="#b9c3cf"/><rect x="116" y="128" width="22" height="62" fill="url(#metal)"/><rect x="262" y="128" width="22" height="62" fill="url(#metal)"/><text x="200" y="164" text-anchor="middle" font-size="14" fill="#fff">GRM21BR71A106KE51L</text>
 <text x="200" y="270" text-anchor="middle" font-size="12" fill="#667085">GRM21BR71A106KE51L</text>
 </svg>
