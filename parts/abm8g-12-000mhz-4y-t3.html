@@ -107,7 +107,7 @@ footer a{color:#8fc0ff}
 <div class="grid"><a data-partlink href="/parts/49s-0-20t.html"><img src="/images/parts/49s-0-20t.svg" alt="49S 0.20T"><span>49S 0.20T</span><small>—</small></a>
 <a data-partlink href="/parts/abm8g-16-000mhz-4y-t3.html"><img src="/images/parts/abm8g-16-000mhz-4y-t3.svg" alt="ABM8G-16.000MHZ-4Y-T3"><span>ABM8G-16.000MHZ-4Y-T3</span><small>Abracon</small></a>
 <a data-partlink href="/parts/cstce8m00g55-r0.html"><img src="/images/parts/cstce8m00g55-r0.svg" alt="CSTCE8M00G55-R0"><span>CSTCE8M00G55-R0</span><small>Kyocera</small></a>
-<a data-partlink href="/parts/mfr025ftb-47r.html"><img src="/images/parts/mfr025ftb-47r.svg" alt="MFR025FTB-47R"><span>MFR025FTB-47R</span><small>Hitano</small></a></div>
+<a data-partlink href="/parts/abm3-8-000mhz-4-1u-t3.html"><img src="/images/parts/abm3-8-000mhz-4-1u-t3.svg" alt="ABM3-8.000MHZ-4-1U-T3"><span>ABM3-8.000MHZ-4-1U-T3</span><small>Abracon</small></a></div>
 </main></div>
 <footer><div class="wrap">
 <span data-ui="footer">ZRXIC · Shenzhen Zhirui Xin Electronics — original electronic components, quote in 24h, delivery to Russia & CIS in 7–14 days.</span><br>
@@ -116,8 +116,14 @@ footer a{color:#8fc0ff}
 <script>
 (function(){
   var L=ZX_getLang();
+  var META={mpn:"ABM8G-12.000MHZ-4Y-T3",brand:"Abracon",cat:"Crystal",pkg:"SMD 3225-4P"};
   function apply(l){
     L=l;ZX_applyStatic(document,l);
+    document.title=ZX_productTitle(META.mpn,META.brand,META.cat,l);
+    var desc=ZX_productDesc(META.mpn,META.brand,META.cat,META.pkg,ZX_spec(META.mpn,l),l);
+    var m=document.querySelector('meta[name="description"]');if(m)m.setAttribute('content',desc);
+    var og=document.querySelector('meta[property="og:title"]');if(og)og.setAttribute('content',document.title);
+    var od=document.querySelector('meta[property="og:description"]');if(od)od.setAttribute('content',desc);
     document.querySelectorAll('.langs [data-lang]').forEach(function(el){
       el.onclick=function(e){e.preventDefault();var nl=el.getAttribute('data-lang');ZX_setLang(nl);
         try{history.replaceState(null,'','?lang='+nl)}catch(err){}

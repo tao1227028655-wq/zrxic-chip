@@ -116,8 +116,14 @@ footer a{color:#8fc0ff}
 <script>
 (function(){
   var L=ZX_getLang();
+  var META={mpn:"L7809CV",brand:"STMicroelectronics",cat:"Regulator",pkg:"TO-220"};
   function apply(l){
     L=l;ZX_applyStatic(document,l);
+    document.title=ZX_productTitle(META.mpn,META.brand,META.cat,l);
+    var desc=ZX_productDesc(META.mpn,META.brand,META.cat,META.pkg,ZX_spec(META.mpn,l),l);
+    var m=document.querySelector('meta[name="description"]');if(m)m.setAttribute('content',desc);
+    var og=document.querySelector('meta[property="og:title"]');if(og)og.setAttribute('content',document.title);
+    var od=document.querySelector('meta[property="og:description"]');if(od)od.setAttribute('content',desc);
     document.querySelectorAll('.langs [data-lang]').forEach(function(el){
       el.onclick=function(e){e.preventDefault();var nl=el.getAttribute('data-lang');ZX_setLang(nl);
         try{history.replaceState(null,'','?lang='+nl)}catch(err){}

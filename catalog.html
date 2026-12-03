@@ -201,7 +201,7 @@ const PARTS = [
 ["Infineon","IRLB8721PBF","MOSFET"],
 ["Nexperia","BSS138","MOSFET"],
 ["Vishay","1N4148","Diode"],
-["onsemi","1N5819","Diode"],
+["Diodes Incorporated","1N5819","Diode"],
 ["Diodes Incorporated","SS14","Diode"],
 ["STMicroelectronics","BYW29-200","Diode"],
 ["Nexperia","BC547","Transistor"],
@@ -284,7 +284,52 @@ const PARTS = [
 ["Abracon","ABM8G-12.000MHZ-4Y-T3","Crystal"],
 ["Kingbright","APT1608QBC/D","LED"],
 ["Omron","B3F-1000","Switch"],
-["Bourns","MF-RG300","Fuse"]
+["Bourns","MF-RG300","Fuse"],
+["STMicroelectronics","STM32F401RET6","MCU"],
+["Raspberry Pi","RP2040","MCU"],
+["Espressif","ESP8266EX","MCU / WiFi"],
+["Nordic Semiconductor","nRF52832-QFAA","MCU / WiFi"],
+["Texas Instruments","CC2530F256RHAR","MCU / WiFi"],
+["Microchip","ATmega328P-PU","MCU"],
+["Microchip","PIC16F877A-I/P","MCU"],
+["Microchip","MCP3208-CI/P","ADC"],
+["Texas Instruments","ADS1115IDGSR","ADC"],
+["Microchip","MCP4725-E/UN","Converter"],
+["NXP","74HC595D","Logic"],
+["NXP","74HC165D","Logic"],
+["NXP","74LVC1G14GW","Logic"],
+["Microchip","24LC256-I/SN","Memory"],
+["Adesto","AT25SF041-SSHD-B","Memory"],
+["ISSI","IS62WV51216BLL-55TLI","Memory"],
+["Monolithic Power Systems","XL4015E1","Regulator"],
+["Monolithic Power Systems","MP2307DN","Regulator"],
+["Diodes Incorporated","AP2112K-3.3","Regulator"],
+["Microchip","MIC5219-3.3YM5","Regulator"],
+["Texas Instruments","TPS61220DCKR","Regulator"],
+["Infineon","IRF3205","MOSFET"],
+["onsemi","FQP30N06L","MOSFET"],
+["Diodes Incorporated","BAT54","Diode"],
+["onsemi","S8050","Transistor"],
+["onsemi","S8550","Transistor"],
+["onsemi","2N2907","Transistor"],
+["onsemi","4N35","Optocoupler"],
+["Texas Instruments","TMP36","Sensor"],
+["Texas Instruments","LM35","Sensor"],
+["Avia","HX711","Converter"],
+["Winsen","MQ-2","Sensor"],
+["Molex","105017-0001","Connector"],
+["JST","B2B-PH-SM4-TB","Connector"],
+["GCT","USB4085-GF-A","Connector"],
+["Kingbright","WP7113SRD/5A","LED"],
+["Abracon","ABM3-8.000MHZ-4-1U-T3","Crystal"],
+["Bourns","SRN4018-220M","Inductor"],
+["Littelfuse","1206L050THYR","Fuse"],
+["C&K","PTS645SL43SMTR92 LFS","Switch"],
+["Yageo","RC0805FR-0710KL","Resistor"],
+["TDK","C2012X7R1E105K","Capacitor"],
+["Nichicon","UVZ1V471MHD","Capacitor"],
+["Diodes Incorporated","GBU410","Diode"],
+["Texas Instruments","LM336-2.5","Converter"]
 ];
 let cart = new Set(), fCat = null, fBrand = null;
 var CL=ZX_getLang();
@@ -340,12 +385,12 @@ function sendRFQ(){
 document.getElementById('q').addEventListener('input',render);
 document.getElementById('drawer').addEventListener('click',e=>{if(e.target.id==='drawer')closeCart()});
 buildFilters(); render(); updateBadge();
-document.documentElement.lang=CL;
+document.documentElement.lang=CL;ZX_pageMeta('catalog',CL);
 document.querySelectorAll('#catLangs [data-lang]').forEach(function(el){
   el.classList.toggle('on',el.getAttribute('data-lang')===CL);
   el.onclick=function(e){e.preventDefault();CL=el.getAttribute('data-lang');ZX_setLang(CL);
     try{history.replaceState(null,'','?lang='+CL)}catch(err){}
-    document.documentElement.lang=CL;buildFilters();render();
+    document.documentElement.lang=CL;ZX_pageMeta('catalog',CL);buildFilters();render();
     document.querySelectorAll('#catLangs [data-lang]').forEach(function(x){x.classList.toggle('on',x.getAttribute('data-lang')===CL)});};
 });
 ZX_applyStatic(document,CL);

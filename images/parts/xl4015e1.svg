@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<rect width="400" height="300" fill="#ffffff"/>
+<rect x="14" y="14" width="372" height="272" rx="10" fill="#fbfcfe" stroke="#e8edf3"/>
+<text x="30" y="42" font-size="13" font-weight="700" fill="#1668dc">ZRXIC</text>
+<text x="370" y="42" text-anchor="end" font-size="10" fill="#98a2b3">Regulator · SOP-8</text>
+<rect x="150" y="118" width="100" height="76" rx="6" fill="#202936"/><rect x="140" y="128" width="12" height="4" rx="1" fill="#b9c3cf"/><rect x="140" y="150" width="12" height="4" rx="1" fill="#b9c3cf"/><rect x="140" y="172" width="12" height="4" rx="1" fill="#b9c3cf"/><rect x="248" y="128" width="12" height="4" rx="1" fill="#b9c3cf"/><rect x="248" y="150" width="12" height="4" rx="1" fill="#b9c3cf"/><rect x="248" y="172" width="12" height="4" rx="1" fill="#b9c3cf"/><text x="200" y="163" text-anchor="middle" font-size="10" fill="#fff">XL4015E1</text>
+<text x="200" y="270" text-anchor="middle" font-size="12" fill="#667085">XL4015E1</text>
+</svg>
