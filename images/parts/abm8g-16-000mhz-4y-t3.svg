@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<rect width="400" height="300" fill="#ffffff"/>
+<rect x="14" y="14" width="372" height="272" rx="10" fill="#fbfcfe" stroke="#e8edf3"/>
+<text x="30" y="42" font-size="13" font-weight="700" fill="#1668dc">ZRXIC</text>
+<text x="370" y="42" text-anchor="end" font-size="10" fill="#98a2b3">Crystal · SMD 3225-4P</text>
+<rect x="140" y="105" width="120" height="88" rx="12" fill="#c9d2dc"/><rect x="156" y="120" width="88" height="58" rx="8" fill="#e8edf2"/><path d="M160 193v32M240 193v32" stroke="#aab4c2" stroke-width="5"/><text x="200" y="155" text-anchor="middle" font-size="15" fill="#344054">ABM8G-16.000MH</text>
+<text x="200" y="270" text-anchor="middle" font-size="12" fill="#667085">ABM8G-16.000MHZ-4Y-T3</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<rect width="400" height="300" fill="#ffffff"/>
+<rect x="14" y="14" width="372" height="272" rx="10" fill="#fbfcfe" stroke="#e8edf3"/>
+<text x="30" y="42" font-size="13" font-weight="700" fill="#1668dc">ZRXIC</text>
+<text x="370" y="42" text-anchor="end" font-size="10" fill="#98a2b3">Capacitor · Disc D12.5mm P7.5mm</text>
+<path d="M170 180v55M230 180v55" stroke="#aab4c2" stroke-width="5"/><ellipse cx="200" cy="148" rx="74" ry="62" fill="#2b7fc4"/><ellipse cx="200" cy="148" rx="58" ry="48" fill="#4a9ada" opacity=".55"/>
+<text x="200" y="270" text-anchor="middle" font-size="12" fill="#667085">CK45-B3FD222KYGNA</text>
+</svg>

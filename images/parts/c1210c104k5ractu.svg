@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<rect width="400" height="300" fill="#ffffff"/>
+<rect x="14" y="14" width="372" height="272" rx="10" fill="#fbfcfe" stroke="#e8edf3"/>
+<text x="30" y="42" font-size="13" font-weight="700" fill="#1668dc">ZRXIC</text>
+<text x="370" y="42" text-anchor="end" font-size="10" fill="#98a2b3">Capacitor · 1210</text>
+<rect x="104" y="130" width="192" height="48" rx="6" fill="#d7c9a5"/><rect x="104" y="130" width="24" height="48" fill="#c3cad3"/><rect x="272" y="130" width="24" height="48" fill="#c3cad3"/><circle cx="200" cy="154" r="9" fill="#b08b57"/>
+<text x="200" y="270" text-anchor="middle" font-size="12" fill="#667085">C1210C104K5RACTU</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<rect width="400" height="300" fill="#ffffff"/>
+<rect x="14" y="14" width="372" height="272" rx="10" fill="#fbfcfe" stroke="#e8edf3"/>
+<text x="30" y="42" font-size="13" font-weight="700" fill="#1668dc">ZRXIC</text>
+<text x="370" y="42" text-anchor="end" font-size="10" fill="#98a2b3">ADC · LFCSP-32(5x5)</text>
+<rect x="104" y="114" width="192" height="92" rx="8" fill="#202936"/><rect x="74" y="124" width="32" height="5" rx="1" fill="#b9c3cf"/><rect x="74" y="142" width="32" height="5" rx="1" fill="#b9c3cf"/><rect x="74" y="160" width="32" height="5" rx="1" fill="#b9c3cf"/><rect x="74" y="178" width="32" height="5" rx="1" fill="#b9c3cf"/><rect x="74" y="196" width="32" height="5" rx="1" fill="#b9c3cf"/><rect x="294" y="124" width="32" height="5" rx="1" fill="#b9c3cf"/><rect x="294" y="142" width="32" height="5" rx="1" fill="#b9c3cf"/><rect x="294" y="160" width="32" height="5" rx="1" fill="#b9c3cf"/><rect x="294" y="178" width="32" height="5" rx="1" fill="#b9c3cf"/><rect x="294" y="196" width="32" height="5" rx="1" fill="#b9c3cf"/><circle cx="126" cy="134" r="6" fill="#667085"/><text x="200" y="158" text-anchor="middle" font-size="15" fill="#e8edf2">AD7124-8BCPZ</text><text x="200" y="180" text-anchor="middle" font-size="10" fill="#8fc0ff">Analog Devices</text>
+<text x="200" y="270" text-anchor="middle" font-size="12" fill="#667085">AD7124-8BCPZ-RL7</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<rect width="400" height="300" fill="#ffffff"/>
+<rect x="14" y="14" width="372" height="272" rx="10" fill="#fbfcfe" stroke="#e8edf3"/>
+<text x="30" y="42" font-size="13" font-weight="700" fill="#1668dc">ZRXIC</text>
+<text x="370" y="42" text-anchor="end" font-size="10" fill="#98a2b3">Potentiometer · 3296W</text>
+<rect x="130" y="100" width="140" height="120" rx="10" fill="#2b6fb8"/><circle cx="200" cy="160" r="38" fill="#d8dde5"/><path d="M200 160l22-22" stroke="#344054" stroke-width="7" stroke-linecap="round"/><rect x="150" y="220" width="9" height="24" rx="1" fill="#b9c3cf"/><rect x="184" y="220" width="9" height="24" rx="1" fill="#b9c3cf"/><rect x="218" y="220" width="9" height="24" rx="1" fill="#b9c3cf"/>
+<text x="200" y="270" text-anchor="middle" font-size="12" fill="#667085">3296W-1-103LF</text>
+</svg>
