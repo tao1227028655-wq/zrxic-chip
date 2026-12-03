@@ -7,7 +7,7 @@
 <rect width="400" height="300" fill="#ffffff"/>
 <rect x="14" y="14" width="372" height="272" rx="10" fill="#fbfcfe" stroke="#e8edf3"/>
 <text x="30" y="42" font-size="13" font-weight="700" fill="#1668dc">ZRXIC</text>
-<text x="370" y="42" text-anchor="end" font-size="10" fill="#98a2b3">Resistor · Axial</text>
-<path d="M39.0 158h58M303.0 158h58" stroke="url(#metal)" stroke-width="5"/><rect x="97.0" y="134.0" width="206" height="48" rx="10" fill="#d8c9a9" stroke="#aa9874" stroke-width="2"/><rect x="117.0" y="134.0" width="12" height="48" fill="#8b5e3c"/><rect x="151.0" y="134.0" width="12" height="48" fill="#8b5e3c"/><rect x="185.0" y="134.0" width="12" height="48" fill="#8b5e3c"/><rect x="219.0" y="134.0" width="12" height="48" fill="#8b5e3c"/><rect x="253.0" y="134.0" width="12" height="48" fill="#8b5e3c"/><text x="200" y="163" text-anchor="middle" font-size="13" fill="#3d3324">KLS6-MF-1/4W-33R-F</text>
+<text x="370" y="42" text-anchor="end" font-size="10" fill="#98a2b3">Fuse · 5x20mm</text>
+<rect x="112" y="130" width="176" height="56" rx="6" fill="#e8edf2" stroke="#9aa5b1" stroke-width="2"/><rect x="96" y="139" width="24" height="38" fill="url(#metal)"/><rect x="280" y="139" width="24" height="38" fill="url(#metal)"/><path d="M146 158h108" stroke="#9a5b32" stroke-width="4"/><text x="200" y="220" text-anchor="middle" font-size="12" fill="#667085">KLS6-MF-1/4W-33R-F</text>
 <text x="200" y="270" text-anchor="middle" font-size="12" fill="#667085">KLS6-MF-1/4W-33R-F</text>
 </svg>

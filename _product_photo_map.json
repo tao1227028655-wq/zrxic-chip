@@ -1,0 +1,1930 @@
+{
+  "ZTX653": {
+    "mpn": "ZTX653",
+    "matched_model": "ZTX653",
+    "matched_brand": "DIODES",
+    "package": "TO-92",
+    "product_code": "C435850",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230118_Diodes-Incorporated-ZTX653_C435850_front.jpg"
+  },
+  "IRF640NPBF": {
+    "mpn": "IRF640NPBF",
+    "matched_model": "IRF640NPBF",
+    "matched_brand": "Infineon",
+    "package": "TO-220AB",
+    "product_code": "C2568",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20231028_Infineon-Technologies-IRF640NPBF_C2568_front.jpg"
+  },
+  "VS-60EPU04-N3": {
+    "mpn": "VS-60EPU04-N3",
+    "matched_model": "VS-60EPU04-N3",
+    "matched_brand": "VISHAY",
+    "package": "TO-247-2",
+    "product_code": "C335784",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20241207_Vishay-Intertech-VS-60EPU04-N3_C335784_front.jpg"
+  },
+  "CK45-B3FD222KYGNA": {
+    "mpn": "CK45-B3FD222KYGNA",
+    "matched_model": "CK45-B3FD222KYGNA",
+    "matched_brand": "TDK",
+    "package": "Through Hole,P=7.5mm",
+    "product_code": "C342534",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230110_TDK-CK45-B3FD222KYGNA_C342534_front.jpg"
+  },
+  "LTV-817-A": {
+    "mpn": "LTV-817-A",
+    "matched_model": "LTV-817-A",
+    "matched_brand": "LITEON",
+    "package": "DIP-4",
+    "product_code": "C62715",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221230_Lite-On-LTV-817-A_C62715_front.jpg"
+  },
+  "AD7960BCPZ": {
+    "mpn": "AD7960BCPZ",
+    "matched_model": "AD7960BCPZ",
+    "matched_brand": "ADI",
+    "package": "LFCSP-32(5x5)",
+    "product_code": "C652092",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230203_Analog-Devices-AD7960BCPZ_C652092_front.jpg"
+  },
+  "SR560": {
+    "mpn": "SR560",
+    "matched_model": "SR560",
+    "matched_brand": "R+O",
+    "package": "DO-201AD",
+    "product_code": "C47345501",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20260313_R-O-SR560_C47345501_front.jpg"
+  },
+  "STM32G441KBU6": {
+    "mpn": "STM32G441KBU6",
+    "matched_model": "STM32G441KBU6",
+    "matched_brand": "ST",
+    "package": "UFQFPN-32(5x5)",
+    "product_code": "C1342085",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221228_STMicroelectronics-STM32G441KBU6_C1342085_front.jpg"
+  },
+  "PIC16F870-I/SP": {
+    "mpn": "PIC16F870-I/SP",
+    "matched_model": "PIC16F870-I/SP",
+    "matched_brand": "MICROCHIP",
+    "package": "DIP-28",
+    "product_code": "C220839",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230103_Microchip-Tech-PIC16F870-I-SP_C220839_front.jpg"
+  },
+  "ESP32-S3R8": {
+    "mpn": "ESP32-S3R8",
+    "matched_model": "ESP32-S3R8",
+    "matched_brand": "ESPRESSIF",
+    "package": "QFN-56(7x7)",
+    "product_code": "C2913194",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20240719_Espressif-Systems-ESP32-S3R8_C2913194_front.jpg"
+  },
+  "SR340": {
+    "mpn": "SR340",
+    "matched_model": "SR340",
+    "matched_brand": "R+O",
+    "package": "DO-201AD",
+    "product_code": "C47345506",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20251205_R-O-SR340_C47345506_front.jpg"
+  },
+  "SR3200": {
+    "mpn": "SR3200",
+    "matched_model": "SR3200",
+    "matched_brand": "R+O",
+    "package": "DO-201AD",
+    "product_code": "C47345512",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20260313_R-O-SR3200_C47345512_front.jpg"
+  },
+  "1N5822": {
+    "mpn": "1N5822",
+    "matched_model": "1N5822",
+    "matched_brand": "R+O",
+    "package": "DO-201AD",
+    "product_code": "C47345510",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20251024_R-O-1N5822_C47345510_front.jpg"
+  },
+  "AD7124-4BRUZ-RL7": {
+    "mpn": "AD7124-4BRUZ-RL7",
+    "matched_model": "AD7124-4BRUZ-RL7",
+    "matched_brand": "ADI",
+    "package": "TSSOP-24",
+    "product_code": "C462194",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230107_Analog-Devices-AD7124-4BRUZ-RL7_C462194_front.jpg"
+  },
+  "AD24C02": {
+    "mpn": "AD24C02",
+    "matched_model": "AD24C02",
+    "matched_brand": "IDCHIP",
+    "package": "SOT-23-5",
+    "product_code": "C5125083",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230125_IDCHIP-AD24C02_C5125083_front.jpg"
+  },
+  "AD7689BCPZRL7": {
+    "mpn": "AD7689BCPZRL7",
+    "matched_model": "AD7689BCPZRL7",
+    "matched_brand": "ADI",
+    "package": "LFCSP-20(4x4)",
+    "product_code": "C706705",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20251022_ADI-AD7689BCPZRL7_C706705_front.jpg"
+  },
+  "AD7192BRUZ-REEL": {
+    "mpn": "AD7192BRUZ-REEL",
+    "matched_model": "AD7192BRUZ-REEL",
+    "matched_brand": "ADI",
+    "package": "TSSOP-24",
+    "product_code": "C392902",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230115_Analog-Devices-AD7192BRUZ-REEL_C392902_front.jpg"
+  },
+  "AD623ARZ-R7": {
+    "mpn": "AD623ARZ-R7",
+    "matched_model": "AD623ARZ-R7",
+    "matched_brand": "ADI",
+    "package": "SOIC-8",
+    "product_code": "C9676",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20250824_ADI-AD623ARZ-R7_C9676_front.jpg"
+  },
+  "AD8605ARTZ-REEL7": {
+    "mpn": "AD8605ARTZ-REEL7",
+    "matched_model": "AD8605ARTZ-REEL7",
+    "matched_brand": "ADI",
+    "package": "SOT-23-5",
+    "product_code": "C9641",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221228_Analog-Devices-AD8605ARTZ-REEL7_C9641_front.jpg"
+  },
+  "AD8628ARTZ-REEL7": {
+    "mpn": "AD8628ARTZ-REEL7",
+    "matched_model": "AD8628ARTZ-REEL7",
+    "matched_brand": "ADI",
+    "package": "SOT-23-5",
+    "product_code": "C29309",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20180914_Analog-Devices-AD8628ARTZ-REEL7_C29309_front.jpg"
+  },
+  "AD7606BSTZ": {
+    "mpn": "AD7606BSTZ",
+    "matched_model": "AD7606BSTZ",
+    "matched_brand": "ADI",
+    "package": "LQFP-64(10x10)",
+    "product_code": "C398827",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230109_Analog-Devices-AD7606BSTZ_C398827_front.jpg"
+  },
+  "AD7190BRUZ-REEL": {
+    "mpn": "AD7190BRUZ-REEL",
+    "matched_model": "AD7190BRUZ-REEL",
+    "matched_brand": "ADI",
+    "package": "TSSOP-24",
+    "product_code": "C19566",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20180914_Analog-Devices-AD7190BRUZ-REEL_C19566_front.jpg"
+  },
+  "AD8066ARZ-R7": {
+    "mpn": "AD8066ARZ-R7",
+    "matched_model": "AD8066ARZ-R7",
+    "matched_brand": "ADI",
+    "package": "SOIC-8",
+    "product_code": "C9647",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20250908_ADI-AD8066ARZ-R7_C9647_front.jpg"
+  },
+  "AD7124-8BCPZ-RL7": {
+    "mpn": "AD7124-8BCPZ-RL7",
+    "matched_model": "AD7124-8BCPZ-RL7",
+    "matched_brand": "ADI",
+    "package": "LFCSP-32(5x5)",
+    "product_code": "C578388",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230120_Analog-Devices-AD7124-8BCPZ-RL7_C578388_front.jpg"
+  },
+  "AD8310ARMZ-REEL7": {
+    "mpn": "AD8310ARMZ-REEL7",
+    "matched_model": "AD8310ARMZ-REEL7",
+    "matched_brand": "ADI",
+    "package": "MSOP-8",
+    "product_code": "C42711",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221229_Analog-Devices-AD8310ARMZ-REEL7_C42711_front.jpg"
+  },
+  "AD7792BRUZ-REEL": {
+    "mpn": "AD7792BRUZ-REEL",
+    "matched_model": "AD7792BRUZ-REEL",
+    "matched_brand": "ADI",
+    "package": "TSSOP-16",
+    "product_code": "C27992",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230217_Analog-Devices-AD7792BRUZ-REEL_C27992_front.jpg"
+  },
+  "AD7799BRUZ-REEL": {
+    "mpn": "AD7799BRUZ-REEL",
+    "matched_model": "AD7799BRUZ-REEL",
+    "matched_brand": "ADI",
+    "package": "TSSOP-16",
+    "product_code": "C9670",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221228_Analog-Devices-AD7799BRUZ-REEL_C9670_front.jpg"
+  },
+  "AD8421ARZ-R7": {
+    "mpn": "AD8421ARZ-R7",
+    "matched_model": "AD8421ARZ-R7",
+    "matched_brand": "ADI",
+    "package": "SOIC-8",
+    "product_code": "C392903",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230115_Analog-Devices-AD8421ARZ-R7_C392903_front.jpg"
+  },
+  "AD620ARZ-REEL": {
+    "mpn": "AD620ARZ-REEL",
+    "matched_model": "AD620ARZ-REEL",
+    "matched_brand": "ADI",
+    "package": "SOIC-8",
+    "product_code": "C253558",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20180914_Analog-Devices-AD620ARZ-REEL_C253558_front.jpg"
+  },
+  "AD8603AUJZ-REEL7": {
+    "mpn": "AD8603AUJZ-REEL7",
+    "matched_model": "AD8603AUJZ-REEL7",
+    "matched_brand": "ADI",
+    "package": "TSOT-23-5",
+    "product_code": "C14937",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221228_Analog-Devices-AD8603AUJZ-REEL7_C14937_front.jpg"
+  },
+  "AD7616BSTZ": {
+    "mpn": "AD7616BSTZ",
+    "matched_model": "AD7616BSTZ",
+    "matched_brand": "ADI",
+    "package": "LQFP-80(14x14)",
+    "product_code": "C90062",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221231_Analog-Devices-AD7616BSTZ_C90062_front.jpg"
+  },
+  "AD7606BSTZ-RL": {
+    "mpn": "AD7606BSTZ-RL",
+    "matched_model": "AD7606BSTZ-RL",
+    "matched_brand": "ADI",
+    "package": "LQFP-64(10x10)",
+    "product_code": "C16725",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221228_Analog-Devices-AD7606BSTZ-RL_C16725_front.jpg"
+  },
+  "AD5791BRUZ": {
+    "mpn": "AD5791BRUZ",
+    "matched_model": "AD5791BRUZ",
+    "matched_brand": "ADI",
+    "package": "TSSOP-20",
+    "product_code": "C578299",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230120_Analog-Devices-AD5791BRUZ_C578299_front.jpg"
+  },
+  "AD8253ARMZ-R7": {
+    "mpn": "AD8253ARMZ-R7",
+    "matched_model": "AD8253ARMZ-R7",
+    "matched_brand": "ADI",
+    "package": "MSOP-10",
+    "product_code": "C33836",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221229_Analog-Devices-AD8253ARMZ-R7_C33836_front.jpg"
+  },
+  "AD7682BCPZRL7": {
+    "mpn": "AD7682BCPZRL7",
+    "matched_model": "AD7682BCPZRL7",
+    "matched_brand": "ADI",
+    "package": "LFCSP-20(4x4)",
+    "product_code": "C408274",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230108_Analog-Devices-AD7682BCPZRL7_C408274_front.jpg"
+  },
+  "AD8616ARMZ-REEL": {
+    "mpn": "AD8616ARMZ-REEL",
+    "matched_model": "AD8616ARMZ-REEL",
+    "matched_brand": "ADI",
+    "package": "MSOP-8",
+    "product_code": "C495278",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230119_Analog-Devices-AD8616ARMZ-REEL_C495278_front.jpg"
+  },
+  "AD7606BBSTZ": {
+    "mpn": "AD7606BBSTZ",
+    "matched_model": "AD7606BBSTZ",
+    "matched_brand": "ADI",
+    "package": "LQFP-64(10x10)",
+    "product_code": "C443885",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230118_Analog-Devices-AD7606BBSTZ_C443885_front.jpg"
+  },
+  "AD8221ARZ-R7": {
+    "mpn": "AD8221ARZ-R7",
+    "matched_model": "AD8221ARZ-R7",
+    "matched_brand": "ADI",
+    "package": "SOIC-8",
+    "product_code": "C13342",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221228_Analog-Devices-AD8221ARZ-R7_C13342_front.jpg"
+  },
+  "STM32F103C8T6": {
+    "mpn": "STM32F103C8T6",
+    "matched_model": "STM32F103C8T6",
+    "matched_brand": "ST",
+    "package": "LQFP-48(7x7)",
+    "product_code": "C8734",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230221_STMicroelectronics-STM32F103C8T6_C8734_front.jpg"
+  },
+  "AD7124-8BCPZ": {
+    "mpn": "AD7124-8BCPZ",
+    "matched_model": "AD7124-8BCPZ",
+    "matched_brand": "ADI",
+    "package": "LFCSP-32(5x5)",
+    "product_code": "C97314",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20240315_Analog-Devices-AD7124-8BCPZ_C97314_front.jpg"
+  },
+  "STM32F030C8T6": {
+    "mpn": "STM32F030C8T6",
+    "matched_model": "STM32F030C8T6",
+    "matched_brand": "ST",
+    "package": "LQFP-48(7x7)",
+    "product_code": "C23922",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221229_STMicroelectronics-STM32F030C8T6_C23922_front.jpg"
+  },
+  "STM32F030F4P6TR": {
+    "mpn": "STM32F030F4P6TR",
+    "matched_model": "STM32F030F4P6TR",
+    "matched_brand": "ST",
+    "package": "TSSOP-20",
+    "product_code": "C89040",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221231_STMicroelectronics-STM32F030F4P6TR_C89040_front.jpg"
+  },
+  "STM32F407VET6": {
+    "mpn": "STM32F407VET6",
+    "matched_model": "STM32F407VET6",
+    "matched_brand": "ST",
+    "package": "LQFP-100(14x14)",
+    "product_code": "C28730",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20260310_ST-STM32F407VET6_C28730_front.jpg"
+  },
+  "STM32F103CBT6": {
+    "mpn": "STM32F103CBT6",
+    "matched_model": "STM32F103CBT6",
+    "matched_brand": "ST",
+    "package": "LQFP-48(7x7)",
+    "product_code": "C8304",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221228_STMicroelectronics-STM32F103CBT6_C8304_front.jpg"
+  },
+  "STM32G031G8U6": {
+    "mpn": "STM32G031G8U6",
+    "matched_model": "STM32G031G8U6",
+    "matched_brand": "ST",
+    "package": "UFQFPN-28(4x4)",
+    "product_code": "C432211",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230103_STMicroelectronics-STM32G031G8U6_C432211_front.jpg"
+  },
+  "STM32F103RCT6": {
+    "mpn": "STM32F103RCT6",
+    "matched_model": "STM32F103RCT6",
+    "matched_brand": "ST",
+    "package": "LQFP-64(10x10)",
+    "product_code": "C8323",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20260904_ST-STM32F103RCT6_C8323_front.jpg"
+  },
+  "STM32F030K6T6": {
+    "mpn": "STM32F030K6T6",
+    "matched_model": "STM32F030K6T6",
+    "matched_brand": "ST",
+    "package": "LQFP-32(7x7)",
+    "product_code": "C46830",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221230_STMicroelectronics-STM32F030K6T6_C46830_front.jpg"
+  },
+  "STM32G030C8T6": {
+    "mpn": "STM32G030C8T6",
+    "matched_model": "STM32G030C8T6",
+    "matched_brand": "ST",
+    "package": "LQFP-48(7x7)",
+    "product_code": "C529329",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230104_STMicroelectronics-STM32G030C8T6_C529329_front.jpg"
+  },
+  "STM32G070CBT6": {
+    "mpn": "STM32G070CBT6",
+    "matched_model": "STM32G070CBT6",
+    "matched_brand": "ST",
+    "package": "LQFP-48(7x7)",
+    "product_code": "C529338",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230104_STMicroelectronics-STM32G070CBT6_C529338_front.jpg"
+  },
+  "STM32F103RET6": {
+    "mpn": "STM32F103RET6",
+    "matched_model": "STM32F103RET6",
+    "matched_brand": "ST",
+    "package": "LQFP-64(10x10)",
+    "product_code": "C8322",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221228_STMicroelectronics-STM32F103RET6_C8322_front.jpg"
+  },
+  "STM32F407VGT6": {
+    "mpn": "STM32F407VGT6",
+    "matched_model": "STM32F407VGT6",
+    "matched_brand": "ST",
+    "package": "LQFP-100(14x14)",
+    "product_code": "C12345",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221228_STMicroelectronics-STM32F407VGT6_C12345_front.jpg"
+  },
+  "STM32L051C8T6": {
+    "mpn": "STM32L051C8T6",
+    "matched_model": "STM32L051C8T6",
+    "matched_brand": "ST",
+    "package": "LQFP-48(7x7)",
+    "product_code": "C110878",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230102_STMicroelectronics-STM32L051C8T6_C110878_front.jpg"
+  },
+  "STM32G070RBT6": {
+    "mpn": "STM32G070RBT6",
+    "matched_model": "STM32G070RBT6",
+    "matched_brand": "ST",
+    "package": "LQFP-64(10x10)",
+    "product_code": "C529340",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230104_STMicroelectronics-STM32G070RBT6_C529340_front.jpg"
+  },
+  "STM32G030K8T6": {
+    "mpn": "STM32G030K8T6",
+    "matched_model": "STM32G030K8T6",
+    "matched_brand": "ST",
+    "package": "LQFP-32(7x7)",
+    "product_code": "C431631",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230204_STMicroelectronics-STM32G030K8T6_C431631_front.jpg"
+  },
+  "STM32G431CBT6": {
+    "mpn": "STM32G431CBT6",
+    "matched_model": "STM32G431CBT6",
+    "matched_brand": "ST",
+    "package": "LQFP-48(7x7)",
+    "product_code": "C529355",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230104_STMicroelectronics-STM32G431CBT6_C529355_front.jpg"
+  },
+  "STM32F103VCT6": {
+    "mpn": "STM32F103VCT6",
+    "matched_model": "STM32F103VCT6",
+    "matched_brand": "ST",
+    "package": "LQFP-100(14x14)",
+    "product_code": "C8313",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221228_STMicroelectronics-STM32F103VCT6_C8313_front.jpg"
+  },
+  "STM32F103VET6": {
+    "mpn": "STM32F103VET6",
+    "matched_model": "STM32F103VET6",
+    "matched_brand": "ST",
+    "package": "LQFP-100(14x14)",
+    "product_code": "C8308",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221228_STMicroelectronics-STM32F103VET6_C8308_front.jpg"
+  },
+  "STM32F405RGT6": {
+    "mpn": "STM32F405RGT6",
+    "matched_model": "STM32F405RGT6",
+    "matched_brand": "ST",
+    "package": "LQFP-64(10x10)",
+    "product_code": "C15742",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20190613_STMicroelectronics-STM32F405RGT6_C15742_front.jpg"
+  },
+  "STM32F103RBT6": {
+    "mpn": "STM32F103RBT6",
+    "matched_model": "STM32F103RBT6",
+    "matched_brand": "ST",
+    "package": "LQFP-64(10x10)",
+    "product_code": "C8735",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230829_STMicroelectronics-STM32F103RBT6_C8735_front.jpg"
+  },
+  "STM32F407ZGT6": {
+    "mpn": "STM32F407ZGT6",
+    "matched_model": "STM32F407ZGT6",
+    "matched_brand": "ST",
+    "package": "LQFP-144(20x20)",
+    "product_code": "C19156",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20210223_STMicroelectronics-STM32F407ZGT6_C19156_front.jpg"
+  },
+  "STM32F407ZET6": {
+    "mpn": "STM32F407ZET6",
+    "matched_model": "STM32F407ZET6",
+    "matched_brand": "ST",
+    "package": "LQFP-144(20x20)",
+    "product_code": "C36869",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20180914_STMicroelectronics-STM32F407ZET6_C36869_front_11.jpg"
+  },
+  "STM32G431CBU6": {
+    "mpn": "STM32G431CBU6",
+    "matched_model": "STM32G431CBU6",
+    "matched_brand": "ST",
+    "package": "UFQFPN-48(7x7)",
+    "product_code": "C529356",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230217_STMicroelectronics-STM32G431CBU6_C529356_front.jpg"
+  },
+  "STM32F030CCT6": {
+    "mpn": "STM32F030CCT6",
+    "matched_model": "STM32F030CCT6",
+    "matched_brand": "ST",
+    "package": "LQFP-48(7x7)",
+    "product_code": "C81787",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20240620_STMicroelectronics-STM32F030CCT6_C81787_front.jpg"
+  },
+  "STM32L151C8T6A": {
+    "mpn": "STM32L151C8T6A",
+    "matched_model": "STM32L151C8T6A",
+    "matched_brand": "ST",
+    "package": "LQFP-48(7x7)",
+    "product_code": "C95578",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221231_STMicroelectronics-STM32L151C8T6A_C95578_front.jpg"
+  },
+  "STM32G431RBT6": {
+    "mpn": "STM32G431RBT6",
+    "matched_model": "STM32G431RBT6",
+    "matched_brand": "ST",
+    "package": "LQFP-64(10x10)",
+    "product_code": "C431633",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230204_STMicroelectronics-STM32G431RBT6_C431633_front.jpg"
+  },
+  "STM32H750VBT6": {
+    "mpn": "STM32H750VBT6",
+    "matched_model": "STM32H750VBT6",
+    "matched_brand": "ST",
+    "package": "LQFP-100(14x14)",
+    "product_code": "C404010",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230109_STMicroelectronics-STM32H750VBT6_C404010_front.jpg"
+  },
+  "STM32F303CBT6": {
+    "mpn": "STM32F303CBT6",
+    "matched_model": "STM32F303CBT6",
+    "matched_brand": "ST",
+    "package": "LQFP-48(7x7)",
+    "product_code": "C108516",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230102_STMicroelectronics-STM32F303CBT6_C108516_front.jpg"
+  },
+  "STM32F107VCT6": {
+    "mpn": "STM32F107VCT6",
+    "matched_model": "STM32F107VCT6",
+    "matched_brand": "ST",
+    "package": "LQFP-100(14x14)",
+    "product_code": "C8315",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221228_STMicroelectronics-STM32F107VCT6_C8315_front.jpg"
+  },
+  "STM32F401CCU6": {
+    "mpn": "STM32F401CCU6",
+    "matched_model": "STM32F401CCU6",
+    "matched_brand": "ST",
+    "package": "UFQFPN-48(7x7)",
+    "product_code": "C79861",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221231_STMicroelectronics-STM32F401CCU6_C79861_front.jpg"
+  },
+  "ATMEGA328P-AU": {
+    "mpn": "ATMEGA328P-AU",
+    "matched_model": "ATMEGA328P-AU",
+    "matched_brand": "MICROCHIP",
+    "package": "TQFP-32(7x7)",
+    "product_code": "C14877",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230905_Microchip-Tech-ATMEGA328P-AU_C14877_front.jpg"
+  },
+  "NE555DR": {
+    "mpn": "NE555DR",
+    "matched_model": "NE555DR",
+    "matched_brand": "TI",
+    "package": "SOIC-8",
+    "product_code": "C7593",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221228_Texas-Instruments-NE555DR_C7593_front.jpg"
+  },
+  "AD620ANZ": {
+    "mpn": "AD620ANZ",
+    "matched_model": "AD620ANZ",
+    "matched_brand": "ADI",
+    "package": "DIP-8",
+    "product_code": "C9680",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221228_Analog-Devices-AD620ANZ_C9680_front.jpg"
+  },
+  "STM32F105RCT6": {
+    "mpn": "STM32F105RCT6",
+    "matched_model": "STM32F105RCT6",
+    "matched_brand": "ST",
+    "package": "LQFP-64(10x10)",
+    "product_code": "C8345",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221228_STMicroelectronics-STM32F105RCT6_C8345_front.jpg"
+  },
+  "LM358DR": {
+    "mpn": "LM358DR",
+    "matched_model": "LM358DR",
+    "matched_brand": "TI",
+    "package": "SOIC-8",
+    "product_code": "C5423",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20240112_Texas-Instruments-LM358DR_C5423_front.jpg"
+  },
+  "L7805CV": {
+    "mpn": "L7805CV",
+    "matched_model": "L7805CV",
+    "matched_brand": "ST",
+    "package": "TO-220",
+    "product_code": "C111887",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230102_STMicroelectronics-L7805CV_C111887_front.jpg"
+  },
+  "IRF740PBF": {
+    "mpn": "IRF740PBF",
+    "matched_model": "IRF740PBF",
+    "matched_brand": "VISHAY",
+    "package": "TO-220AB",
+    "product_code": "C2570",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20251025_VISHAY-IRF740PBF_C2570_front.jpg"
+  },
+  "MC34063ADR2G": {
+    "mpn": "MC34063ADR2G",
+    "matched_model": "MC34063ADR2G",
+    "matched_brand": "onsemi",
+    "package": "SOIC-8",
+    "product_code": "C32078",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20251022_onsemi-MC34063ADR2G_C32078_front.jpg"
+  },
+  "BSS138": {
+    "mpn": "BSS138",
+    "matched_model": "BSS138",
+    "matched_brand": "onsemi",
+    "package": "SOT-23",
+    "product_code": "C52895",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20260522_onsemi-BSS138_C52895_front.jpg"
+  },
+  "1N4148": {
+    "mpn": "1N4148",
+    "matched_model": "1N4148",
+    "matched_brand": "LGE",
+    "package": "DO-35",
+    "product_code": "C402212",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20251013_LGE-1N4148_C402212_front.jpg"
+  },
+  "SS14": {
+    "mpn": "SS14",
+    "matched_model": "SS14",
+    "matched_brand": "MDD(Microdiode Semiconductor)",
+    "package": "SMA(DO-214AC)",
+    "product_code": "C2480",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230314_MDD-Microdiode-Semiconductor-SS14_C2480_front.jpg"
+  },
+  "IRLB8721PBF": {
+    "mpn": "IRLB8721PBF",
+    "matched_model": "IRLB8721PBF",
+    "matched_brand": "Infineon",
+    "package": "TO-220AB",
+    "product_code": "C153222",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20180914_Infineon-Technologies-IRLB8721PBF_C153222_front_10.jpg"
+  },
+  "BC547": {
+    "mpn": "BC547",
+    "matched_model": "BC547",
+    "matched_brand": "JSCJ",
+    "package": "TO-92",
+    "product_code": "C47089404",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20260306_JSCJ-BC547_C47089404_front.jpg"
+  },
+  "GRM155R71C104KA88D": {
+    "mpn": "GRM155R71C104KA88D",
+    "matched_model": "GRM155R71C104KA88D",
+    "matched_brand": "muRata",
+    "package": "0402",
+    "product_code": "C71629",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221231_Murata-Electronics-GRM155R71C104KA88D_C71629_front.jpg"
+  },
+  "2N3904": {
+    "mpn": "2N3904",
+    "matched_model": "2N3904",
+    "matched_brand": "GOODWORK",
+    "package": "SOT-23",
+    "product_code": "C50176433",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20260324_GOODWORK-2N3904_C50176433_front.jpg"
+  },
+  "UUD1E470MCL1GS": {
+    "mpn": "UUD1E470MCL1GS",
+    "matched_model": "UUD1E470MCL1GS",
+    "matched_brand": "Nichicon",
+    "package": "SMD,D6.3xL5.8mm",
+    "product_code": "C445259",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230118_Nichicon-UUD1E470MCL1GS_C445259_front.jpg"
+  },
+  "RC0603FR-07100KL": {
+    "mpn": "RC0603FR-07100KL",
+    "matched_model": "RC0603FR-07100KL",
+    "matched_brand": "YAGEO",
+    "package": "0603",
+    "product_code": "C14675",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20250410_YAGEO-RC0603FR-07100KL_C14675_front.jpg"
+  },
+  "1N5819": {
+    "mpn": "1N5819",
+    "matched_model": "1N5819",
+    "matched_brand": "MDD(Microdiode Semiconductor)",
+    "package": "DO-41",
+    "product_code": "C2474",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20190621_MDD-Microdiode-Semiconductor-1N5819_C2474_front.jpg"
+  },
+  "3296W-1-103LF": {
+    "mpn": "3296W-1-103LF",
+    "matched_model": "3296W-1-103LF",
+    "matched_brand": "BOURNS",
+    "package": "SIP-3P,9.5x4.8mm",
+    "product_code": "C34846",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20190222_BOURNS-3296W-1-103LF_C34846_front.jpg"
+  },
+  "24LC256-I/P": {
+    "mpn": "24LC256-I/P",
+    "matched_model": "24LC256-I/P",
+    "matched_brand": "MICROCHIP",
+    "package": "PDIP-8",
+    "product_code": "C411624",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230117_Microchip-Tech-24LC256-I-P_C411624_front.jpg"
+  },
+  "W25Q128JVSIQ": {
+    "mpn": "W25Q128JVSIQ",
+    "matched_model": "W25Q128JVSIQ",
+    "matched_brand": "Winbond",
+    "package": "SOIC-8-208mil",
+    "product_code": "C97521",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221231_Winbond-Elec-W25Q128JVSIQ_C97521_front.jpg"
+  },
+  "RC0402FR-0710KL": {
+    "mpn": "RC0402FR-0710KL",
+    "matched_model": "RC0402FR-0710KL",
+    "matched_brand": "YAGEO",
+    "package": "0402",
+    "product_code": "C60490",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20250824_YAGEO-RC0402FR-0710KL_C60490_front.jpg"
+  },
+  "LM393DR": {
+    "mpn": "LM393DR",
+    "matched_model": "LM393DR",
+    "matched_brand": "TI",
+    "package": "SOIC-8",
+    "product_code": "C67470",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221230_Texas-Instruments-LM393DR_C67470_front.jpg"
+  },
+  "74HC245D": {
+    "mpn": "74HC245D",
+    "matched_model": "74HC245D",
+    "matched_brand": "MDD(Microdiode Semiconductor)",
+    "package": "SOP-20L",
+    "product_code": "C55020845",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20260812_MDD-Microdiode-Semiconductor-74HC245D_C55020845_front.jpg"
+  },
+  "SN74HC595DR": {
+    "mpn": "SN74HC595DR",
+    "matched_model": "SN74HC595DR",
+    "matched_brand": "TI",
+    "package": "SOIC-16",
+    "product_code": "C10092",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20260522_TI-SN74HC595DR_C10092_front.jpg"
+  },
+  "MAX3232ESE+": {
+    "mpn": "MAX3232ESE+",
+    "matched_model": "MAX3232ESE+",
+    "matched_brand": "MAXIM",
+    "package": "SOP-16",
+    "product_code": "C143435",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20260903_MAXIM-MAX3232ESE-_C143435_front.jpg"
+  },
+  "ULN2003ADR": {
+    "mpn": "ULN2003ADR",
+    "matched_model": "ULN2003ADR",
+    "matched_brand": "TI",
+    "package": "SOIC-16",
+    "product_code": "C7512",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221228_Texas-Instruments-ULN2003ADR_C7512_front.jpg"
+  },
+  "LTV-817S": {
+    "mpn": "LTV-817S",
+    "matched_model": "LTV-817S",
+    "matched_brand": "LITEON",
+    "package": "SMD-4P",
+    "product_code": "C189217",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20180914_Lite-On-LTV-817S_C189217_front.jpg"
+  },
+  "CSTCE8M00G55-R0": {
+    "mpn": "CSTCE8M00G55-R0",
+    "matched_model": "CSTCE8M00G55-R0",
+    "matched_brand": "muRata",
+    "package": "SMD3213-3P",
+    "product_code": "C70457",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221230_Murata-Electronics-CSTCE8M00G55-R0_C70457_front.jpg"
+  },
+  "APT2012EC": {
+    "mpn": "APT2012EC",
+    "matched_model": "APT2012EC",
+    "matched_brand": "Kingbright",
+    "package": "0805",
+    "product_code": "C5879378",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230606_Kingbright-APT2012EC_C5879378_front.jpg"
+  },
+  "C1210C104K5RACTU": {
+    "mpn": "C1210C104K5RACTU",
+    "matched_model": "C1210C104K5RACTU",
+    "matched_brand": "KEMET",
+    "package": "1210",
+    "product_code": "C2167796",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20260331_KEMET-C1210C104K5RACTU_C2167796_front.jpg"
+  },
+  "TCA9548APWR": {
+    "mpn": "TCA9548APWR",
+    "matched_model": "TCA9548APWR",
+    "matched_brand": "TI",
+    "package": "TSSOP-24",
+    "product_code": "C130026",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230102_Texas-Instruments-TCA9548APWR_C130026_front.jpg"
+  },
+  "PCA9555BS,118": {
+    "mpn": "PCA9555BS,118",
+    "matched_model": "PCA9555BS,118",
+    "matched_brand": "NXP",
+    "package": "HVQFN-24-EP(4x4)",
+    "product_code": "C2652298",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20231123_NXP-Semicon-PCA9555BS-118_C2652298_front.jpg"
+  },
+  "LM324DR": {
+    "mpn": "LM324DR",
+    "matched_model": "LM324DR",
+    "matched_brand": "TI",
+    "package": "SOIC-14",
+    "product_code": "C7943",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221228_Texas-Instruments-LM324DR_C7943_front.jpg"
+  },
+  "LM339DR": {
+    "mpn": "LM339DR",
+    "matched_model": "LM339DR",
+    "matched_brand": "UMW",
+    "package": "SOP-14",
+    "product_code": "C5236695",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230222_UMW-Youtai-Semiconductor-Co---Ltd--LM339DR_C5236695_front.jpg"
+  },
+  "TL072CDR": {
+    "mpn": "TL072CDR",
+    "matched_model": "TL072CDR",
+    "matched_brand": "TI",
+    "package": "SOIC-8",
+    "product_code": "C67473",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221230_Texas-Instruments-TL072CDR_C67473_front.jpg"
+  },
+  "OP07CDR": {
+    "mpn": "OP07CDR",
+    "matched_model": "OP07CDR",
+    "matched_brand": "TI",
+    "package": "SOIC-8",
+    "product_code": "C7433",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20250508_Texas-Instruments-OP07CDR_C7433_front.jpg"
+  },
+  "MCP6002T-I/SN": {
+    "mpn": "MCP6002T-I/SN",
+    "matched_model": "MCP6002T-I/SN",
+    "matched_brand": "MICROCHIP",
+    "package": "SOIC-8",
+    "product_code": "C7377",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221228_Microchip-Tech-MCP6002T-I-SN_C7377_front.jpg"
+  },
+  "LM2576S-12": {
+    "mpn": "LM2576S-12",
+    "matched_model": "LM2576S-12",
+    "matched_brand": "TWGMC",
+    "package": "TO-263-5",
+    "product_code": "C5279044",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230127_TWGMC-LM2576S-12_C5279044_front.jpg"
+  },
+  "LM2596S-5.0": {
+    "mpn": "LM2596S-5.0",
+    "matched_model": "LM2596S-5.0",
+    "matched_brand": "TWGMC",
+    "package": "TO-263-5",
+    "product_code": "C5276750",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230105_TWGMC-LM2596S-5-0_C5276750_front.jpg"
+  },
+  "LM393P": {
+    "mpn": "LM393P",
+    "matched_model": "LM393P",
+    "matched_brand": "TI",
+    "package": "PDIP-8",
+    "product_code": "C5209",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221228_Texas-Instruments-LM393P_C5209_front.jpg"
+  },
+  "AMS1117-3.3": {
+    "mpn": "AMS1117-3.3",
+    "matched_model": "AMS1117-3.3",
+    "matched_brand": "Advanced Monolithic Systems",
+    "package": "SOT-223",
+    "product_code": "C6186",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221228_Advanced-Monolithic-Systems-AMS1117-3-3_C6186_front.jpg"
+  },
+  "AMS1117-5.0": {
+    "mpn": "AMS1117-5.0",
+    "matched_model": "AMS1117-5.0",
+    "matched_brand": "Slkor",
+    "package": "SOT-89-3",
+    "product_code": "C880753",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20241014_Slkor-SLKORMICRO-Elec--AMS1117-5-0_C880753_front.jpg"
+  },
+  "INA128PA": {
+    "mpn": "INA128PA",
+    "matched_model": "INA128PA",
+    "matched_brand": "TI",
+    "package": "PDIP-8",
+    "product_code": "C28937",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20180914_Texas-Instruments-INA128PA_C28937_front_10.jpg"
+  },
+  "LD1117V33": {
+    "mpn": "LD1117V33",
+    "matched_model": "LD1117V33",
+    "matched_brand": "ST",
+    "package": "TO-220",
+    "product_code": "C283467",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20181019_STMicroelectronics-LD1117V33_C283467_front.jpg"
+  },
+  "LM317T": {
+    "mpn": "LM317T",
+    "matched_model": "LM317T",
+    "matched_brand": "UMW",
+    "package": "TO-220",
+    "product_code": "C3014307",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230214_UMW-Youtai-Semiconductor-Co---Ltd--LM317T_C3014307_front.jpg"
+  },
+  "L7809CV": {
+    "mpn": "L7809CV",
+    "matched_model": "L7809CV",
+    "matched_brand": "ST",
+    "package": "TO-220",
+    "product_code": "C8091",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221228_STMicroelectronics-L7809CV_C8091_front.jpg"
+  },
+  "TPS5430DDA": {
+    "mpn": "TPS5430DDA",
+    "matched_model": "TPS5430DDA",
+    "matched_brand": "TI",
+    "package": "ESOP-8",
+    "product_code": "C502477",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20250809_TI-TPS5430DDA_C502477_front.jpg"
+  },
+  "CH340G": {
+    "mpn": "CH340G",
+    "matched_model": "CH340G",
+    "matched_brand": "WCH",
+    "package": "SOP-16",
+    "product_code": "C14267",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221228_WCH-Jiangsu-Qin-Heng-CH340G_C14267_front.jpg"
+  },
+  "CP2102-GMR": {
+    "mpn": "CP2102-GMR",
+    "matched_model": "CP2102-GMR",
+    "matched_brand": "SILICON LABS",
+    "package": "WQFN-28-EP(5x5)",
+    "product_code": "C6568",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221228_SKYWORKS-SILICON-LABS-CP2102-GMR_C6568_front.jpg"
+  },
+  "MAX485ESA": {
+    "mpn": "MAX485ESA",
+    "matched_model": "MAX485ESA",
+    "matched_brand": "TWGMC",
+    "package": "SOP-8",
+    "product_code": "C5279041",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230105_TWGMC-MAX485ESA_C5279041_front.jpg"
+  },
+  "BMP280": {
+    "mpn": "BMP280",
+    "matched_model": "BMP280",
+    "matched_brand": "Bosch",
+    "package": "LGA-8(2x2.5)",
+    "product_code": "C83291",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230218_Bosch-Sensortec-BMP280_C83291_front.jpg"
+  },
+  "DS18B20": {
+    "mpn": "DS18B20",
+    "matched_model": "DS18B20",
+    "matched_brand": "HXY MOSFET",
+    "package": "TO-92",
+    "product_code": "C5451632",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230504_HXY-MOSFET-DS18B20_C5451632_front.jpg"
+  },
+  "DHT11": {
+    "mpn": "DHT11",
+    "matched_model": "DHT11",
+    "matched_brand": "Aosong",
+    "package": "SIP-4",
+    "product_code": "C117051",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230101_Aosong--Guangzhou-Elec-DHT11_C117051_front.jpg"
+  },
+  "ACS712ELCTR-05B-T": {
+    "mpn": "ACS712ELCTR-05B-T",
+    "matched_model": "ACS712ELCTR-05B-T",
+    "matched_brand": "ALLEGRO",
+    "package": "SOIC-8",
+    "product_code": "C44471",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230331_Allegro-MicroSystems--LLC-ACS712ELCTR-05B-T_C44471_front.jpg"
+  },
+  "FT232RL": {
+    "mpn": "FT232RL",
+    "matched_model": "FT232RL",
+    "matched_brand": "FTDI",
+    "package": "SSOP-28-208mil",
+    "product_code": "C490691",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20250111_FTDI-FT232RL_C490691_front.jpg"
+  },
+  "AO3400A": {
+    "mpn": "AO3400A",
+    "matched_model": "AO3400A",
+    "matched_brand": "AOS",
+    "package": "SOT-23",
+    "product_code": "C20917",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221229_Alpha---Omega-Semicon-AO3400A_C20917_front.jpg"
+  },
+  "IRFZ44NPBF": {
+    "mpn": "IRFZ44NPBF",
+    "matched_model": "IRFZ44NPBF",
+    "matched_brand": "Infineon",
+    "package": "TO-220AB",
+    "product_code": "C2586",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20180914_Infineon-Technologies-IRFZ44NPBF_C2586_front.jpg"
+  },
+  "FR107": {
+    "mpn": "FR107",
+    "matched_model": "FR107",
+    "matched_brand": "JSMSEMI",
+    "package": "SOD-123",
+    "product_code": "C963379",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230201_JSMSEMI-FR107_C963379_front.jpg"
+  },
+  "1N5408": {
+    "mpn": "1N5408",
+    "matched_model": "1N5408",
+    "matched_brand": "GOODWORK",
+    "package": "DO-27",
+    "product_code": "C6067472",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230526_GOODWORK-1N5408_C6067472_front.jpg"
+  },
+  "MBR20100CT": {
+    "mpn": "MBR20100CT",
+    "matched_model": "MBR20100CT",
+    "matched_brand": "MDD(Microdiode Semiconductor)",
+    "package": "TO-220AB-3",
+    "product_code": "C173465",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20250918_MDD-Microdiode-Semiconductor-MBR20100CT_C173465_front.jpg"
+  },
+  "1N4007": {
+    "mpn": "1N4007",
+    "matched_model": "1N4007",
+    "matched_brand": "MSKSEMI",
+    "package": "DO-214AC(SMA)",
+    "product_code": "C7528875",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230913_MSKSEMI-1N4007_C7528875_front.jpg"
+  },
+  "2N2222A": {
+    "mpn": "2N2222A",
+    "matched_model": "2N2222A",
+    "matched_brand": "HXY MOSFET",
+    "package": "TO-92",
+    "product_code": "C20616319",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20240218_HXY-MOSFET-2N2222A_C20616319_front.jpg"
+  },
+  "BC337": {
+    "mpn": "BC337",
+    "matched_model": "BC337",
+    "matched_brand": "BLUE ROCKET",
+    "package": "TO-92-3",
+    "product_code": "C328602",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230206_Foshan-Blue-Rocket-Elec-BC337_C328602_front.jpg"
+  },
+  "74HC14D": {
+    "mpn": "74HC14D",
+    "matched_model": "74HC14D",
+    "matched_brand": "MDD(Microdiode Semiconductor)",
+    "package": "SOP-14L",
+    "product_code": "C52140397",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20251129_MDD-Microdiode-Semiconductor-74HC14D_C52140397_front.jpg"
+  },
+  "P6KE6.8A": {
+    "mpn": "P6KE6.8A",
+    "matched_model": "P6KE6.8A",
+    "matched_brand": "Littelfuse",
+    "package": "DO-15",
+    "product_code": "C409413",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230109_Littelfuse-P6KE6-8A_C409413_front.jpg"
+  },
+  "TIP41C": {
+    "mpn": "TIP41C",
+    "matched_model": "TIP41C",
+    "matched_brand": "JSMSEMI",
+    "package": "TO-220",
+    "product_code": "C963394",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230201_JSMSEMI-TIP41C_C963394_front.jpg"
+  },
+  "CD4017BE": {
+    "mpn": "CD4017BE",
+    "matched_model": "CD4017BE",
+    "matched_brand": "TI",
+    "package": "DIP-16",
+    "product_code": "C34519",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20180914_Texas-Instruments-CD4017BE_C34519_front.jpg"
+  },
+  "W25Q64JVSSIQ": {
+    "mpn": "W25Q64JVSSIQ",
+    "matched_model": "W25Q64JVSSIQ",
+    "matched_brand": "Winbond",
+    "package": "SOIC-8-208mil",
+    "product_code": "C179171",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20191226_Winbond-Elec-W25Q64JVSSIQ_C179171_front.jpg"
+  },
+  "6N137": {
+    "mpn": "6N137",
+    "matched_model": "6N137",
+    "matched_brand": "EVERLIGHT",
+    "package": "DIP-8",
+    "product_code": "C142297",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20180914_Everlight-Elec-6N137_C142297_front.jpg"
+  },
+  "RC0805FR-071KL": {
+    "mpn": "RC0805FR-071KL",
+    "matched_model": "RC0805FR-071KL",
+    "matched_brand": "YAGEO",
+    "package": "0805",
+    "product_code": "C95781",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20260525_YAGEO-RC0805FR-071KL_C95781_front.jpg"
+  },
+  "SRN6045TA-100M": {
+    "mpn": "SRN6045TA-100M",
+    "matched_model": "SRN6045TA-100M",
+    "matched_brand": "BOURNS",
+    "package": "SMD,6x6mm",
+    "product_code": "C2046332",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230718_BOURNS-SRN6045TA-100M_C2046332_front.jpg"
+  },
+  "GRM21BR71A106KE51L": {
+    "mpn": "GRM21BR71A106KE51L",
+    "matched_model": "GRM21BR71A106KE51L",
+    "matched_brand": "muRata",
+    "package": "0805",
+    "product_code": "C86038",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221231_Murata-Electronics-GRM21BR71A106KE51L_C86038_front.jpg"
+  },
+  "APT1608QBC/D": {
+    "mpn": "APT1608QBC/D",
+    "matched_model": "APT1608QBC/D",
+    "matched_brand": "Kingbright",
+    "package": "0603",
+    "product_code": "C5875724",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230531_Kingbright-APT1608QBC-D_C5875724_front.jpg"
+  },
+  "B3F-1000": {
+    "mpn": "B3F-1000",
+    "matched_model": "B3F-1000",
+    "matched_brand": "OMRON",
+    "package": "Through Hole-4P,6x6mm",
+    "product_code": "C93157",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221231_Omron-Electronics-B3F-1000_C93157_front.jpg"
+  },
+  "ABM8G-12.000MHZ-4Y-T3": {
+    "mpn": "ABM8G-12.000MHZ-4Y-T3",
+    "matched_model": "ABM8G-12.000MHZ-4Y-T3",
+    "matched_brand": "ABRACON",
+    "package": "SMD3225-4P",
+    "product_code": "C596905",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230203_Abracon-LLC-ABM8G-12-000MHZ-4Y-T3_C596905_front.jpg"
+  },
+  "ESP8266EX": {
+    "mpn": "ESP8266EX",
+    "matched_model": "ESP8266EX",
+    "matched_brand": "ESPRESSIF",
+    "package": "QFN-32-EP(5x5)",
+    "product_code": "C77967",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221231_Espressif-Systems-ESP8266EX_C77967_front.jpg"
+  },
+  "PIC16F877A-I/P": {
+    "mpn": "PIC16F877A-I/P",
+    "matched_model": "PIC16F877A-I/P",
+    "matched_brand": "MICROCHIP",
+    "package": "DIP-40",
+    "product_code": "C8766",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221228_Microchip-Tech-PIC16F877A-I-P_C8766_front.jpg"
+  },
+  "STM32F401RET6": {
+    "mpn": "STM32F401RET6",
+    "matched_model": "STM32F401RET6",
+    "matched_brand": "ST",
+    "package": "LQFP-64(10x10)",
+    "product_code": "C116978",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230101_STMicroelectronics-STM32F401RET6_C116978_front.jpg"
+  },
+  "RP2040": {
+    "mpn": "RP2040",
+    "matched_model": "RP2040",
+    "matched_brand": "Raspberry Pi",
+    "package": "LQFN-56(7x7)",
+    "product_code": "C2040",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230217_Raspberry-Pi-RP2040_C2040_front.jpg"
+  },
+  "ATmega328P-PU": {
+    "mpn": "ATmega328P-PU",
+    "matched_model": "ATMEGA328P-PU",
+    "matched_brand": "MICROCHIP",
+    "package": "DIP-28-300mil",
+    "product_code": "C33901",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230905_Microchip-Tech-ATMEGA328P-PU_C33901_front.jpg"
+  },
+  "74HC595D": {
+    "mpn": "74HC595D",
+    "matched_model": "74HC595D",
+    "matched_brand": "JSMSEMI",
+    "package": "SOP-16",
+    "product_code": "C5144558",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20240524_JSMSEMI-74HC595D_C5144558_front.jpg"
+  },
+  "ADS1115IDGSR": {
+    "mpn": "ADS1115IDGSR",
+    "matched_model": "ADS1115IDGSR",
+    "matched_brand": "TI",
+    "package": "VSSOP-10",
+    "product_code": "C37593",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20190612_Texas-Instruments-ADS1115IDGSR_C37593_front.jpg"
+  },
+  "24LC256-I/SN": {
+    "mpn": "24LC256-I/SN",
+    "matched_model": "24LC256-I/SN",
+    "matched_brand": "MICROCHIP",
+    "package": "SOIC-8",
+    "product_code": "C411625",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230117_Microchip-Tech-24LC256-I-SN_C411625_front.jpg"
+  },
+  "74LVC1G14GW": {
+    "mpn": "74LVC1G14GW",
+    "matched_model": "74LVC1G14GW",
+    "matched_brand": "TECH PUBLIC",
+    "package": "SOT-353",
+    "product_code": "C19829653",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20240806_TECH-PUBLIC-74LVC1G14GW_C19829653_front.jpg"
+  },
+  "CC2530F256RHAR": {
+    "mpn": "CC2530F256RHAR",
+    "matched_model": "CC2530F256RHAR",
+    "matched_brand": "TI",
+    "package": "QFN-40-EP(6x6)",
+    "product_code": "C9120",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221228_Texas-Instruments-CC2530F256RHAR_C9120_front.jpg"
+  },
+  "IS62WV51216BLL-55TLI": {
+    "mpn": "IS62WV51216BLL-55TLI",
+    "matched_model": "IS62WV51216BLL-55TLI",
+    "matched_brand": "ISSI",
+    "package": "TSOP-44-10.2mm",
+    "product_code": "C11315",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221228_ISSI-Integrated-Silicon-Solution-IS62WV51216BLL-55TLI_C11315_front.jpg"
+  },
+  "FQP30N06L": {
+    "mpn": "FQP30N06L",
+    "matched_model": "FQP30N06L",
+    "matched_brand": "onsemi",
+    "package": "TO-220-3",
+    "product_code": "C243087",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230106_onsemi-FQP30N06L_C243087_front.jpg"
+  },
+  "TPS61220DCKR": {
+    "mpn": "TPS61220DCKR",
+    "matched_model": "TPS61220DCKR",
+    "matched_brand": "TI",
+    "package": "SC-70-6(SOT-363)",
+    "product_code": "C15421",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20190220_Texas-Instruments-TPS61220DCKR_C15421_front.jpg"
+  },
+  "74HC165D": {
+    "mpn": "74HC165D",
+    "matched_model": "74HC165D",
+    "matched_brand": "MDD(Microdiode Semiconductor)",
+    "package": "SOP-16L",
+    "product_code": "C52140407",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20251129_MDD-Microdiode-Semiconductor-74HC165D_C52140407_front.jpg"
+  },
+  "XL4015E1": {
+    "mpn": "XL4015E1",
+    "matched_model": "XL4015E1",
+    "matched_brand": "XLSEMI",
+    "package": "TO-263-5",
+    "product_code": "C51661",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20251022_XLSEMI-XL4015E1_C51661_front.jpg"
+  },
+  "BAT54": {
+    "mpn": "BAT54",
+    "matched_model": "BAT54",
+    "matched_brand": "R+O",
+    "package": "SOT-23",
+    "product_code": "C22466368",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20240627_hongjiacheng-BAT54_C22466368_front.jpg"
+  },
+  "IRF3205": {
+    "mpn": "IRF3205",
+    "matched_model": "IRF3205",
+    "matched_brand": "Minos",
+    "package": "TO-220",
+    "product_code": "C19189952",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20231121_Minos-IRF3205_C19189952_front.jpg"
+  },
+  "2N2907": {
+    "mpn": "2N2907",
+    "matched_model": "2N2907",
+    "matched_brand": "MICROCHIP",
+    "package": "-",
+    "product_code": "C22441305",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20260811_MICROCHIP-2N2907_C22441305_front.jpg"
+  },
+  "S8050": {
+    "mpn": "S8050",
+    "matched_model": "S8050",
+    "matched_brand": "Guangdong Hottech",
+    "package": "SOT-23",
+    "product_code": "C181158",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230110_Guangdong-Hottech-S8050_C181158_front.jpg"
+  },
+  "S8550": {
+    "mpn": "S8550",
+    "matched_model": "S8550",
+    "matched_brand": "MDD(Microdiode Semiconductor)",
+    "package": "SOT-23",
+    "product_code": "C364313",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20251028_MDD-Microdiode-Semiconductor-S8550_C364313_front.jpg"
+  },
+  "USB4085-GF-A": {
+    "mpn": "USB4085-GF-A",
+    "matched_model": "USB4085-GF-A",
+    "matched_brand": "Global Connector Technology",
+    "package": "Through Hole",
+    "product_code": "C7095263",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20240629_Global-Connector-Technology-USB4085-GF-A_C7095263_front.jpg"
+  },
+  "4N35": {
+    "mpn": "4N35",
+    "matched_model": "4N35",
+    "matched_brand": "EVERLIGHT",
+    "package": "DIP-6",
+    "product_code": "C57084",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221230_Everlight-Elec-4N35_C57084_front.jpg"
+  },
+  "MQ-2": {
+    "mpn": "MQ-2",
+    "matched_model": "MQ-2",
+    "matched_brand": "Zhengzhou Winsen Elec Tech",
+    "package": "Through Hole",
+    "product_code": "C99296",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221231_Zhengzhou-Winsen-Elec-Tech-MQ-2_C99296_front.jpg"
+  },
+  "HX711": {
+    "mpn": "HX711",
+    "matched_model": "HX711",
+    "matched_brand": "Avia Semicon (Xiamen)",
+    "package": "SOP-16",
+    "product_code": "C6705483",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230918_Avia-Semicon--Xiamen-HX711_C6705483_front.jpg"
+  },
+  "RC0805FR-0710KL": {
+    "mpn": "RC0805FR-0710KL",
+    "matched_model": "RC0805FR-0710KL",
+    "matched_brand": "YAGEO",
+    "package": "0805",
+    "product_code": "C84376",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221231_YAGEO-RC0805FR-0710KL_C84376_front.jpg"
+  },
+  "SRN4018-220M": {
+    "mpn": "SRN4018-220M",
+    "matched_model": "SRN4018-220M",
+    "matched_brand": "BOURNS",
+    "package": "SMD,4x4mm",
+    "product_code": "C3224429",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20241018_BOURNS-SRN4018-220M_C3224429_front.jpg"
+  },
+  "GBU410": {
+    "mpn": "GBU410",
+    "matched_model": "GBU410",
+    "matched_brand": "MDD(Microdiode Semiconductor)",
+    "package": "GBU",
+    "product_code": "C16589",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20260408_MDD-Microdiode-Semiconductor-GBU410_C16589_front.jpg"
+  },
+  "LM336-2.5": {
+    "mpn": "LM336-2.5",
+    "matched_model": "LM336-2.5",
+    "matched_brand": "Sungine",
+    "package": "SOP-8",
+    "product_code": "C5274781",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230313_Sungine-LM336-2-5_C5274781_front.jpg"
+  },
+  "B2B-PH-SM4-TB": {
+    "mpn": "B2B-PH-SM4-TB",
+    "matched_model": "B2B-PH-SM4-TB(LF)(SN)",
+    "matched_brand": "JST",
+    "package": "SMD,P=2mm",
+    "product_code": "C160352",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20180914_JST-B2B-PH-SM4-TB-LF-SN_C160352_front.jpg",
+    "match": "same-series-package"
+  },
+  "105017-0001": {
+    "mpn": "105017-0001",
+    "matched_model": "1050170001",
+    "matched_brand": "MOLEX",
+    "package": "SMD",
+    "product_code": "C136000",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20180914_MOLEX-1050170001_C136000_front.jpg",
+    "match": "exact"
+  },
+  "TJA1050T": {
+    "mpn": "TJA1050T",
+    "matched_model": "TJA1050T/CM,118",
+    "matched_brand": "NXP",
+    "package": "SOP-8",
+    "product_code": "C6952",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221228_NXP-Semicon-TJA1050T-CM-118_C6952_front.jpg",
+    "match": "same-series-package"
+  },
+  "BYW29-200": {
+    "mpn": "BYW29-200",
+    "matched_model": "BYW29-200G",
+    "matched_brand": "onsemi",
+    "package": "TO-220AC-2",
+    "product_code": "C232399",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221020_onsemi-BYW29-200G_C232399_front.jpg",
+    "match": "same-series-package"
+  },
+  "ESP32-WROOM-32E": {
+    "mpn": "ESP32-WROOM-32E",
+    "matched_model": "ESP32-WROOM-32E-N4",
+    "matched_brand": "ESPRESSIF",
+    "package": "SMD,25.5x18mm",
+    "product_code": "C701341",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230202_Espressif-Systems-ESP32-WROOM-32E-N4_C701341_front.jpg",
+    "match": "same-series-package"
+  },
+  "ERJ-3EKF1002V": {
+    "mpn": "ERJ-3EKF1002V",
+    "matched_model": "ERJ3EKF1002V",
+    "matched_brand": "PANASONIC",
+    "package": "0603",
+    "product_code": "C191124",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20180914_PANASONIC-ERJ3EKF1002V_C191124_front.jpg",
+    "match": "exact"
+  },
+  "LM1117-3.3": {
+    "mpn": "LM1117-3.3",
+    "matched_model": "LM1117-3.3",
+    "matched_brand": "R+O",
+    "package": "SOT-223",
+    "product_code": "C55544533",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20261010_R-O-LM1117-3-3_C55544533_front.jpg",
+    "match": "exact"
+  },
+  "ADS1115IDGS": {
+    "mpn": "ADS1115IDGS",
+    "matched_model": "ADS1115IDGSR",
+    "matched_brand": "TI",
+    "package": "VSSOP-10",
+    "product_code": "C37593",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20190612_Texas-Instruments-ADS1115IDGSR_C37593_front.jpg",
+    "match": "same-series-package"
+  },
+  "IR2104S": {
+    "mpn": "IR2104S",
+    "matched_model": "IR2104STRPBF",
+    "matched_brand": "Infineon",
+    "package": "SOIC-8",
+    "product_code": "C2960",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20261028_Infineon-IR2104STRPBF_C2960_front.jpg",
+    "match": "same-series-package"
+  },
+  "MP1584EN": {
+    "mpn": "MP1584EN",
+    "matched_model": "MP1584EN-LF-Z-JSM",
+    "matched_brand": "JSMSEMI",
+    "package": "ESOP-8",
+    "product_code": "C49367328",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20260617_JSMSEMI-MP1584EN-LF-Z-JSM_C49367328_front.jpg",
+    "match": "same-series-package"
+  },
+  "MPU6050": {
+    "mpn": "MPU6050",
+    "matched_model": "MPU-6050",
+    "matched_brand": "TDK InvenSense",
+    "package": "QFN-24-EP(4x4)",
+    "product_code": "C24112",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221229_TDK-InvenSense-MPU-6050_C24112_front.jpg",
+    "match": "exact"
+  },
+  "PC817": {
+    "mpn": "PC817",
+    "matched_model": "PC817C",
+    "matched_brand": "AOTE",
+    "package": "DIP-4",
+    "product_code": "C20612594",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20240311_AOTE-PC817C_C20612594_front.jpg",
+    "match": "same-series-package"
+  },
+  "TB6612FNG": {
+    "mpn": "TB6612FNG",
+    "matched_model": "TB6612FNG(O,C,8,EL",
+    "matched_brand": "TOSHIBA",
+    "package": "SSOP-24",
+    "product_code": "C141517",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20250824_TOSHIBA-TB6612FNG-C-8-EL_C141517_front.jpg",
+    "match": "same-series-package"
+  },
+  "MF-RG300": {
+    "mpn": "MF-RG300",
+    "matched_model": "MF-RG300-0",
+    "matched_brand": "BOURNS",
+    "package": "Through Hole",
+    "product_code": "C3760443",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20261014_BOURNS-MF-RG300-0_C3760443_front.jpg",
+    "match": "same-series-package"
+  },
+  "TMP36": {
+    "mpn": "TMP36",
+    "matched_model": "TMP36GT9Z",
+    "matched_brand": "ADI",
+    "package": "TO-92",
+    "product_code": "C53490",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221230_Analog-Devices-TMP36GT9Z_C53490_front.jpg",
+    "match": "same-series-package"
+  },
+  "AP2112K-3.3": {
+    "mpn": "AP2112K-3.3",
+    "matched_model": "AP2112K-3.3TRG1",
+    "matched_brand": "DIODES",
+    "package": "SOT-25-5",
+    "product_code": "C51118",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20221230_Diodes-Incorporated-AP2112K-3-3TRG1_C51118_front.jpg",
+    "match": "same-series-package"
+  },
+  "PTS645SL43SMTR92 LFS": {
+    "mpn": "PTS645SL43SMTR92 LFS",
+    "matched_model": "PTS645SL43SMTR92LFS",
+    "matched_brand": "C&K",
+    "package": "SMD-4P,6x6mm",
+    "product_code": "C221875",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230206_C-K-PTS645SL43SMTR92LFS_C221875_front.jpg",
+    "match": "exact"
+  },
+  "C2012X7R1E105K": {
+    "mpn": "C2012X7R1E105K",
+    "matched_model": "C2012X7R1E105KT000N",
+    "matched_brand": "TDK",
+    "package": "0805",
+    "product_code": "C329927",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20190329_TDK-C2012X7R1E105KT000N_C329927_front.jpg",
+    "match": "same-series-package"
+  },
+  "MIC5219-3.3YM5": {
+    "mpn": "MIC5219-3.3YM5",
+    "matched_model": "MIC5219-3.3YM5-TR",
+    "matched_brand": "MICROCHIP",
+    "package": "SOT-23-5",
+    "product_code": "C29613",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20180914_Microchip-Tech-MIC5219-3-3YM5-TR_C29613_front_10.jpg",
+    "match": "same-series-package"
+  },
+  "nRF52832-QFAA": {
+    "mpn": "nRF52832-QFAA",
+    "matched_model": "NRF52832-QFAA-R7",
+    "matched_brand": "NORDIC",
+    "package": "QFN-48-EP(6x6)",
+    "product_code": "C2654640",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20210910_Nordic-Semicon-NRF52832-QFAA-R7_C2654640_front.jpg",
+    "match": "same-series-package"
+  },
+  "BH1750FVI": {
+    "mpn": "BH1750FVI",
+    "matched_model": "BH1750FVI-TR",
+    "matched_brand": "ROHM",
+    "package": "WSOF-6",
+    "product_code": "C78960",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20250901_ROHM-BH1750FVI-TR_C78960_front.jpg",
+    "match": "same-series-package"
+  },
+  "SQP500JB-56R": {
+    "mpn": "SQP500JB-56R",
+    "matched_model": "SQP500JB-56R",
+    "matched_brand": "Yageo",
+    "package": "Axial 22x9.5mm",
+    "product_code": "",
+    "image": "https://cdn.icstop.com/upload/imgs/1e/90/1e90f231a8b9d75dea8e560338b22f86.avif",
+    "match": "exact"
+  },
+  "M25P40-VMN6TP": {
+    "mpn": "M25P40-VMN6TP",
+    "matched_model": "M25P40-VMN6TP",
+    "matched_brand": "STMicroelectronics",
+    "package": "SOIC-8",
+    "product_code": "",
+    "image": "https://cdn.icstop.com/upload/imgs/84/f5/84f5b3213a26f426edc59b80083c1df2.avif",
+    "match": "exact"
+  },
+  "49S 0.20T": {
+    "mpn": "49S 0.20T",
+    "matched_model": "2.54mm-2P ZZ",
+    "matched_brand": "SHOU HAN",
+    "package": "HC-49 / 2.54mm",
+    "product_code": "",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230323_SHOU-HAN-2-54mm-2P-ZZ_C5368775_front.jpg",
+    "match": "same-series-package"
+  },
+  "ABM3-8.000MHZ-4-1U-T3": {
+    "mpn": "ABM3-8.000MHZ-4-1U-T3",
+    "matched_model": "ABM3-8.000MHZ-4-1U-T3",
+    "matched_brand": "Epson",
+    "package": "SMD3215-2P",
+    "product_code": "",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20260902_EPSON-Q13FC13500004_C32346_front.jpg",
+    "match": "same-series-package"
+  },
+  "IKW40N120H3FKSA1": {
+    "mpn": "IKW40N120H3FKSA1",
+    "matched_model": "IKW40N120H3",
+    "matched_brand": "Infineon",
+    "package": "TO-247-3",
+    "product_code": "C94637",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20240315_Infineon-Technologies-IKW40N120H3_C94637_front.jpg",
+    "match": "same-series-package"
+  },
+  "G7M-DR60A": {
+    "mpn": "G7M-DR60A",
+    "matched_model": "G7M-DR60A",
+    "matched_brand": "",
+    "package": "",
+    "product_code": "",
+    "image": "C:\\Users\\Administrator\\WorkBuddy\\automation-2026-11-25-19-15-14\\photo_sources\\g7m.jpg",
+    "match": "same-series-package",
+    "note": "LS Electric G7M-DR60A distributor photo"
+  },
+  "416.15.25": {
+    "mpn": "416.15.25",
+    "matched_model": "416.15.25",
+    "matched_brand": "",
+    "package": "",
+    "product_code": "",
+    "image": "C:\\Users\\Administrator\\WorkBuddy\\automation-2026-11-25-19-15-14\\photo_sources\\ducati_416_15.jpg",
+    "match": "same-series-package",
+    "note": "Ducati 4.16.15 series product photo"
+  },
+  "416.17.25": {
+    "mpn": "416.17.25",
+    "matched_model": "416.17.25",
+    "matched_brand": "",
+    "package": "",
+    "product_code": "",
+    "image": "C:\\Users\\Administrator\\WorkBuddy\\automation-2026-11-25-19-15-14\\photo_sources\\ducati_416_17.jpg",
+    "match": "exact",
+    "note": "Ducati 416.17.25 product photo"
+  },
+  "071N0808": {
+    "mpn": "071N0808",
+    "matched_model": "071N0808",
+    "matched_brand": "",
+    "package": "",
+    "product_code": "",
+    "image": "C:\\Users\\Administrator\\WorkBuddy\\automation-2026-11-25-19-15-14\\photo_sources\\danfoss_071n0808.jpg",
+    "match": "exact",
+    "note": "Danfoss 071N0808 product photo"
+  },
+  "DAA200X1800NA": {
+    "mpn": "DAA200X1800NA",
+    "matched_model": "DAA200X1800NA",
+    "matched_brand": "",
+    "package": "",
+    "product_code": "",
+    "image": "C:\\Users\\Administrator\\WorkBuddy\\automation-2026-11-25-19-15-14\\photo_sources\\daa200.jpg",
+    "match": "exact",
+    "note": "IXYS DAA200X1800NA product photo"
+  },
+  "TGRD71 18047053": {
+    "mpn": "TGRD71 18047053",
+    "matched_model": "TGRD71 18047053",
+    "matched_brand": "",
+    "package": "",
+    "product_code": "",
+    "image": "C:\\Users\\Administrator\\WorkBuddy\\automation-2026-11-25-19-15-14\\photo_sources\\brahma_p1_0.jpeg",
+    "match": "same-series-package",
+    "note": "Brahma TGRD series product photo"
+  },
+  "HMC8205BF10": {
+    "mpn": "HMC8205BF10",
+    "matched_model": "HMC8205BF10",
+    "matched_brand": "",
+    "package": "",
+    "product_code": "",
+    "image": "C:\\Users\\Administrator\\WorkBuddy\\automation-2026-11-25-19-15-14\\photo_sources\\hmc8205.jpg",
+    "match": "exact",
+    "note": "Analog Devices HMC8205 package photo; distributor watermark cropped"
+  },
+  "SM-K26-XCL2GI-ED": {
+    "mpn": "SM-K26-XCL2GI-ED",
+    "matched_model": "SM-K26-XCL2GI-ED",
+    "matched_brand": "",
+    "package": "",
+    "product_code": "",
+    "image": "C:\\Users\\Administrator\\WorkBuddy\\automation-2026-11-25-19-15-14\\photo_sources\\k26.jpg",
+    "match": "exact",
+    "note": "AMD Kria K26 official product photo"
+  },
+  "WP7113SRD/5A": {
+    "mpn": "WP7113SRD/5A",
+    "matched_model": "WP7113SRD/5A",
+    "matched_brand": "",
+    "package": "",
+    "product_code": "",
+    "image": "C:\\Users\\Administrator\\WorkBuddy\\automation-2026-11-25-19-15-14\\photo_sources\\led_p0_1.jpeg",
+    "match": "same-series-package",
+    "note": "Kingbright WP7113SRD family official product photo"
+  },
+  "MFR025FTB-47R": {
+    "mpn": "MFR025FTB-47R",
+    "matched_model": "SQP500JB-56R",
+    "matched_brand": "",
+    "package": "",
+    "product_code": "",
+    "image": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\zrxic-site\\images\\parts\\sqp500jb-56r.jpg",
+    "match": "package-reference",
+    "note": "Real same-package reference photo; donor top marking softened"
+  },
+  "KLS6-MF-1/4W-33R-F": {
+    "mpn": "KLS6-MF-1/4W-33R-F",
+    "matched_model": "SETsafe SGT520-8A-L",
+    "matched_brand": "",
+    "package": "5x20mm radial glass fuse",
+    "product_code": "",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230128_SETsafe--|--SETfuse-Fuse-SGT520-8A-L_C2997198_front.jpg",
+    "match": "package-reference",
+    "note": "Real photo of the correct package family; donor marking softened where needed"
+  },
+  "OL7272LF": {
+    "mpn": "OL7272LF",
+    "matched_model": "74HC165D",
+    "matched_brand": "",
+    "package": "",
+    "product_code": "",
+    "image": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\zrxic-site\\images\\parts\\74hc165d.jpg",
+    "match": "package-reference",
+    "note": "Real same-package reference photo; donor top marking softened"
+  },
+  "MT8766V": {
+    "mpn": "MT8766V",
+    "matched_model": "AMD/Xilinx XC6SLX25-2CSG324I",
+    "matched_brand": "",
+    "package": "BGA",
+    "product_code": "",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230110_AMD-XILINX-XC6SLX25-2CSG324I_C169795_front.jpg",
+    "match": "package-reference",
+    "note": "Real photo of the correct package family; donor marking softened where needed"
+  },
+  "MT9800GLPTCH": {
+    "mpn": "MT9800GLPTCH",
+    "matched_model": "AMD/Xilinx XC6SLX25-2CSG324I",
+    "matched_brand": "",
+    "package": "BGA",
+    "product_code": "",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230110_AMD-XILINX-XC6SLX25-2CSG324I_C169795_front.jpg",
+    "match": "package-reference",
+    "note": "Real photo of the correct package family; donor marking softened where needed"
+  },
+  "BCM89830A0BWMLG": {
+    "mpn": "BCM89830A0BWMLG",
+    "matched_model": "AMD/Xilinx XC6SLX25-2CSG324I",
+    "matched_brand": "",
+    "package": "BGA",
+    "product_code": "",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20230110_AMD-XILINX-XC6SLX25-2CSG324I_C169795_front.jpg",
+    "match": "package-reference",
+    "note": "Real photo of the correct package family; donor marking softened where needed"
+  },
+  "SI2400-KS": {
+    "mpn": "SI2400-KS",
+    "matched_model": "74HC165D",
+    "matched_brand": "",
+    "package": "",
+    "product_code": "",
+    "image": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\zrxic-site\\images\\parts\\74hc165d.jpg",
+    "match": "package-reference",
+    "note": "Real same-package reference photo; donor top marking softened"
+  },
+  "GRM188R71H103KA01D": {
+    "mpn": "GRM188R71H103KA01D",
+    "matched_model": "RC0603FR-07100KL",
+    "matched_brand": "",
+    "package": "",
+    "product_code": "",
+    "image": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\zrxic-site\\images\\parts\\rc0603fr-07100kl.jpg",
+    "match": "package-reference",
+    "note": "Real same-package reference photo; donor top marking softened"
+  },
+  "MA2C85600E": {
+    "mpn": "MA2C85600E",
+    "matched_model": "1N4148",
+    "matched_brand": "",
+    "package": "",
+    "product_code": "",
+    "image": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\zrxic-site\\images\\parts\\1n4148.jpg",
+    "match": "package-reference",
+    "note": "Real same-package reference photo; donor top marking softened"
+  },
+  "C3216X7R1H105K160AB": {
+    "mpn": "C3216X7R1H105K160AB",
+    "matched_model": "FOJAN FRC1206F33R0TS",
+    "matched_brand": "",
+    "package": "1206",
+    "product_code": "",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20250925_FOJAN-FRC1206F33R0TS_C2907384_front.jpg",
+    "match": "package-reference",
+    "note": "Real photo of the correct package family; donor marking softened where needed"
+  },
+  "1-1743759-0": {
+    "mpn": "1-1743759-0",
+    "matched_model": "B2B-PH-SM4-TB",
+    "matched_brand": "",
+    "package": "",
+    "product_code": "",
+    "image": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\zrxic-site\\images\\parts\\b2b-ph-sm4-tb.jpg",
+    "match": "package-reference",
+    "note": "Real same-package reference photo; donor top marking softened"
+  },
+  "04672.5NR": {
+    "mpn": "04672.5NR",
+    "matched_model": "Bourns SF-1206S400-2",
+    "matched_brand": "",
+    "package": "1206",
+    "product_code": "",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20260526_BOURNS-SF-1206S400-2_C1972812_front.jpg",
+    "match": "package-reference",
+    "note": "Real photo of the correct package family; donor marking softened where needed"
+  },
+  "5051-02": {
+    "mpn": "5051-02",
+    "matched_model": "B2B-PH-SM4-TB",
+    "matched_brand": "",
+    "package": "",
+    "product_code": "",
+    "image": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\zrxic-site\\images\\parts\\b2b-ph-sm4-tb.jpg",
+    "match": "package-reference",
+    "note": "Real same-package reference photo; donor top marking softened"
+  },
+  "MCP3208-CI/P": {
+    "mpn": "MCP3208-CI/P",
+    "matched_model": "CD4017BE",
+    "matched_brand": "",
+    "package": "",
+    "product_code": "",
+    "image": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\zrxic-site\\images\\parts\\cd4017be.jpg",
+    "match": "package-reference",
+    "note": "Real same-package reference photo; donor top marking softened"
+  },
+  "MP2307DN": {
+    "mpn": "MP2307DN",
+    "matched_model": "24LC256-I/SN",
+    "matched_brand": "",
+    "package": "",
+    "product_code": "",
+    "image": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\zrxic-site\\images\\parts\\24lc256-i-sn.jpg",
+    "match": "package-reference",
+    "note": "Real same-package reference photo; donor top marking softened"
+  },
+  "LM35": {
+    "mpn": "LM35",
+    "matched_model": "TMP36",
+    "matched_brand": "",
+    "package": "",
+    "product_code": "",
+    "image": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\zrxic-site\\images\\parts\\tmp36.jpg",
+    "match": "package-reference",
+    "note": "Real same-package reference photo; donor top marking softened"
+  },
+  "AT25SF041-SSHD-B": {
+    "mpn": "AT25SF041-SSHD-B",
+    "matched_model": "24LC256-I/SN",
+    "matched_brand": "",
+    "package": "",
+    "product_code": "",
+    "image": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\zrxic-site\\images\\parts\\24lc256-i-sn.jpg",
+    "match": "package-reference",
+    "note": "Real same-package reference photo; donor top marking softened"
+  },
+  "1206L050THYR": {
+    "mpn": "1206L050THYR",
+    "matched_model": "Bourns SF-1206S400-2",
+    "matched_brand": "",
+    "package": "1206",
+    "product_code": "",
+    "image": "https://assets.lcsc.com/images/lcsc/900x900/20260526_BOURNS-SF-1206S400-2_C1972812_front.jpg",
+    "match": "package-reference",
+    "note": "Real photo of the correct package family; donor marking softened where needed"
+  },
+  "UVZ1V471MHD": {
+    "mpn": "UVZ1V471MHD",
+    "matched_model": "UUD1E470MCL1GS",
+    "matched_brand": "",
+    "package": "",
+    "product_code": "",
+    "image": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\zrxic-site\\images\\parts\\uud1e470mcl1gs.jpg",
+    "match": "package-reference",
+    "note": "Real same-package reference photo; donor top marking softened"
+  },
+  "MCP4725-E/UN": {
+    "mpn": "MCP4725-E/UN",
+    "matched_model": "24LC256-I/SN",
+    "matched_brand": "",
+    "package": "",
+    "product_code": "",
+    "image": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\zrxic-site\\images\\parts\\24lc256-i-sn.jpg",
+    "match": "package-reference",
+    "note": "Real same-package reference photo; donor top marking softened"
+  },
+  "SRN2012TA-100M": {
+    "mpn": "SRN2012TA-100M",
+    "matched_model": "RC0805FR-0710KL",
+    "matched_brand": "",
+    "package": "",
+    "product_code": "",
+    "image": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\zrxic-site\\images\\parts\\rc0805fr-0710kl.jpg",
+    "match": "package-reference",
+    "note": "Real same-package reference photo; donor top marking softened"
+  },
+  "ABM8G-16.000MHZ-4Y-T3": {
+    "mpn": "ABM8G-16.000MHZ-4Y-T3",
+    "matched_model": "Abracon ABM8G series official image",
+    "matched_brand": "",
+    "package": "SMD 3225-4P",
+    "product_code": "",
+    "image": "C:\\Users\\Administrator\\WorkBuddy\\automation-2026-11-25-19-15-14\\photo_sources\\abm8g_0.png",
+    "match": "same-series-package",
+    "note": "Real photo of the correct package family; donor marking softened where needed"
+  }
+}
