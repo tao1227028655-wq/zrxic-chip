@@ -94,13 +94,20 @@ header{position:sticky;top:0;z-index:60;background:#fff;box-shadow:0 2px 14px rg
 .stat b{display:block;font-size:1.8rem;color:var(--accent);font-weight:800}
 .stat span{font-size:.8rem;color:var(--text2)}
 
-/* category tiles */
-.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
-.cat{background:#fff;border:1px solid var(--border);border-radius:10px;padding:18px;cursor:pointer;transition:.2s;box-shadow:var(--shadow)}
-.cat:hover{border-color:var(--accent);transform:translateY(-3px);box-shadow:0 10px 24px rgba(22,104,220,.13)}
-.cat .ic{width:44px;height:44px;border-radius:9px;background:#eff6ff;display:grid;place-items:center;font-size:1.4rem;margin-bottom:10px}
-.cat b{display:block;color:#16263d;font-size:.96rem;margin-bottom:3px}
-.cat span{font-size:.76rem;color:var(--text2)}
+/* compact category navigator */
+.cat-section{background:#fff}
+.cat-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:22px}
+.cat-head .sec-sub{max-width:680px}
+.cat-all{flex:none}
+.cat-browser{background:#f8fafc;border:1px solid var(--border);border-radius:14px;padding:8px}
+.cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px}
+.cat{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0;border:0;border-radius:9px;padding:14px 16px;background:transparent;cursor:pointer;text-align:left;transition:background .18s,box-shadow .18s}
+.cat:hover{background:#fff;box-shadow:0 5px 18px rgba(20,50,90,.08)}
+.cat b{display:block;color:#16263d;font-size:.9rem;font-weight:650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cat span{flex:none;font-size:.72rem;color:var(--text2);background:#edf2f7;border-radius:20px;padding:3px 8px;line-height:1.4}
+.cat:hover span{background:#e8f1ff;color:var(--accent)}
+@media(max-width:900px){.cats{grid-template-columns:repeat(2,minmax(0,1fr))}.cat-head{align-items:flex-start;flex-direction:column;gap:14px}}
+@media(max-width:520px){.cat{padding:13px 12px}.cat b{font-size:.84rem}.cat span{font-size:.68rem;padding:3px 7px}}
 
 /* featured */
 .featured{background:#f0f4f9}
@@ -359,9 +366,12 @@ textarea:focus{border-color:var(--accent);background:#fff}
   <div class="stat"><b>1 pc</b><span data-i="s4">Trial orders accepted</span></div>
 </div></div>
 
-<section class="sec" id="categories"><div class="wrap">
-  <div class="center"><div class="eyebrow" data-i="catEyebrow">PRODUCT RANGE</div><h2 class="sec-t" data-i="catTitle">Find what you need</h2><p class="sec-sub" data-i="catSub">Browse by category. Can't find your part? Send us the full BOM — we source hard-to-find components.</p></div>
-  <div class="cats" id="catTiles"></div>
+<section class="sec cat-section" id="categories"><div class="wrap">
+  <div class="cat-head">
+    <div><div class="eyebrow" data-i="catEyebrow">PRODUCT RANGE</div><h2 class="sec-t" data-i="catTitle">Find what you need</h2><p class="sec-sub" data-i="catSub">Browse the most requested categories, or open the full catalog to search every part.</p></div>
+    <a href="#catalog" class="btn btn-o cat-all" data-i="catAll">View full catalog →</a>
+  </div>
+  <div class="cat-browser"><div class="cats" id="catTiles"></div></div>
 </div></section>
 
 <section class="sec featured" id="featured"><div class="wrap">
@@ -738,7 +748,7 @@ const I={
   heroLead:"ICs, MCUs, memory, passives, power devices and connectors from Shenzhen & Hong Kong. Search by part number, add to your RFQ list — we confirm stock and send our best price within 24 hours.",
   heroCta1:"Browse parts →",heroCta2:"Send a BOM",t1:"100% original parts",t2:"Quote in 24 hours",t3:"7–14 days to Russia / CIS",liveTitle:"In-demand parts today",
   s1:"Parts in stock list",s2:"Quotation turnaround",s3:"Delivery to RU / CIS",s4:"Trial orders accepted",
-  catEyebrow:"PRODUCT RANGE",catTitle:"Find what you need",catSub:"Browse by category. Can't find your part? Send us the full BOM — we source hard-to-find components.",
+  catEyebrow:"PRODUCT RANGE",catTitle:"Find what you need",catSub:"Browse the most requested categories, or open the full catalog to search every part.",catAll:"View full catalog →",
   featEyebrow:"POPULAR SEARCHES",featTitle:"Featured parts",featSub:"Frequently requested components. Every price is confirmed by inquiry.",featAll:"View all parts →",
   catEyebrow2:"FULL CATALOG",catTitle2:"Component catalog",catSub2:"Search, filter and build your RFQ list. All prices are on request.",
   filterCat:"CATEGORY",filterBrand:"BRAND",priceNote:"Price on request · Quote within 24h",all:"All",allBrands:"All brands",searchPh:"Search by part number or brand, e.g. IRF640",
@@ -769,7 +779,7 @@ const I={
   heroLead:"来自深圳与香港的 IC、单片机、存储器、被动件、功率器件和连接器。按型号搜索，加入询价清单——我们确认库存并在 24 小时内报出最优价格。",
   heroCta1:"浏览型号 →",heroCta2:"发送 BOM",t1:"100% 原装正品",t2:"24 小时报价",t3:"7–14 天送达俄罗斯/独联体",liveTitle:"今日热门型号",
   s1:"现货型号",s2:"报价时效",s3:"送达俄罗斯/独联体",s4:"支持小批量试单",
-  catEyebrow:"产品范围",catTitle:"快速找到所需",catSub:"按分类浏览。找不到型号？把完整 BOM 发给我们——我们代寻难寻料号。",
+  catEyebrow:"产品范围",catTitle:"快速找到所需",catSub:"浏览热门分类，或打开完整目录搜索全部型号。",catAll:"查看完整目录 →",
   featEyebrow:"热门搜索",featTitle:"精选型号",featSub:"客户常查元器件，所有价格均以询价确认为准。",featAll:"查看全部 →",
   catEyebrow2:"完整目录",catTitle2:"元器件目录",catSub2:"搜索、筛选并建立询价清单，所有价格需询价。",
   filterCat:"分类",filterBrand:"品牌",priceNote:"价格需询价 · 24 小时内报价",all:"全部",allBrands:"全部品牌",searchPh:"按型号或品牌搜索，例如 IRF640",
@@ -800,7 +810,7 @@ const I={
   heroLead:"Микросхемы, микроконтроллеры, память, пассивные элементы, силовые приборы и разъёмы из Шэньчжэня и Гонконга. Найдите артикул, добавьте в список запросов — мы подтвердим наличие и пришлём лучшую цену в течение 24 часов.",
   heroCta1:"Смотреть позиции →",heroCta2:"Отправить BOM",t1:"100% оригинальные детали",t2:"Расчёт за 24 часа",t3:"7–14 дней в РФ и СНГ",liveTitle:"Популярные позиции сегодня",
   s1:"Позиций на складе",s2:"Срок расчёта",s3:"Доставка в РФ / СНГ",s4:"Принимаем малые заказы",
-  catEyebrow:"АССОРТИМЕНТ",catTitle:"Найдите нужное",catSub:"Выберите категорию. Не нашли деталь? Пришлите полный BOM — подберём редкие позиции.",
+  catEyebrow:"АССОРТИМЕНТ",catTitle:"Найдите нужное",catSub:"Выберите популярную категорию или откройте полный каталог, чтобы найти любую деталь.",catAll:"Весь каталог →",
   featEyebrow:"ЧАСТО ИЩУТ",featTitle:"Популярные позиции",featSub:"Запрашиваемые компоненты. Цена каждой позиции уточняется по запросу.",featAll:"Все позиции →",
   catEyebrow2:"ПОЛНЫЙ КАТАЛОГ",catTitle2:"Каталог компонентов",catSub2:"Ищите, фильтруйте и формируйте запрос. Все цены — по запросу.",
   filterCat:"КАТЕГОРИЯ",filterBrand:"БРЕНД",priceNote:"Цена по запросу · Расчёт за 24 часа",all:"Все",allBrands:"Все бренды",searchPh:"Поиск по артикулу или бренду, напр. IRF640",
@@ -832,7 +842,7 @@ const DETAIL_I18N={
  ru:{spec:"Характеристики",brand:"Бренд",mpn:"Артикул",pkg:"Корпус",cat:"Категория",datasheet:"Datasheet",datasheetNote:"Официальный datasheet производителя.",openDs:"Открыть datasheet производителя ↗",noDs:"Datasheet по запросу",add:"В запрос",added:"Добавлено",price:"Цена",onReq:"По запросу",refNo:"№ позиции"}
 };
 function dt(k){return (DETAIL_I18N[lang]&&DETAIL_I18N[lang][k])||DETAIL_I18N.en[k]||k}
-const CAT_I18N={en:{},zh:{},ru:{}};CAT_EN.forEach(function(c){['en','zh','ru'].forEach(function(l){CAT_I18N[l][c]=(window.ZX_CAT&&ZX_CAT[c]&&ZX_CAT[c][l])||c})});CAT_EN.forEach(function(c){['en','zh','ru'].forEach(function(l){CAT_I18N[l][c]=(window.ZX_CAT&&ZX_CAT[c]&&ZX_CAT[c][l])||c})});CAT_EN.forEach(function(c){['en','zh','ru'].forEach(function(l){CAT_I18N[l][c]=(window.ZX_CAT&&ZX_CAT[c]&&ZX_CAT[c][l])||c})});CAT_EN.forEach(function(c){['en','zh','ru'].forEach(function(l){CAT_I18N[l][c]=(window.ZX_CAT&&ZX_CAT[c]&&ZX_CAT[c][l])||c})});CAT_EN.forEach(function(c){['en','zh','ru'].forEach(function(l){CAT_I18N[l][c]=(window.ZX_CAT&&ZX_CAT[c]&&ZX_CAT[c][l])||c})});
+const CAT_I18N={en:{},zh:{},ru:{}};CAT_EN.forEach(function(c){['en','zh','ru'].forEach(function(l){CAT_I18N[l][c]=(window.ZX_CAT&&ZX_CAT[c]&&ZX_CAT[c][l])||c})});CAT_EN.forEach(function(c){['en','zh','ru'].forEach(function(l){CAT_I18N[l][c]=(window.ZX_CAT&&ZX_CAT[c]&&ZX_CAT[c][l])||c})});CAT_EN.forEach(function(c){['en','zh','ru'].forEach(function(l){CAT_I18N[l][c]=(window.ZX_CAT&&ZX_CAT[c]&&ZX_CAT[c][l])||c})});CAT_EN.forEach(function(c){['en','zh','ru'].forEach(function(l){CAT_I18N[l][c]=(window.ZX_CAT&&ZX_CAT[c]&&ZX_CAT[c][l])||c})});CAT_EN.forEach(function(c){['en','zh','ru'].forEach(function(l){CAT_I18N[l][c]=(window.ZX_CAT&&ZX_CAT[c]&&ZX_CAT[c][l])||c})});CAT_EN.forEach(function(c){['en','zh','ru'].forEach(function(l){CAT_I18N[l][c]=(window.ZX_CAT&&ZX_CAT[c]&&ZX_CAT[c][l])||c})});
 CAT_EN.forEach(function(c,idx){CAT_I18N.en[c]=c});
 ["电阻","IGBT","二极管","电容","MOSFET","晶体管","光耦","晶振","IC","模块","MCU/WiFi","FPGA模块","ADC","MCU"].forEach(function(v,i){CAT_I18N.zh[CAT_EN[i]]=v});
 ["Резистор","IGBT","Диод","Конденсатор","МОП-транзистор","Транзистор","Оптрон","Кварц","Микросхема","Модуль","MCU / WiFi","FPGA-модуль","АЦП","MCU"].forEach(function(v,i){CAT_I18N.ru[CAT_EN[i]]=v});
@@ -858,9 +868,9 @@ function uniq(a){return [...new Set(a)].sort()}
 function catIconSvg(c,icon){return '<svg width="46" height="46" viewBox="0 0 48 48" fill="none"><rect x="9" y="9" width="30" height="30" rx="5" stroke="#00d4ff" stroke-width="1.6"/><rect x="16" y="16" width="16" height="16" rx="3" stroke="#0088bf" stroke-width="1.2"/><path d="M15 4v5M24 4v5M33 4v5M15 39v5M24 39v5M33 39v5M4 15h5M4 24h5M4 33h5M39 15h5M39 24h5M39 33h5" stroke="#00d4ff" stroke-width="1.4" stroke-linecap="round"/></svg>'}
 function buildCatTiles(){
   var counts={};PARTS.forEach(function(p){counts[p[2]]=(counts[p[2]]||0)+1});
-  CAT_EN.forEach(function(c){if(!counts[c])return});
-  document.getElementById('catTiles').innerHTML=CAT_EN.filter(function(c){return counts[c]}).map(function(c){
-    return '<div class="cat" onclick="pickCat(\''+c.replace(/'/g,"\\'")+'\')"><div class="ic">'+(CAT_ICON[c]||CAT_ICON.IC||'')+'</div><b>'+tc(c)+'</b><span>'+counts[c]+' '+t('partsWord')+'</span></div>';
+  var cats=CAT_EN.filter(function(c){return counts[c]}).sort(function(a,b){return counts[b]-counts[a]}).slice(0,12);
+  document.getElementById('catTiles').innerHTML=cats.map(function(c){
+    return '<button type="button" class="cat" onclick="pickCat(\''+c.replace(/'/g,"\\'")+'\')"><b>'+tc(c)+'</b><span>'+counts[c]+' '+t('partsWord')+'</span></button>';
   }).join('');
 }
 function pickCat(c){fCat=c;fBrand=null;document.getElementById('catalog').scrollIntoView();buildFilters();render()}
