@@ -272,6 +272,8 @@ textarea:focus{border-color:var(--accent);background:#fff}
  .sec{padding:52px 0}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"ZRXIC","legalName":"Shenzhen Zhirui Xin Electronics","url":"https://www.zrxic-chip.com/","email":"zhouguitao@zrxic-chip.com","description":"Independent distributor of original electronic components, sourcing from Shenzhen and Hong Kong with delivery to Russia, Kazakhstan and the CIS."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ZRXIC Component Catalog","url":"https://www.zrxic-chip.com/","publisher":{"@type":"Organization","name":"ZRXIC"},"inLanguage":["en","ru","zh"],"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.zrxic-chip.com/?q={search_term_string}"},"query-input":"required name=search_term_string"}}</script>
 </head>
 <body>
 
@@ -475,6 +477,7 @@ textarea:focus{border-color:var(--accent);background:#fff}
 
 <script>
 /* ---------- i18n ---------- */
+const PART_SLUGS={"MFR025FTB-47R": "mfr025ftb-47r", "KLS6-MF-1/4W-33R-F": "kls6-mf-1-4w-33r-f", "IKW40N120H3FKSA1": "ikw40n120h3fksa1", "VS-60EPU04-N3": "vs-60epu04-n3", "SQP500JB-56R": "sqp500jb-56r", "CK45-B3FD222KYGNA": "ck45-b3fd222kygna", "IRF640NPBF": "irf640npbf", "ZTX653": "ztx653", "LTV-817-A": "ltv-817-a", "49S 0.20T": "49s-0-20t", "OL7272LF": "ol7272lf", "G7M-DR60A": "g7m-dr60a", "416.17.25": "416-17-25", "416.15.25": "416-15-25", "071N0808": "071n0808", "TGRD71 18047053": "tgrd71-18047053", "MT8766V": "mt8766v", "DAA200X1800NA": "daa200x1800na", "MT9800GLPTCH": "mt9800glptch", "ESP32-S3R8": "esp32-s3r8", "HMC8205BF10": "hmc8205bf10", "SM-K26-XCL2GI-ED": "sm-k26-xcl2gi-ed", "BCM89830A0BWMLG": "bcm89830a0bwmlg", "SI2400-KS": "si2400-ks", "MA2C85600E": "ma2c85600e", "AD7960BCPZ": "ad7960bcpz", "PIC16F870-I/SP": "pic16f870-i-sp", "STM32G441KBU6": "stm32g441kbu6", "SR560": "sr560", "SR340": "sr340", "1N5822": "1n5822", "SR3200": "sr3200", "AD7192BRUZ-REEL": "ad7192bruz-reel", "AD7124-4BRUZ-RL7": "ad7124-4bruz-rl7", "AD24C02": "ad24c02", "AD8605ARTZ-REEL7": "ad8605artz-reel7", "AD7689BCPZRL7": "ad7689bcpzrl7", "AD623ARZ-R7": "ad623arz-r7", "AD7190BRUZ-REEL": "ad7190bruz-reel", "AD8628ARTZ-REEL7": "ad8628artz-reel7", "AD7606BSTZ": "ad7606bstz", "AD7124-8BCPZ-RL7": "ad7124-8bcpz-rl7", "AD8066ARZ-R7": "ad8066arz-r7", "AD8310ARMZ-REEL7": "ad8310armz-reel7", "AD5791BRUZ": "ad5791bruz", "AD620ARZ-REEL": "ad620arz-reel", "AD7792BRUZ-REEL": "ad7792bruz-reel", "AD8421ARZ-R7": "ad8421arz-r7", "AD7616BSTZ": "ad7616bstz", "AD7799BRUZ-REEL": "ad7799bruz-reel", "AD8603AUJZ-REEL7": "ad8603aujz-reel7", "AD7606BSTZ-RL": "ad7606bstz-rl", "AD8253ARMZ-R7": "ad8253armz-r7", "AD7682BCPZRL7": "ad7682bcpzrl7", "AD7606BBSTZ": "ad7606bbstz", "AD8616ARMZ-REEL": "ad8616armz-reel", "AD7124-8BCPZ": "ad7124-8bcpz", "AD8221ARZ-R7": "ad8221arz-r7", "STM32F103C8T6": "stm32f103c8t6", "STM32F030F4P6TR": "stm32f030f4p6tr", "STM32F030C8T6": "stm32f030c8t6", "STM32F407VET6": "stm32f407vet6", "STM32F103CBT6": "stm32f103cbt6", "STM32F103RCT6": "stm32f103rct6", "STM32G031G8U6": "stm32g031g8u6", "STM32F030K6T6": "stm32f030k6t6", "STM32G030C8T6": "stm32g030c8t6", "STM32G070CBT6": "stm32g070cbt6", "STM32F103RET6": "stm32f103ret6", "STM32L051C8T6": "stm32l051c8t6", "STM32F407VGT6": "stm32f407vgt6", "STM32G030K8T6": "stm32g030k8t6", "STM32G070RBT6": "stm32g070rbt6", "STM32G431CBT6": "stm32g431cbt6", "STM32F103VET6": "stm32f103vet6", "STM32F103VCT6": "stm32f103vct6", "STM32F103RBT6": "stm32f103rbt6", "STM32F405RGT6": "stm32f405rgt6", "STM32F407ZGT6": "stm32f407zgt6", "STM32F407ZET6": "stm32f407zet6", "STM32G431CBU6": "stm32g431cbu6", "STM32F030CCT6": "stm32f030cct6", "STM32L151C8T6A": "stm32l151c8t6a", "STM32F303CBT6": "stm32f303cbt6", "STM32H750VBT6": "stm32h750vbt6", "STM32G431RBT6": "stm32g431rbt6", "STM32F107VCT6": "stm32f107vct6", "STM32F105RCT6": "stm32f105rct6"};
 const PARTS=[
  ["Hitano","MFR025FTB-47R","Resistor","Axial","金属膜电阻 47Ω 1/4W ±1%","https://hitano.com.tw/?p=3322",""],
  ["KLS Electronic","KLS6-MF-1/4W-33R-F","Resistor","Axial","金属膜电阻 33Ω 1/4W ±1%","",""],
@@ -718,7 +721,7 @@ function card(p,feat){
   var key=p[1],ini=cart.has(key);
   return '<div class="card" onclick="openDetail(\''+key.replace(/'/g,"\\'")+'\')">'+(feat?'<span class="badge-new">★</span>':'')+
    '<div class="thumb">'+catIconSvg()+'</div>'+
-   '<div class="brand">'+(p[0]==='-'?'—':p[0])+'</div><div class="mpn">'+p[1]+'</div>'+
+   '<div class="brand">'+(p[0]==='-'?'—':p[0])+'</div><div class="mpn"><a href="/parts/'+(PART_SLUGS[p[1]]||'')+'.html" onclick="event.stopPropagation()" style="color:inherit">'+p[1]+'</a></div>'+
    '<span class="cat-tag">'+tc(p[2])+'</span>'+
    '<div class="price">'+t('priceOnReq')+'<small>'+t('quote24')+'</small></div>'+
    '<button class="add '+(ini?'done':'')+'" onclick="event.stopPropagation();addPart(this)" data-m="'+key.replace(/'/g,"\\'")+'">'+(ini?t('added'):'+ '+t('add'))+'</button></div>';
@@ -732,7 +735,7 @@ function renderFeatured(){
   document.getElementById('featGrid').innerHTML=PARTS.slice(0,4).map(function(p){return card(p,true)}).join('');
 }
 function renderHeroRows(){
-  document.getElementById('heroRows').innerHTML=PARTS.slice(0,5).map(function(p){return '<div class="mini-row"><div><div class="br">'+(p[0]==='-'?'—':p[0])+'</div><div class="mpn">'+p[1]+'</div></div><span class="rq">'+t('priceOnReq')+'</span></div>'}).join('');
+  document.getElementById('heroRows').innerHTML=PARTS.slice(0,5).map(function(p){return '<div class="mini-row"><div><div class="br">'+(p[0]==='-'?'—':p[0])+'</div><div class="mpn"><a href="/parts/'+(PART_SLUGS[p[1]]||'')+'.html" onclick="event.stopPropagation()" style="color:inherit">'+p[1]+'</a></div></div><span class="rq">'+t('priceOnReq')+'</span></div>'}).join('');
 }
 function renderBrands(){
   var bs=uniq(PARTS.map(function(p){return p[0]}).filter(function(b){return b!=='-'}));
