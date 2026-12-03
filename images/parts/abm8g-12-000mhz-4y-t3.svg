@@ -1,8 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<defs>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1f5f9"/><stop offset=".45" stop-color="#b9c3cf"/><stop offset="1" stop-color="#8b95a3"/></linearGradient>
+  <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#344054"/><stop offset=".55" stop-color="#202936"/><stop offset="1" stop-color="#111827"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4d58d"/><stop offset="1" stop-color="#b88a2b"/></linearGradient>
+</defs>
 <rect width="400" height="300" fill="#ffffff"/>
 <rect x="14" y="14" width="372" height="272" rx="10" fill="#fbfcfe" stroke="#e8edf3"/>
 <text x="30" y="42" font-size="13" font-weight="700" fill="#1668dc">ZRXIC</text>
 <text x="370" y="42" text-anchor="end" font-size="10" fill="#98a2b3">Crystal · SMD 3225-4P</text>
-<rect x="140" y="105" width="120" height="88" rx="12" fill="#c9d2dc"/><rect x="156" y="120" width="88" height="58" rx="8" fill="#e8edf2"/><path d="M160 193v32M240 193v32" stroke="#aab4c2" stroke-width="5"/><text x="200" y="155" text-anchor="middle" font-size="15" fill="#344054">ABM8G-12.000MH</text>
+<rect x="147.0" y="125.0" width="112" height="58" rx="10" fill="#1b2430" opacity=".14"/><rect x="144.0" y="121.0" width="112" height="58" rx="10" fill="url(#metal)"/><rect x="154.0" y="131.0" width="92" height="38" rx="7" fill="#e8edf2"/><rect x="185.0" y="177.0" width="8" height="28" fill="url(#metal)"/><rect x="207.0" y="177.0" width="8" height="28" fill="url(#metal)"/><text x="200" y="154" text-anchor="middle" font-size="12" fill="#344054">ABM8G-12.000MHZ-4Y</text>
 <text x="200" y="270" text-anchor="middle" font-size="12" fill="#667085">ABM8G-12.000MHZ-4Y-T3</text>
 </svg>
