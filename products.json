@@ -5,10 +5,12 @@
     "c": "电阻",
     "q": "100",
     "p": "Axial",
-    "spec": "金属膜电阻 47Ω 1/4W ±1%",
+    "spec": "Metal film resistor, 47Ω, 1/4W, ±1%",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/mfr025ftb-47r.svg"
+    "image": "/images/parts/mfr025ftb-47r.svg",
+    "spec_zh": "金属膜电阻 47Ω 1/4W ±1%",
+    "spec_ru": "Металлоплёночный резистор, 47 Ом, 1/4 Вт, ±1%"
   },
   {
     "b": "KLS Electronic",
@@ -16,10 +18,12 @@
     "c": "电阻",
     "q": "200",
     "p": "Axial",
-    "spec": "金属膜电阻 33Ω 1/4W ±1%",
+    "spec": "Metal film resistor, 33Ω, 1/4W, ±1%",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/kls6-mf-1-4w-33r-f.svg"
+    "image": "/images/parts/kls6-mf-1-4w-33r-f.svg",
+    "spec_zh": "金属膜电阻 33Ω 1/4W ±1%",
+    "spec_ru": "Металлоплёночный резистор, 33 Ом, 1/4 Вт, ±1%"
   },
   {
     "b": "Infineon",
@@ -27,10 +31,12 @@
     "c": "IGBT",
     "q": "200",
     "p": "TO-247-3",
-    "spec": "1200V 40A IGBT，带反并联二极管，Vce(sat) 2.05V，483W",
+    "spec": "1200V 40A IGBT with anti-parallel diode, Vce(sat) 2.05V, 483W",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ikw40n120h3fksa1.svg"
+    "image": "/images/parts/ikw40n120h3fksa1.svg",
+    "spec_zh": "1200V 40A IGBT，带反并联二极管，Vce(sat) 2.05V，483W",
+    "spec_ru": "IGBT 1200 В 40 А со встроенным обратным диодом, Vce(sat) 2,05 В, 483 Вт"
   },
   {
     "b": "Vishay",
@@ -38,10 +44,12 @@
     "c": "二极管",
     "q": "200",
     "p": "TO-247-2",
-    "spec": "快恢复二极管 400V 60A，Trr 85ns，Vf 1.05V@60A",
+    "spec": "Fast recovery diode, 400V 60A, Trr 85ns, Vf 1.05V@60A",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/vs-60epu04-n3.svg"
+    "image": "/images/parts/vs-60epu04-n3.svg",
+    "spec_zh": "快恢复二极管 400V 60A，Trr 85ns，Vf 1.05V@60A",
+    "spec_ru": "Быстровосстанавливающийся диод, 400 В 60 А, Trr 85 нс, Vf 1,05 В при 60 А"
   },
   {
     "b": "Yageo",
@@ -49,10 +57,12 @@
     "c": "电阻",
     "q": "100",
     "p": "Axial 22x9.5mm",
-    "spec": "水泥电阻 56Ω ±5% 5W，阻燃绕线",
+    "spec": "Cement wirewound resistor, 56Ω, ±5%, 5W, flame-retardant",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/sqp500jb-56r.svg"
+    "image": "/images/parts/sqp500jb-56r.svg",
+    "spec_zh": "水泥电阻 56Ω ±5% 5W，阻燃绕线",
+    "spec_ru": "Цементный проволочный резистор, 56 Ом, ±5%, 5 Вт, огнестойкий"
   },
   {
     "b": "TDK",
@@ -60,10 +70,12 @@
     "c": "电容",
     "q": "100",
     "p": "Disc D12.5mm P7.5mm",
-    "spec": "高压陶瓷电容 2.2nF(2200pF) ±10% 3kVDC，B 特性",
+    "spec": "High-voltage ceramic capacitor, 2.2nF (2200pF), ±10%, 3kVDC, class B",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ck45-b3fd222kygna.svg"
+    "image": "/images/parts/ck45-b3fd222kygna.svg",
+    "spec_zh": "高压陶瓷电容 2.2nF(2200pF) ±10% 3kVDC，B 特性",
+    "spec_ru": "Высоковольтный керамический конденсатор, 2,2 нФ (2200 пФ), ±10%, 3 кВ DC, характеристика B"
   },
   {
     "b": "Infineon",
@@ -71,10 +83,12 @@
     "c": "MOSFET",
     "q": "120",
     "p": "TO-220",
-    "spec": "N 沟道 MOSFET 200V 18A，Rds(on) 150mΩ@10V，150W",
+    "spec": "N-channel MOSFET, 200V, 18A, Rds(on) 150mΩ@10V, 150W",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/irf640npbf.svg"
+    "image": "/images/parts/irf640npbf.svg",
+    "spec_zh": "N 沟道 MOSFET 200V 18A，Rds(on) 150mΩ@10V，150W",
+    "spec_ru": "N-канальный МОП-транзистор, 200 В, 18 А, Rds(on) 150 мОм при 10 В, 150 Вт"
   },
   {
     "b": "Diodes",
@@ -82,10 +96,12 @@
     "c": "三极管",
     "q": "200",
     "p": "TO-92-3",
-    "spec": "NPN 中功率晶体管 100V 2A 1W，fT 175MHz",
+    "spec": "NPN medium-power transistor, 100V, 2A, 1W, fT 175MHz",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ztx653.svg"
+    "image": "/images/parts/ztx653.svg",
+    "spec_zh": "NPN 中功率晶体管 100V 2A 1W，fT 175MHz",
+    "spec_ru": "NPN-транзистор средней мощности, 100 В, 2 А, 1 Вт, fT 175 МГц"
   },
   {
     "b": "Lite-on",
@@ -93,10 +109,12 @@
     "c": "光耦",
     "q": "100",
     "p": "DIP-4",
-    "spec": "单通道晶体管输出光耦，隔离 5000Vrms，CTR 80-160%，Vceo 35V",
+    "spec": "Single-channel transistor-output optocoupler, 5000Vrms isolation, CTR 80-160%, Vceo 35V",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ltv-817-a.svg"
+    "image": "/images/parts/ltv-817-a.svg",
+    "spec_zh": "单通道晶体管输出光耦，隔离 5000Vrms，CTR 80-160%，Vceo 35V",
+    "spec_ru": "Одноканальный транзисторный оптрон, изоляция 5000 В, CTR 80-160%, Vceo 35 В"
   },
   {
     "b": "—",
@@ -104,10 +122,12 @@
     "c": "晶振",
     "q": "200",
     "p": "HC-49S",
-    "spec": "直插晶振，频率/负载参数以原厂规格书为准",
+    "spec": "Through-hole quartz crystal; frequency / load per manufacturer datasheet",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/49s-0-20t.svg"
+    "image": "/images/parts/49s-0-20t.svg",
+    "spec_zh": "直插晶振，频率/负载参数以原厂规格书为准",
+    "spec_ru": "Кварцевый резонатор DIP; частота и нагрузка по даташиту производителя"
   },
   {
     "b": "—",
@@ -115,10 +135,12 @@
     "c": "集成电路",
     "q": "10",
     "p": "-",
-    "spec": "集成电路，详细参数以原厂规格书为准",
+    "spec": "Integrated circuit; full specifications in manufacturer datasheet",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ol7272lf.svg"
+    "image": "/images/parts/ol7272lf.svg",
+    "spec_zh": "集成电路，详细参数以原厂规格书为准",
+    "spec_ru": "Интегральная схема; полные характеристики в даташите производителя"
   },
   {
     "b": "LS/LG",
@@ -126,10 +148,12 @@
     "c": "模块",
     "q": "2",
     "p": "-",
-    "spec": "GLOFA-GM7 主控模块，36 点 DC 输入 / 24 点继电器输出，AC100-240V",
+    "spec": "GLOFA-GM7 main control module, 36 DC inputs / 24 relay outputs, AC100-240V",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/g7m-dr60a.svg"
+    "image": "/images/parts/g7m-dr60a.svg",
+    "spec_zh": "GLOFA-GM7 主控模块，36 点 DC 输入 / 24 点继电器输出，AC100-240V",
+    "spec_ru": "Модуль главного контроллера GLOFA-GM7, 36 входов DC / 24 релейных выхода, AC100-240 В"
   },
   {
     "b": "DUCATI Energia",
@@ -137,10 +161,12 @@
     "c": "模块",
     "q": "1",
     "p": "-",
-    "spec": "燃烧控制器模块，参数以原厂规格书为准",
+    "spec": "Burner controller module; specifications per manufacturer datasheet",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/416-17-25.svg"
+    "image": "/images/parts/416-17-25.svg",
+    "spec_zh": "燃烧控制器模块，参数以原厂规格书为准",
+    "spec_ru": "Модуль контроллера горелки; характеристики по даташиту производителя"
   },
   {
     "b": "DUCATI Energia",
@@ -148,10 +174,12 @@
     "c": "模块",
     "q": "1",
     "p": "-",
-    "spec": "燃烧控制器模块，参数以原厂规格书为准",
+    "spec": "Burner controller module; specifications per manufacturer datasheet",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/416-15-25.svg"
+    "image": "/images/parts/416-15-25.svg",
+    "spec_zh": "燃烧控制器模块，参数以原厂规格书为准",
+    "spec_ru": "Модуль контроллера горелки; характеристики по даташиту производителя"
   },
   {
     "b": "Danfoss",
@@ -159,10 +187,12 @@
     "c": "模块",
     "q": "1",
     "p": "-",
-    "spec": "燃烧器控制部件，参数以原厂规格书为准",
+    "spec": "Burner control unit; specifications per manufacturer datasheet",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/071n0808.svg"
+    "image": "/images/parts/071n0808.svg",
+    "spec_zh": "燃烧器控制部件，参数以原厂规格书为准",
+    "spec_ru": "Блок управления горелкой; характеристики по даташиту производителя"
   },
   {
     "b": "BRAHMA",
@@ -170,10 +200,12 @@
     "c": "模块",
     "q": "2",
     "p": "-",
-    "spec": "TGRD71 系列燃烧控制器，参数以原厂规格书为准",
+    "spec": "TGRD71 series burner controller; specifications per manufacturer datasheet",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/tgrd71-18047053.svg"
+    "image": "/images/parts/tgrd71-18047053.svg",
+    "spec_zh": "TGRD71 系列燃烧控制器，参数以原厂规格书为准",
+    "spec_ru": "Контроллер горелки серии TGRD71; характеристики по даташиту производителя"
   },
   {
     "b": "MediaTek",
@@ -181,10 +213,12 @@
     "c": "集成电路",
     "q": "1000",
     "p": "BGA",
-    "spec": "4G LTE Cat-4 IoT SoC，四核 Cortex-A53/A55 2GHz，14nm，FHD+@60Hz，WiFi5/BT5/GNSS",
+    "spec": "4G LTE Cat-4 IoT SoC, quad-core Cortex-A53/A55 2GHz, 14nm, FHD+@60Hz, WiFi5/BT5/GNSS",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/mt8766v.svg"
+    "image": "/images/parts/mt8766v.svg",
+    "spec_zh": "4G LTE Cat-4 IoT SoC，四核 Cortex-A53/A55 2GHz，14nm，FHD+@60Hz，WiFi5/BT5/GNSS",
+    "spec_ru": "4G LTE Cat-4 IoT SoC, четырёхъядерный Cortex-A53/A55 2 ГГц, 14 нм, FHD+@60 Гц, WiFi5/BT5/GNSS"
   },
   {
     "b": "IXYS",
@@ -192,10 +226,12 @@
     "c": "二极管",
     "q": "75",
     "p": "SOT-227B",
-    "spec": "雪崩整流二极管模块(2 路独立) 1800V 100A×2，Vf 1.24V@100A",
+    "spec": "Avalanche rectifier diode module (2 independent), 1800V, 100A×2, Vf 1.24V@100A",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/daa200x1800na.svg"
+    "image": "/images/parts/daa200x1800na.svg",
+    "spec_zh": "雪崩整流二极管模块(2 路独立) 1800V 100A×2，Vf 1.24V@100A",
+    "spec_ru": "Модуль лавинных выпрямительных диодов (2 независимых), 1800 В, 100 А×2, Vf 1,24 В при 100 А"
   },
   {
     "b": "MediaTek",
@@ -203,21 +239,25 @@
     "c": "集成电路",
     "q": "9200",
     "p": "BGA",
-    "spec": "联发科集成电路，详细参数以原厂规格书为准",
+    "spec": "MediaTek integrated circuit; full specifications in manufacturer datasheet",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/mt9800glptch.svg"
+    "image": "/images/parts/mt9800glptch.svg",
+    "spec_zh": "联发科集成电路，详细参数以原厂规格书为准",
+    "spec_ru": "Интегральная схема MediaTek; полные характеристики в даташите производителя"
   },
   {
     "b": "Espressif",
     "m": "ESP32-S3R8",
-    "c": "MCU / WiFi",
+    "c": "无线单片机",
     "q": "100",
     "p": "QFN-56 7x7mm",
-    "spec": "双核 LX7 240MHz，Wi-Fi + BLE5，8MB PSRAM，45 GPIO",
+    "spec": "Dual-core LX7 240MHz, Wi-Fi + BLE5, 8MB PSRAM, 45 GPIO",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/esp32-s3r8.svg"
+    "image": "/images/parts/esp32-s3r8.svg",
+    "spec_zh": "双核 LX7 240MHz，Wi-Fi + BLE5，8MB PSRAM，45 GPIO",
+    "spec_ru": "Двухъядерный LX7 240 МГц, Wi-Fi + BLE5, 8 МБ PSRAM, 45 GPIO"
   },
   {
     "b": "Analog Devices",
@@ -225,21 +265,25 @@
     "c": "集成电路",
     "q": "500",
     "p": "LDCC-10",
-    "spec": "RF 功率放大器 3-6GHz，Psat 46dBm，增益 28dB，50V",
+    "spec": "RF power amplifier, 3-6GHz, Psat 46dBm, gain 28dB, 50V",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/hmc8205bf10.svg"
+    "image": "/images/parts/hmc8205bf10.svg",
+    "spec_zh": "RF 功率放大器 3-6GHz，Psat 46dBm，增益 28dB，50V",
+    "spec_ru": "ВЧ-усилитель мощности, 3-6 ГГц, Psat 46 дБм, усиление 28 дБ, 50 В"
   },
   {
     "b": "Xilinx",
     "m": "SM-K26-XCL2GI-ED",
-    "c": "FPGA Module",
+    "c": "FPGA 模块",
     "q": "10",
     "p": "SOM 77x60mm",
-    "spec": "Kria K26 工业级 SOM，Zynq UltraScale+，4GB DDR4/16GB eMMC，-40~100℃",
+    "spec": "Kria K26 industrial-grade SOM, Zynq UltraScale+, 4GB DDR4 / 16GB eMMC, -40~100C",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/sm-k26-xcl2gi-ed.svg"
+    "image": "/images/parts/sm-k26-xcl2gi-ed.svg",
+    "spec_zh": "Kria K26 工业级 SOM，Zynq UltraScale+，4GB DDR4/16GB eMMC，-40~100℃",
+    "spec_ru": "Промышленный модуль Kria K26 SOM, Zynq UltraScale+, 4 ГБ DDR4 / 16 ГБ eMMC, -40…100 °C"
   },
   {
     "b": "Broadcom",
@@ -247,10 +291,12 @@
     "c": "集成电路",
     "q": "40000",
     "p": "BGA",
-    "spec": "单口车载以太网收发器(1000BASE-T1)",
+    "spec": "Single-port automotive Ethernet transceiver (1000BASE-T1)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/bcm89830a0bwmlg.svg"
+    "image": "/images/parts/bcm89830a0bwmlg.svg",
+    "spec_zh": "单口车载以太网收发器(1000BASE-T1)",
+    "spec_ru": "Однопортовый автомобильный Ethernet-трансивер (1000BASE-T1)"
   },
   {
     "b": "Skyworks",
@@ -258,10 +304,12 @@
     "c": "集成电路",
     "q": "100",
     "p": "SOIC-16",
-    "spec": "ISOmodem 调制解调器 2.4kbps，3-5.25V，V.21/V.22/V.23（停产）",
+    "spec": "ISOmodem embedded modem, 2.4kbps, 3-5.25V, V.21/V.22/V.23 (discontinued)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/si2400-ks.svg"
+    "image": "/images/parts/si2400-ks.svg",
+    "spec_zh": "ISOmodem 调制解调器 2.4kbps，3-5.25V，V.21/V.22/V.23（停产）",
+    "spec_ru": "Встраиваемый модем ISOmodem, 2,4 кбит/с, 3-5,25 В, V.21/V.22/V.23 (снят с производства)"
   },
   {
     "b": "Panasonic",
@@ -269,10 +317,12 @@
     "c": "集成电路",
     "q": "10",
     "p": "DO-34",
-    "spec": "通用/波段开关二极管 35V 100mA，Vf 1V@100mA（停产）",
+    "spec": "General-purpose / band-switching diode, 35V, 100mA, Vf 1V@100mA (discontinued)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ma2c85600e.svg"
+    "image": "/images/parts/ma2c85600e.svg",
+    "spec_zh": "通用/波段开关二极管 35V 100mA，Vf 1V@100mA（停产）",
+    "spec_ru": "Универсальный / полосовой коммутационный диод, 35 В, 100 мА, Vf 1 В при 100 мА (снят с производства)"
   },
   {
     "b": "Analog Devices",
@@ -280,10 +330,12 @@
     "c": "模数转换器",
     "q": "320",
     "p": "LFCSP-32 5x5mm",
-    "spec": "18 位 5MSPS SAR ADC，真差分 ±4.096V/±5V，SNR 99dB，LVDS 接口",
+    "spec": "18-bit 5MSPS SAR ADC, true differential ±4.096V/±5V, SNR 99dB, LVDS interface",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ad7960bcpz.svg"
+    "image": "/images/parts/ad7960bcpz.svg",
+    "spec_zh": "18 位 5MSPS SAR ADC，真差分 ±4.096V/±5V，SNR 99dB，LVDS 接口",
+    "spec_ru": "18-разрядный SAR АЦП 5 MSPS, истинно дифференциальный ±4,096 В/±5 В, SNR 99 дБ, интерфейс LVDS"
   },
   {
     "b": "Microchip",
@@ -291,10 +343,12 @@
     "c": "微控制器",
     "q": "0",
     "p": "DIP-28",
-    "spec": "8 位 MCU 20MHz，3.5KB Flash/128B RAM，22 IO，5x10b ADC",
+    "spec": "8-bit MCU, 20MHz, 3.5KB Flash / 128B RAM, 22 I/O, 5x10-bit ADC",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/pic16f870-i-sp.svg"
+    "image": "/images/parts/pic16f870-i-sp.svg",
+    "spec_zh": "8 位 MCU 20MHz，3.5KB Flash/128B RAM，22 IO，5x10b ADC",
+    "spec_ru": "8-разрядный микроконтроллер, 20 МГц, 3,5 КБ Flash / 128 Б RAM, 22 I/O, 5x10-бит АЦП"
   },
   {
     "b": "STMicroelectronics",
@@ -302,10 +356,12 @@
     "c": "微控制器",
     "q": "0",
     "p": "UFQFPN-32 5x5mm",
-    "spec": "Cortex-M4 170MHz，128KB Flash/32KB SRAM，FPU/CORDIC/FMAC",
+    "spec": "Cortex-M4 170MHz, 128KB Flash/32KB SRAM, FPU/CORDIC/FMAC",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32g441kbu6.svg"
+    "image": "/images/parts/stm32g441kbu6.svg",
+    "spec_zh": "Cortex-M4 内核 170MHz，128KB Flash / 32KB SRAM，FPU/CORDIC/FMAC",
+    "spec_ru": "Cortex-M4 170 МГц, 128 КБ Flash / 32 КБ SRAM, FPU/CORDIC/FMAC"
   },
   {
     "b": "R+O",
@@ -313,10 +369,12 @@
     "c": "二极管",
     "q": "",
     "p": "DO-201AD",
-    "spec": "肖特基二极管 · DO-201AD",
+    "spec": "Schottky diode · DO-201AD",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/sr560.svg"
+    "image": "/images/parts/sr560.svg",
+    "spec_zh": "肖特基二极管 · DO-201AD",
+    "spec_ru": "Диод Шоттки · DO-201AD"
   },
   {
     "b": "R+O",
@@ -324,10 +382,12 @@
     "c": "二极管",
     "q": "",
     "p": "DO-201AD",
-    "spec": "肖特基二极管 · DO-201AD",
+    "spec": "Schottky diode · DO-201AD",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/sr340.svg"
+    "image": "/images/parts/sr340.svg",
+    "spec_zh": "肖特基二极管 · DO-201AD",
+    "spec_ru": "Диод Шоттки · DO-201AD"
   },
   {
     "b": "R+O",
@@ -335,10 +395,12 @@
     "c": "二极管",
     "q": "",
     "p": "DO-201AD",
-    "spec": "肖特基二极管 · DO-201AD",
+    "spec": "Schottky diode · DO-201AD",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/1n5822.svg"
+    "image": "/images/parts/1n5822.svg",
+    "spec_zh": "肖特基二极管 · DO-201AD",
+    "spec_ru": "Диод Шоттки · DO-201AD"
   },
   {
     "b": "R+O",
@@ -346,10 +408,12 @@
     "c": "二极管",
     "q": "",
     "p": "DO-201AD",
-    "spec": "肖特基二极管 · DO-201AD",
+    "spec": "Schottky diode · DO-201AD",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/sr3200.svg"
+    "image": "/images/parts/sr3200.svg",
+    "spec_zh": "肖特基二极管 · DO-201AD",
+    "spec_ru": "Диод Шоттки · DO-201AD"
   },
   {
     "b": "Analog Devices",
@@ -357,10 +421,12 @@
     "c": "模数转换器",
     "q": "",
     "p": "TSSOP-24",
-    "spec": "模数转换芯片ADC · TSSOP-24",
+    "spec": "Analog-to-Digital Converter (ADC) · TSSOP-24",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ad7192bruz-reel.svg"
+    "image": "/images/parts/ad7192bruz-reel.svg",
+    "spec_zh": "模数转换芯片ADC · TSSOP-24",
+    "spec_ru": "Аналого-цифровой преобразователь (АЦП) · TSSOP-24"
   },
   {
     "b": "Analog Devices",
@@ -368,10 +434,12 @@
     "c": "模数转换器",
     "q": "",
     "p": "TSSOP-24",
-    "spec": "模数转换芯片ADC · TSSOP-24",
+    "spec": "Analog-to-Digital Converter (ADC) · TSSOP-24",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ad7124-4bruz-rl7.svg"
+    "image": "/images/parts/ad7124-4bruz-rl7.svg",
+    "spec_zh": "模数转换芯片ADC · TSSOP-24",
+    "spec_ru": "Аналого-цифровой преобразователь (АЦП) · TSSOP-24"
   },
   {
     "b": "IDCHIP",
@@ -382,7 +450,9 @@
     "spec": "EEPROM · SOT-23-5",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ad24c02.svg"
+    "image": "/images/parts/ad24c02.svg",
+    "spec_zh": "串行 EEPROM 存储器 · SOT-23-5",
+    "spec_ru": "Последовательная EEPROM · SOT-23-5"
   },
   {
     "b": "Analog Devices",
@@ -390,10 +460,12 @@
     "c": "集成电路",
     "q": "",
     "p": "SOT-23-5",
-    "spec": "精密运放 · SOT-23-5",
+    "spec": "Precision operational amplifier · SOT-23-5",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ad8605artz-reel7.svg"
+    "image": "/images/parts/ad8605artz-reel7.svg",
+    "spec_zh": "精密运放 · SOT-23-5",
+    "spec_ru": "Прецизионный операционный усилитель · SOT-23-5"
   },
   {
     "b": "Analog Devices",
@@ -401,10 +473,12 @@
     "c": "模数转换器",
     "q": "",
     "p": "LFCSP-20(4x4)",
-    "spec": "模数转换芯片ADC · LFCSP-20(4x4)",
+    "spec": "Analog-to-Digital Converter (ADC) · LFCSP-20(4x4)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ad7689bcpzrl7.svg"
+    "image": "/images/parts/ad7689bcpzrl7.svg",
+    "spec_zh": "模数转换芯片ADC · LFCSP-20(4x4)",
+    "spec_ru": "Аналого-цифровой преобразователь (АЦП) · LFCSP-20(4x4)"
   },
   {
     "b": "Analog Devices",
@@ -412,10 +486,12 @@
     "c": "集成电路",
     "q": "",
     "p": "SOIC-8",
-    "spec": "仪表放大器 · SOIC-8",
+    "spec": "Instrumentation amplifier · SOIC-8",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ad623arz-r7.svg"
+    "image": "/images/parts/ad623arz-r7.svg",
+    "spec_zh": "仪表放大器 · SOIC-8",
+    "spec_ru": "Инструментальный усилитель · SOIC-8"
   },
   {
     "b": "Analog Devices",
@@ -423,10 +499,12 @@
     "c": "模数转换器",
     "q": "",
     "p": "TSSOP-24",
-    "spec": "模拟前端(AFE) · TSSOP-24",
+    "spec": "Analog Front-End (AFE) · TSSOP-24",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ad7190bruz-reel.svg"
+    "image": "/images/parts/ad7190bruz-reel.svg",
+    "spec_zh": "模拟前端(AFE) · TSSOP-24",
+    "spec_ru": "Аналоговый интерфейс (AFE) · TSSOP-24"
   },
   {
     "b": "Analog Devices",
@@ -434,10 +512,12 @@
     "c": "集成电路",
     "q": "",
     "p": "SOT-23-5",
-    "spec": "精密运放 · SOT-23-5",
+    "spec": "Precision operational amplifier · SOT-23-5",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ad8628artz-reel7.svg"
+    "image": "/images/parts/ad8628artz-reel7.svg",
+    "spec_zh": "精密运放 · SOT-23-5",
+    "spec_ru": "Прецизионный операционный усилитель · SOT-23-5"
   },
   {
     "b": "Analog Devices",
@@ -445,10 +525,12 @@
     "c": "模数转换器",
     "q": "",
     "p": "LQFP-64(10x10)",
-    "spec": "ADC/DAC-专用型 · LQFP-64(10x10)",
+    "spec": "Special-purpose ADC/DAC · LQFP-64(10x10)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ad7606bstz.svg"
+    "image": "/images/parts/ad7606bstz.svg",
+    "spec_zh": "ADC/DAC-专用型 · LQFP-64(10x10)",
+    "spec_ru": "Специализированный АЦП/ЦАП · LQFP-64(10x10)"
   },
   {
     "b": "Analog Devices",
@@ -456,10 +538,12 @@
     "c": "模数转换器",
     "q": "",
     "p": "LFCSP-32(5x5)",
-    "spec": "模数转换芯片ADC · LFCSP-32(5x5)",
+    "spec": "Analog-to-Digital Converter (ADC) · LFCSP-32(5x5)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ad7124-8bcpz-rl7.svg"
+    "image": "/images/parts/ad7124-8bcpz-rl7.svg",
+    "spec_zh": "模数转换芯片ADC · LFCSP-32(5x5)",
+    "spec_ru": "Аналого-цифровой преобразователь (АЦП) · LFCSP-32(5x5)"
   },
   {
     "b": "Analog Devices",
@@ -467,10 +551,12 @@
     "c": "集成电路",
     "q": "",
     "p": "SOIC-8",
-    "spec": "FET输入运放 · SOIC-8",
+    "spec": "FET-input operational amplifier · SOIC-8",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ad8066arz-r7.svg"
+    "image": "/images/parts/ad8066arz-r7.svg",
+    "spec_zh": "FET输入运放 · SOIC-8",
+    "spec_ru": "Операционный усилитель с FET-входом · SOIC-8"
   },
   {
     "b": "Analog Devices",
@@ -478,10 +564,12 @@
     "c": "集成电路",
     "q": "",
     "p": "MSOP-8",
-    "spec": "特殊功能放大器 · MSOP-8",
+    "spec": "Special-function amplifier · MSOP-8",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ad8310armz-reel7.svg"
+    "image": "/images/parts/ad8310armz-reel7.svg",
+    "spec_zh": "特殊功能放大器 · MSOP-8",
+    "spec_ru": "Специальный усилитель · MSOP-8"
   },
   {
     "b": "Analog Devices",
@@ -489,10 +577,12 @@
     "c": "模数转换器",
     "q": "",
     "p": "TSSOP-20",
-    "spec": "数模转换芯片DAC · TSSOP-20",
+    "spec": "Digital-to-Analog Converter (DAC) · TSSOP-20",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ad5791bruz.svg"
+    "image": "/images/parts/ad5791bruz.svg",
+    "spec_zh": "数模转换芯片DAC · TSSOP-20",
+    "spec_ru": "Цифро-аналоговый преобразователь (ЦАП) · TSSOP-20"
   },
   {
     "b": "Analog Devices",
@@ -500,10 +590,12 @@
     "c": "集成电路",
     "q": "",
     "p": "SOIC-8",
-    "spec": "仪表放大器 · SOIC-8",
+    "spec": "Instrumentation amplifier · SOIC-8",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ad620arz-reel.svg"
+    "image": "/images/parts/ad620arz-reel.svg",
+    "spec_zh": "仪表放大器 · SOIC-8",
+    "spec_ru": "Инструментальный усилитель · SOIC-8"
   },
   {
     "b": "Analog Devices",
@@ -511,10 +603,12 @@
     "c": "模数转换器",
     "q": "",
     "p": "TSSOP-16",
-    "spec": "模数转换芯片ADC · TSSOP-16",
+    "spec": "Analog-to-Digital Converter (ADC) · TSSOP-16",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ad7792bruz-reel.svg"
+    "image": "/images/parts/ad7792bruz-reel.svg",
+    "spec_zh": "模数转换芯片ADC · TSSOP-16",
+    "spec_ru": "Аналого-цифровой преобразователь (АЦП) · TSSOP-16"
   },
   {
     "b": "Analog Devices",
@@ -522,10 +616,12 @@
     "c": "集成电路",
     "q": "",
     "p": "SOIC-8",
-    "spec": "仪表放大器 · SOIC-8",
+    "spec": "Instrumentation amplifier · SOIC-8",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ad8421arz-r7.svg"
+    "image": "/images/parts/ad8421arz-r7.svg",
+    "spec_zh": "仪表放大器 · SOIC-8",
+    "spec_ru": "Инструментальный усилитель · SOIC-8"
   },
   {
     "b": "Analog Devices",
@@ -533,10 +629,12 @@
     "c": "模数转换器",
     "q": "",
     "p": "LQFP-80(14x14)",
-    "spec": "模数转换芯片ADC · LQFP-80(14x14)",
+    "spec": "Analog-to-Digital Converter (ADC) · LQFP-80(14x14)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ad7616bstz.svg"
+    "image": "/images/parts/ad7616bstz.svg",
+    "spec_zh": "模数转换芯片ADC · LQFP-80(14x14)",
+    "spec_ru": "Аналого-цифровой преобразователь (АЦП) · LQFP-80(14x14)"
   },
   {
     "b": "Analog Devices",
@@ -544,10 +642,12 @@
     "c": "模数转换器",
     "q": "",
     "p": "TSSOP-16",
-    "spec": "模数转换芯片ADC · TSSOP-16",
+    "spec": "Analog-to-Digital Converter (ADC) · TSSOP-16",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ad7799bruz-reel.svg"
+    "image": "/images/parts/ad7799bruz-reel.svg",
+    "spec_zh": "模数转换芯片ADC · TSSOP-16",
+    "spec_ru": "Аналого-цифровой преобразователь (АЦП) · TSSOP-16"
   },
   {
     "b": "Analog Devices",
@@ -555,10 +655,12 @@
     "c": "集成电路",
     "q": "",
     "p": "TSOT-23-5",
-    "spec": "精密运放 · TSOT-23-5",
+    "spec": "Precision operational amplifier · TSOT-23-5",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ad8603aujz-reel7.svg"
+    "image": "/images/parts/ad8603aujz-reel7.svg",
+    "spec_zh": "精密运放 · TSOT-23-5",
+    "spec_ru": "Прецизионный операционный усилитель · TSOT-23-5"
   },
   {
     "b": "Analog Devices",
@@ -566,10 +668,12 @@
     "c": "模数转换器",
     "q": "",
     "p": "LQFP-64(10x10)",
-    "spec": "ADC/DAC-专用型 · LQFP-64(10x10)",
+    "spec": "Special-purpose ADC/DAC · LQFP-64(10x10)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ad7606bstz-rl.svg"
+    "image": "/images/parts/ad7606bstz-rl.svg",
+    "spec_zh": "ADC/DAC-专用型 · LQFP-64(10x10)",
+    "spec_ru": "Специализированный АЦП/ЦАП · LQFP-64(10x10)"
   },
   {
     "b": "Analog Devices",
@@ -577,10 +681,12 @@
     "c": "集成电路",
     "q": "",
     "p": "MSOP-10",
-    "spec": "仪表放大器 · MSOP-10",
+    "spec": "Instrumentation amplifier · MSOP-10",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ad8253armz-r7.svg"
+    "image": "/images/parts/ad8253armz-r7.svg",
+    "spec_zh": "仪表放大器 · MSOP-10",
+    "spec_ru": "Инструментальный усилитель · MSOP-10"
   },
   {
     "b": "Analog Devices",
@@ -588,10 +694,12 @@
     "c": "模数转换器",
     "q": "",
     "p": "LFCSP-20(4x4)",
-    "spec": "模数转换芯片ADC · LFCSP-20(4x4)",
+    "spec": "Analog-to-Digital Converter (ADC) · LFCSP-20(4x4)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ad7682bcpzrl7.svg"
+    "image": "/images/parts/ad7682bcpzrl7.svg",
+    "spec_zh": "模数转换芯片ADC · LFCSP-20(4x4)",
+    "spec_ru": "Аналого-цифровой преобразователь (АЦП) · LFCSP-20(4x4)"
   },
   {
     "b": "Analog Devices",
@@ -599,10 +707,12 @@
     "c": "模数转换器",
     "q": "",
     "p": "LQFP-64(10x10)",
-    "spec": "ADC/DAC-专用型 · LQFP-64(10x10)",
+    "spec": "Special-purpose ADC/DAC · LQFP-64(10x10)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ad7606bbstz.svg"
+    "image": "/images/parts/ad7606bbstz.svg",
+    "spec_zh": "ADC/DAC-专用型 · LQFP-64(10x10)",
+    "spec_ru": "Специализированный АЦП/ЦАП · LQFP-64(10x10)"
   },
   {
     "b": "Analog Devices",
@@ -610,10 +720,12 @@
     "c": "集成电路",
     "q": "",
     "p": "MSOP-8",
-    "spec": "精密运放 · MSOP-8",
+    "spec": "Precision operational amplifier · MSOP-8",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ad8616armz-reel.svg"
+    "image": "/images/parts/ad8616armz-reel.svg",
+    "spec_zh": "精密运放 · MSOP-8",
+    "spec_ru": "Прецизионный операционный усилитель · MSOP-8"
   },
   {
     "b": "Analog Devices",
@@ -621,10 +733,12 @@
     "c": "模数转换器",
     "q": "",
     "p": "LFCSP-32(5x5)",
-    "spec": "模数转换芯片ADC · LFCSP-32(5x5)",
+    "spec": "Analog-to-Digital Converter (ADC) · LFCSP-32(5x5)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ad7124-8bcpz.svg"
+    "image": "/images/parts/ad7124-8bcpz.svg",
+    "spec_zh": "模数转换芯片ADC · LFCSP-32(5x5)",
+    "spec_ru": "Аналого-цифровой преобразователь (АЦП) · LFCSP-32(5x5)"
   },
   {
     "b": "Analog Devices",
@@ -632,10 +746,12 @@
     "c": "集成电路",
     "q": "",
     "p": "SOIC-8",
-    "spec": "仪表放大器 · SOIC-8",
+    "spec": "Instrumentation amplifier · SOIC-8",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ad8221arz-r7.svg"
+    "image": "/images/parts/ad8221arz-r7.svg",
+    "spec_zh": "仪表放大器 · SOIC-8",
+    "spec_ru": "Инструментальный усилитель · SOIC-8"
   },
   {
     "b": "STMicroelectronics",
@@ -643,10 +759,12 @@
     "c": "微控制器",
     "q": "",
     "p": "LQFP-48(7x7)",
-    "spec": "单片机(MCU/MPU/SOC) · LQFP-48(7x7)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · LQFP-48(7x7)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32f103c8t6.svg"
+    "image": "/images/parts/stm32f103c8t6.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · LQFP-48(7x7)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · LQFP-48(7x7)"
   },
   {
     "b": "STMicroelectronics",
@@ -654,10 +772,12 @@
     "c": "微控制器",
     "q": "",
     "p": "TSSOP-20",
-    "spec": "单片机(MCU/MPU/SOC) · TSSOP-20",
+    "spec": "Microcontroller (MCU/MPU/SoC) · TSSOP-20",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32f030f4p6tr.svg"
+    "image": "/images/parts/stm32f030f4p6tr.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · TSSOP-20",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · TSSOP-20"
   },
   {
     "b": "STMicroelectronics",
@@ -665,10 +785,12 @@
     "c": "微控制器",
     "q": "",
     "p": "LQFP-48(7x7)",
-    "spec": "单片机(MCU/MPU/SOC) · LQFP-48(7x7)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · LQFP-48(7x7)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32f030c8t6.svg"
+    "image": "/images/parts/stm32f030c8t6.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · LQFP-48(7x7)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · LQFP-48(7x7)"
   },
   {
     "b": "STMicroelectronics",
@@ -676,10 +798,12 @@
     "c": "微控制器",
     "q": "",
     "p": "LQFP-100(14x14)",
-    "spec": "单片机(MCU/MPU/SOC) · LQFP-100(14x14)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · LQFP-100(14x14)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32f407vet6.svg"
+    "image": "/images/parts/stm32f407vet6.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · LQFP-100(14x14)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · LQFP-100(14x14)"
   },
   {
     "b": "STMicroelectronics",
@@ -687,10 +811,12 @@
     "c": "微控制器",
     "q": "",
     "p": "LQFP-48(7x7)",
-    "spec": "单片机(MCU/MPU/SOC) · LQFP-48(7x7)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · LQFP-48(7x7)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32f103cbt6.svg"
+    "image": "/images/parts/stm32f103cbt6.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · LQFP-48(7x7)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · LQFP-48(7x7)"
   },
   {
     "b": "STMicroelectronics",
@@ -698,10 +824,12 @@
     "c": "微控制器",
     "q": "",
     "p": "LQFP-64(10x10)",
-    "spec": "单片机(MCU/MPU/SOC) · LQFP-64(10x10)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · LQFP-64(10x10)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32f103rct6.svg"
+    "image": "/images/parts/stm32f103rct6.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · LQFP-64(10x10)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · LQFP-64(10x10)"
   },
   {
     "b": "STMicroelectronics",
@@ -709,10 +837,12 @@
     "c": "微控制器",
     "q": "",
     "p": "UFQFPN-28(4x4)",
-    "spec": "单片机(MCU/MPU/SOC) · UFQFPN-28(4x4)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · UFQFPN-28(4x4)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32g031g8u6.svg"
+    "image": "/images/parts/stm32g031g8u6.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · UFQFPN-28(4x4)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · UFQFPN-28(4x4)"
   },
   {
     "b": "STMicroelectronics",
@@ -720,10 +850,12 @@
     "c": "微控制器",
     "q": "",
     "p": "LQFP-32(7x7)",
-    "spec": "单片机(MCU/MPU/SOC) · LQFP-32(7x7)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · LQFP-32(7x7)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32f030k6t6.svg"
+    "image": "/images/parts/stm32f030k6t6.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · LQFP-32(7x7)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · LQFP-32(7x7)"
   },
   {
     "b": "STMicroelectronics",
@@ -731,10 +863,12 @@
     "c": "微控制器",
     "q": "",
     "p": "LQFP-48(7x7)",
-    "spec": "单片机(MCU/MPU/SOC) · LQFP-48(7x7)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · LQFP-48(7x7)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32g030c8t6.svg"
+    "image": "/images/parts/stm32g030c8t6.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · LQFP-48(7x7)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · LQFP-48(7x7)"
   },
   {
     "b": "STMicroelectronics",
@@ -742,10 +876,12 @@
     "c": "微控制器",
     "q": "",
     "p": "LQFP-48(7x7)",
-    "spec": "单片机(MCU/MPU/SOC) · LQFP-48(7x7)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · LQFP-48(7x7)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32g070cbt6.svg"
+    "image": "/images/parts/stm32g070cbt6.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · LQFP-48(7x7)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · LQFP-48(7x7)"
   },
   {
     "b": "STMicroelectronics",
@@ -753,10 +889,12 @@
     "c": "微控制器",
     "q": "",
     "p": "LQFP-64(10x10)",
-    "spec": "单片机(MCU/MPU/SOC) · LQFP-64(10x10)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · LQFP-64(10x10)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32f103ret6.svg"
+    "image": "/images/parts/stm32f103ret6.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · LQFP-64(10x10)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · LQFP-64(10x10)"
   },
   {
     "b": "STMicroelectronics",
@@ -764,10 +902,12 @@
     "c": "微控制器",
     "q": "",
     "p": "LQFP-48(7x7)",
-    "spec": "单片机(MCU/MPU/SOC) · LQFP-48(7x7)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · LQFP-48(7x7)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32l051c8t6.svg"
+    "image": "/images/parts/stm32l051c8t6.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · LQFP-48(7x7)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · LQFP-48(7x7)"
   },
   {
     "b": "STMicroelectronics",
@@ -775,10 +915,12 @@
     "c": "微控制器",
     "q": "",
     "p": "LQFP-100(14x14)",
-    "spec": "单片机(MCU/MPU/SOC) · LQFP-100(14x14)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · LQFP-100(14x14)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32f407vgt6.svg"
+    "image": "/images/parts/stm32f407vgt6.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · LQFP-100(14x14)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · LQFP-100(14x14)"
   },
   {
     "b": "STMicroelectronics",
@@ -786,10 +928,12 @@
     "c": "微控制器",
     "q": "",
     "p": "LQFP-32(7x7)",
-    "spec": "单片机(MCU/MPU/SOC) · LQFP-32(7x7)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · LQFP-32(7x7)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32g030k8t6.svg"
+    "image": "/images/parts/stm32g030k8t6.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · LQFP-32(7x7)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · LQFP-32(7x7)"
   },
   {
     "b": "STMicroelectronics",
@@ -797,10 +941,12 @@
     "c": "微控制器",
     "q": "",
     "p": "LQFP-64(10x10)",
-    "spec": "单片机(MCU/MPU/SOC) · LQFP-64(10x10)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · LQFP-64(10x10)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32g070rbt6.svg"
+    "image": "/images/parts/stm32g070rbt6.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · LQFP-64(10x10)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · LQFP-64(10x10)"
   },
   {
     "b": "STMicroelectronics",
@@ -808,10 +954,12 @@
     "c": "微控制器",
     "q": "",
     "p": "LQFP-48(7x7)",
-    "spec": "单片机(MCU/MPU/SOC) · LQFP-48(7x7)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · LQFP-48(7x7)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32g431cbt6.svg"
+    "image": "/images/parts/stm32g431cbt6.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · LQFP-48(7x7)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · LQFP-48(7x7)"
   },
   {
     "b": "STMicroelectronics",
@@ -819,10 +967,12 @@
     "c": "微控制器",
     "q": "",
     "p": "LQFP-100(14x14)",
-    "spec": "单片机(MCU/MPU/SOC) · LQFP-100(14x14)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · LQFP-100(14x14)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32f103vet6.svg"
+    "image": "/images/parts/stm32f103vet6.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · LQFP-100(14x14)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · LQFP-100(14x14)"
   },
   {
     "b": "STMicroelectronics",
@@ -830,10 +980,12 @@
     "c": "微控制器",
     "q": "",
     "p": "LQFP-100(14x14)",
-    "spec": "单片机(MCU/MPU/SOC) · LQFP-100(14x14)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · LQFP-100(14x14)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32f103vct6.svg"
+    "image": "/images/parts/stm32f103vct6.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · LQFP-100(14x14)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · LQFP-100(14x14)"
   },
   {
     "b": "STMicroelectronics",
@@ -841,10 +993,12 @@
     "c": "微控制器",
     "q": "",
     "p": "LQFP-64(10x10)",
-    "spec": "单片机(MCU/MPU/SOC) · LQFP-64(10x10)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · LQFP-64(10x10)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32f103rbt6.svg"
+    "image": "/images/parts/stm32f103rbt6.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · LQFP-64(10x10)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · LQFP-64(10x10)"
   },
   {
     "b": "STMicroelectronics",
@@ -852,10 +1006,12 @@
     "c": "微控制器",
     "q": "",
     "p": "LQFP-64(10x10)",
-    "spec": "单片机(MCU/MPU/SOC) · LQFP-64(10x10)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · LQFP-64(10x10)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32f405rgt6.svg"
+    "image": "/images/parts/stm32f405rgt6.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · LQFP-64(10x10)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · LQFP-64(10x10)"
   },
   {
     "b": "STMicroelectronics",
@@ -863,10 +1019,12 @@
     "c": "微控制器",
     "q": "",
     "p": "LQFP-144(20x20)",
-    "spec": "单片机(MCU/MPU/SOC) · LQFP-144(20x20)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · LQFP-144(20x20)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32f407zgt6.svg"
+    "image": "/images/parts/stm32f407zgt6.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · LQFP-144(20x20)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · LQFP-144(20x20)"
   },
   {
     "b": "STMicroelectronics",
@@ -874,10 +1032,12 @@
     "c": "微控制器",
     "q": "",
     "p": "LQFP-144(20x20)",
-    "spec": "单片机(MCU/MPU/SOC) · LQFP-144(20x20)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · LQFP-144(20x20)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32f407zet6.svg"
+    "image": "/images/parts/stm32f407zet6.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · LQFP-144(20x20)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · LQFP-144(20x20)"
   },
   {
     "b": "STMicroelectronics",
@@ -885,10 +1045,12 @@
     "c": "微控制器",
     "q": "",
     "p": "UFQFPN-48(7x7)",
-    "spec": "单片机(MCU/MPU/SOC) · UFQFPN-48(7x7)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · UFQFPN-48(7x7)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32g431cbu6.svg"
+    "image": "/images/parts/stm32g431cbu6.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · UFQFPN-48(7x7)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · UFQFPN-48(7x7)"
   },
   {
     "b": "STMicroelectronics",
@@ -896,10 +1058,12 @@
     "c": "微控制器",
     "q": "",
     "p": "LQFP-48(7x7)",
-    "spec": "单片机(MCU/MPU/SOC) · LQFP-48(7x7)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · LQFP-48(7x7)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32f030cct6.svg"
+    "image": "/images/parts/stm32f030cct6.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · LQFP-48(7x7)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · LQFP-48(7x7)"
   },
   {
     "b": "STMicroelectronics",
@@ -907,10 +1071,12 @@
     "c": "微控制器",
     "q": "",
     "p": "LQFP-48(7x7)",
-    "spec": "单片机(MCU/MPU/SOC) · LQFP-48(7x7)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · LQFP-48(7x7)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32l151c8t6a.svg"
+    "image": "/images/parts/stm32l151c8t6a.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · LQFP-48(7x7)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · LQFP-48(7x7)"
   },
   {
     "b": "STMicroelectronics",
@@ -918,10 +1084,12 @@
     "c": "微控制器",
     "q": "",
     "p": "LQFP-48(7x7)",
-    "spec": "单片机(MCU/MPU/SOC) · LQFP-48(7x7)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · LQFP-48(7x7)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32f303cbt6.svg"
+    "image": "/images/parts/stm32f303cbt6.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · LQFP-48(7x7)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · LQFP-48(7x7)"
   },
   {
     "b": "STMicroelectronics",
@@ -929,10 +1097,12 @@
     "c": "微控制器",
     "q": "",
     "p": "LQFP-100(14x14)",
-    "spec": "单片机(MCU/MPU/SOC) · LQFP-100(14x14)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · LQFP-100(14x14)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32h750vbt6.svg"
+    "image": "/images/parts/stm32h750vbt6.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · LQFP-100(14x14)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · LQFP-100(14x14)"
   },
   {
     "b": "STMicroelectronics",
@@ -940,10 +1110,12 @@
     "c": "微控制器",
     "q": "",
     "p": "LQFP-64(10x10)",
-    "spec": "单片机(MCU/MPU/SOC) · LQFP-64(10x10)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · LQFP-64(10x10)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32g431rbt6.svg"
+    "image": "/images/parts/stm32g431rbt6.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · LQFP-64(10x10)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · LQFP-64(10x10)"
   },
   {
     "b": "STMicroelectronics",
@@ -951,10 +1123,12 @@
     "c": "微控制器",
     "q": "",
     "p": "LQFP-100(14x14)",
-    "spec": "单片机(MCU/MPU/SOC) · LQFP-100(14x14)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · LQFP-100(14x14)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32f107vct6.svg"
+    "image": "/images/parts/stm32f107vct6.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · LQFP-100(14x14)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · LQFP-100(14x14)"
   },
   {
     "b": "STMicroelectronics",
@@ -962,10 +1136,12 @@
     "c": "微控制器",
     "q": "",
     "p": "LQFP-64(10x10)",
-    "spec": "单片机(MCU/MPU/SOC) · LQFP-64(10x10)",
+    "spec": "Microcontroller (MCU/MPU/SoC) · LQFP-64(10x10)",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32f105rct6.svg"
+    "image": "/images/parts/stm32f105rct6.svg",
+    "spec_zh": "单片机(MCU/MPU/SOC) · LQFP-64(10x10)",
+    "spec_ru": "Микроконтроллер (MCU/MPU/SoC) · LQFP-64(10x10)"
   },
   {
     "b": "STMicroelectronics",
@@ -976,7 +1152,9 @@
     "spec": "32-bit Cortex-M4F MCU, 84MHz, 256KB Flash, 64KB SRAM",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/stm32f401ccu6.svg"
+    "image": "/images/parts/stm32f401ccu6.svg",
+    "spec_zh": "32 位 Cortex-M4F 单片机，84MHz，256KB Flash / 64KB SRAM",
+    "spec_ru": "32-разрядный микроконтроллер Cortex-M4F, 84 МГц, 256 КБ Flash / 64 КБ SRAM"
   },
   {
     "b": "Espressif",
@@ -987,7 +1165,9 @@
     "spec": "Wi-Fi + Bluetooth dual-core 32-bit module, 4MB Flash",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/esp32-wroom-32e.svg"
+    "image": "/images/parts/esp32-wroom-32e.svg",
+    "spec_zh": "Wi-Fi + 蓝牙双核 32 位模块，4MB Flash",
+    "spec_ru": "Двухъядерный 32-разрядный модуль Wi-Fi + Bluetooth, 4 МБ Flash"
   },
   {
     "b": "Microchip",
@@ -998,7 +1178,9 @@
     "spec": "8-bit AVR MCU, 20MHz, 32KB Flash, 2KB SRAM",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/atmega328p-au.svg"
+    "image": "/images/parts/atmega328p-au.svg",
+    "spec_zh": "8 位 AVR 单片机，20MHz，32KB Flash / 2KB SRAM",
+    "spec_ru": "8-разрядный AVR-микроконтроллер, 20 МГц, 32 КБ Flash / 2 КБ SRAM"
   },
   {
     "b": "Texas Instruments",
@@ -1009,7 +1191,9 @@
     "spec": "Dual low-power operational amplifier, 3-32V, 1MHz",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/lm358dr.svg"
+    "image": "/images/parts/lm358dr.svg",
+    "spec_zh": "双路低功耗运算放大器，3-32V，1MHz",
+    "spec_ru": "Сдвоенный маломощный операционный усилитель, 3-32 В, 1 МГц"
   },
   {
     "b": "Texas Instruments",
@@ -1020,7 +1204,9 @@
     "spec": "Precision timer, 4.5-16V, adjustable duty cycle",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ne555dr.svg"
+    "image": "/images/parts/ne555dr.svg",
+    "spec_zh": "精密定时器，4.5-16V，占空比可调",
+    "spec_ru": "Прецизионный таймер, 4,5-16 В, регулируемая скважность"
   },
   {
     "b": "Analog Devices",
@@ -1031,7 +1217,9 @@
     "spec": "Low-cost instrumentation amplifier, gain 1-1000",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ad620anz.svg"
+    "image": "/images/parts/ad620anz.svg",
+    "spec_zh": "低成本仪表放大器，增益 1-1000",
+    "spec_ru": "Инструментальный усилитель, коэффициент усиления 1-1000"
   },
   {
     "b": "Texas Instruments",
@@ -1042,7 +1230,9 @@
     "spec": "Fixed 3.3V LDO regulator, 800mA",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/lm1117-3-3.svg"
+    "image": "/images/parts/lm1117-3-3.svg",
+    "spec_zh": "3.3V 固定 LDO 稳压器，800mA",
+    "spec_ru": "Линейный стабилизатор LDO 3,3 В, 800 мА"
   },
   {
     "b": "STMicroelectronics",
@@ -1053,7 +1243,9 @@
     "spec": "Fixed 5V linear regulator, 1.5A",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/l7805cv.svg"
+    "image": "/images/parts/l7805cv.svg",
+    "spec_zh": "5V 固定线性稳压器，1.5A",
+    "spec_ru": "Линейный стабилизатор 5 В, 1,5 А"
   },
   {
     "b": "onsemi",
@@ -1064,7 +1256,9 @@
     "spec": "DC-DC converter controller, 3-40V input",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/mc34063adr2g.svg"
+    "image": "/images/parts/mc34063adr2g.svg",
+    "spec_zh": "DC-DC 转换器控制器，3-40V 输入",
+    "spec_ru": "Контроллер DC-DC преобразователя, вход 3-40 В"
   },
   {
     "b": "Infineon",
@@ -1075,7 +1269,9 @@
     "spec": "N-channel MOSFET, 400V, 10A, Rds(on) 0.55Ω",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/irf740pbf.svg"
+    "image": "/images/parts/irf740pbf.svg",
+    "spec_zh": "N 沟道 MOSFET，400V，10A，Rds(on) 0.55Ω",
+    "spec_ru": "N-канальный МОП-транзистор, 400 В, 10 А, Rds(on) 0,55 Ом"
   },
   {
     "b": "Infineon",
@@ -1086,7 +1282,9 @@
     "spec": "N-channel MOSFET, 30V, 62A, logic-level gate",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/irlb8721pbf.svg"
+    "image": "/images/parts/irlb8721pbf.svg",
+    "spec_zh": "N 沟道 MOSFET，30V，62A，逻辑电平栅极",
+    "spec_ru": "N-канальный МОП-транзистор, 30 В, 62 А, логический уровень затвора"
   },
   {
     "b": "Nexperia",
@@ -1097,7 +1295,9 @@
     "spec": "N-channel MOSFET, 50V, 0.22A, logic-level",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/bss138.svg"
+    "image": "/images/parts/bss138.svg",
+    "spec_zh": "N 沟道 MOSFET，50V，0.22A，逻辑电平",
+    "spec_ru": "N-канальный МОП-транзистор, 50 В, 0,22 А, логический уровень"
   },
   {
     "b": "Vishay",
@@ -1108,7 +1308,9 @@
     "spec": "Fast switching diode, 100V, 150mA",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/1n4148.svg"
+    "image": "/images/parts/1n4148.svg",
+    "spec_zh": "快速开关二极管，100V，150mA",
+    "spec_ru": "Быстродействующий коммутационный диод, 100 В, 150 мА"
   },
   {
     "b": "onsemi",
@@ -1119,7 +1321,9 @@
     "spec": "Schottky rectifier, 40V, 1A",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/1n5819.svg"
+    "image": "/images/parts/1n5819.svg",
+    "spec_zh": "肖特基整流二极管，40V，1A",
+    "spec_ru": "Выпрямительный диод Шоттки, 40 В, 1 А"
   },
   {
     "b": "Diodes Incorporated",
@@ -1130,7 +1334,9 @@
     "spec": "Schottky rectifier, 40V, 1A",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ss14.svg"
+    "image": "/images/parts/ss14.svg",
+    "spec_zh": "肖特基整流二极管，40V，1A",
+    "spec_ru": "Выпрямительный диод Шоттки, 40 В, 1 А"
   },
   {
     "b": "STMicroelectronics",
@@ -1141,7 +1347,9 @@
     "spec": "Ultrafast rectifier, 200V, 8A",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/byw29-200.svg"
+    "image": "/images/parts/byw29-200.svg",
+    "spec_zh": "超快恢复整流二极管，200V，8A",
+    "spec_ru": "Сверхбыстрый выпрямительный диод, 200 В, 8 А"
   },
   {
     "b": "Nexperia",
@@ -1152,7 +1360,9 @@
     "spec": "NPN bipolar transistor, 45V, 100mA",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/bc547.svg"
+    "image": "/images/parts/bc547.svg",
+    "spec_zh": "NPN 双极型晶体管，45V，100mA",
+    "spec_ru": "NPN биполярный транзистор, 45 В, 100 мА"
   },
   {
     "b": "onsemi",
@@ -1163,7 +1373,9 @@
     "spec": "NPN bipolar transistor, 40V, 200mA",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/2n3904.svg"
+    "image": "/images/parts/2n3904.svg",
+    "spec_zh": "NPN 双极型晶体管，40V，200mA",
+    "spec_ru": "NPN биполярный транзистор, 40 В, 200 мА"
   },
   {
     "b": "Murata",
@@ -1174,7 +1386,9 @@
     "spec": "MLCC, 0.1uF, 16V, X7R",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/grm155r71c104ka88d.svg"
+    "image": "/images/parts/grm155r71c104ka88d.svg",
+    "spec_zh": "多层陶瓷电容 MLCC，0.1uF，16V，X7R",
+    "spec_ru": "Керамический конденсатор MLCC, 0,1 мкФ, 16 В, X7R"
   },
   {
     "b": "Murata",
@@ -1185,7 +1399,9 @@
     "spec": "MLCC, 10nF, 50V, X7R",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/grm188r71h103ka01d.svg"
+    "image": "/images/parts/grm188r71h103ka01d.svg",
+    "spec_zh": "多层陶瓷电容 MLCC，10nF，50V，X7R",
+    "spec_ru": "Керамический конденсатор MLCC, 10 нФ, 50 В, X7R"
   },
   {
     "b": "TDK",
@@ -1196,7 +1412,9 @@
     "spec": "MLCC, 1uF, 50V, X7R",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/c3216x7r1h105k160ab.svg"
+    "image": "/images/parts/c3216x7r1h105k160ab.svg",
+    "spec_zh": "多层陶瓷电容 MLCC，1uF，50V，X7R",
+    "spec_ru": "Керамический конденсатор MLCC, 1 мкФ, 50 В, X7R"
   },
   {
     "b": "Nichicon",
@@ -1207,7 +1425,9 @@
     "spec": "Aluminium electrolytic, 47uF, 25V",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/uud1e470mcl1gs.svg"
+    "image": "/images/parts/uud1e470mcl1gs.svg",
+    "spec_zh": "铝电解电容，47uF，25V",
+    "spec_ru": "Алюминиевый электролитический конденсатор, 47 мкФ, 25 В"
   },
   {
     "b": "Yageo",
@@ -1218,7 +1438,9 @@
     "spec": "Thick film resistor, 10kΩ, 1%, 1/16W",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/rc0402fr-0710kl.svg"
+    "image": "/images/parts/rc0402fr-0710kl.svg",
+    "spec_zh": "厚膜电阻，10kΩ，1%，1/16W",
+    "spec_ru": "Толстоплёночный резистор, 10 кОм, 1%, 1/16 Вт"
   },
   {
     "b": "Yageo",
@@ -1229,7 +1451,9 @@
     "spec": "Thick film resistor, 100kΩ, 1%, 1/10W",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/rc0603fr-07100kl.svg"
+    "image": "/images/parts/rc0603fr-07100kl.svg",
+    "spec_zh": "厚膜电阻，100kΩ，1%，1/10W",
+    "spec_ru": "Толстоплёночный резистор, 100 кОм, 1%, 1/10 Вт"
   },
   {
     "b": "Panasonic",
@@ -1240,7 +1464,9 @@
     "spec": "Thick film resistor, 10kΩ, 1%, 1/10W",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/erj-3ekf1002v.svg"
+    "image": "/images/parts/erj-3ekf1002v.svg",
+    "spec_zh": "厚膜电阻，10kΩ，1%，1/10W",
+    "spec_ru": "Толстоплёночный резистор, 10 кОм, 1%, 1/10 Вт"
   },
   {
     "b": "Bourns",
@@ -1251,7 +1477,9 @@
     "spec": "Trimmer potentiometer, 10kΩ, 25 turns",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/3296w-1-103lf.svg"
+    "image": "/images/parts/3296w-1-103lf.svg",
+    "spec_zh": "微调电位器，10kΩ，25 圈",
+    "spec_ru": "Подстроечный потенциометр, 10 кОм, 25 оборотов"
   },
   {
     "b": "Microchip",
@@ -1262,7 +1490,9 @@
     "spec": "Serial EEPROM, 256Kbit, I2C, 2.5-5.5V",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/24lc256-i-p.svg"
+    "image": "/images/parts/24lc256-i-p.svg",
+    "spec_zh": "串行 EEPROM，256Kbit，I2C，2.5-5.5V",
+    "spec_ru": "Последовательная EEPROM, 256 Кбит, I2C, 2,5-5,5 В"
   },
   {
     "b": "Winbond",
@@ -1273,7 +1503,9 @@
     "spec": "SPI NOR Flash, 128Mbit, 133MHz",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/w25q128jvsiq.svg"
+    "image": "/images/parts/w25q128jvsiq.svg",
+    "spec_zh": "SPI NOR 闪存芯片，128Mbit，133MHz",
+    "spec_ru": "SPI NOR Flash, 128 Мбит, 133 МГц"
   },
   {
     "b": "STMicroelectronics",
@@ -1284,7 +1516,9 @@
     "spec": "SPI NOR Flash, 4Mbit, 50MHz",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/m25p40-vmn6tp.svg"
+    "image": "/images/parts/m25p40-vmn6tp.svg",
+    "spec_zh": "SPI NOR 闪存芯片，4Mbit，50MHz",
+    "spec_ru": "SPI NOR Flash, 4 Мбит, 50 МГц"
   },
   {
     "b": "Texas Instruments",
@@ -1295,7 +1529,9 @@
     "spec": "8-bit serial-in parallel-out shift register",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/sn74hc595dr.svg"
+    "image": "/images/parts/sn74hc595dr.svg",
+    "spec_zh": "8 位串行输入并行输出移位寄存器",
+    "spec_ru": "8-разрядный сдвиговый регистр «последовательный вход / параллельный выход»"
   },
   {
     "b": "Nexperia",
@@ -1306,7 +1542,9 @@
     "spec": "Octal bus transceiver, 3-state outputs",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/74hc245d.svg"
+    "image": "/images/parts/74hc245d.svg",
+    "spec_zh": "八路总线收发器，三态输出",
+    "spec_ru": "8-канальный шинный приёмопередатчик с тремя состояниями выхода"
   },
   {
     "b": "Texas Instruments",
@@ -1317,7 +1555,9 @@
     "spec": "Dual differential comparator, 2-36V",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/lm393dr.svg"
+    "image": "/images/parts/lm393dr.svg",
+    "spec_zh": "双路差分比较器，2-36V",
+    "spec_ru": "Сдвоенный дифференциальный компаратор, 2-36 В"
   },
   {
     "b": "STMicroelectronics",
@@ -1328,7 +1568,9 @@
     "spec": "Seven-channel Darlington driver, 500mA",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/uln2003adr.svg"
+    "image": "/images/parts/uln2003adr.svg",
+    "spec_zh": "七路达林顿驱动阵列，500mA",
+    "spec_ru": "7-канальный драйвер Дарлингтона, 500 мА"
   },
   {
     "b": "Maxim Integrated",
@@ -1339,7 +1581,9 @@
     "spec": "RS-232 transceiver, 3.0-5.5V, 2 drivers/2 receivers",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/max3232ese.svg"
+    "image": "/images/parts/max3232ese.svg",
+    "spec_zh": "RS-232 收发器，3.0-5.5V，2 驱动 / 2 接收",
+    "spec_ru": "Приёмопередатчик RS-232, 3,0-5,5 В, 2 передатчика / 2 приёмника"
   },
   {
     "b": "Lite-On",
@@ -1350,7 +1594,9 @@
     "spec": "Phototransistor optocoupler, 5000Vrms isolation",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ltv-817s.svg"
+    "image": "/images/parts/ltv-817s.svg",
+    "spec_zh": "光敏晶体管输出光耦，隔离 5000Vrms",
+    "spec_ru": "Транзисторный оптрон, изоляция 5000 В (ср. кв.)"
   },
   {
     "b": "Abracon",
@@ -1361,7 +1607,9 @@
     "spec": "16MHz crystal, 12pF, ±10ppm",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/abm8g-16-000mhz-4y-t3.svg"
+    "image": "/images/parts/abm8g-16-000mhz-4y-t3.svg",
+    "spec_zh": "16MHz 晶振，12pF，±10ppm",
+    "spec_ru": "Кварцевый резонатор 16 МГц, 12 пФ, ±10 ppm"
   },
   {
     "b": "Kyocera",
@@ -1372,7 +1620,9 @@
     "spec": "8MHz ceramic resonator with built-in capacitor",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/cstce8m00g55-r0.svg"
+    "image": "/images/parts/cstce8m00g55-r0.svg",
+    "spec_zh": "8MHz 陶瓷谐振器，内置负载电容",
+    "spec_ru": "Керамический резонатор 8 МГц со встроенными конденсаторами"
   },
   {
     "b": "Kingbright",
@@ -1383,7 +1633,9 @@
     "spec": "Red SMD LED, 620nm, 2.0V",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/apt2012ec.svg"
+    "image": "/images/parts/apt2012ec.svg",
+    "spec_zh": "红色贴片 LED，620nm，2.0V",
+    "spec_ru": "Красный SMD-светодиод, 620 нм, 2,0 В"
   },
   {
     "b": "TE Connectivity",
@@ -1394,7 +1646,9 @@
     "spec": "Pin header, 2.54mm pitch, single row 40 positions",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/1-1743759-0.svg"
+    "image": "/images/parts/1-1743759-0.svg",
+    "spec_zh": "2.54mm 单排排针，40 位",
+    "spec_ru": "Штыревой разъём 2,54 мм, однорядный, 40 контактов"
   },
   {
     "b": "Molex",
@@ -1405,7 +1659,9 @@
     "spec": "Header connector, 2 position, through-hole",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/5051-02.svg"
+    "image": "/images/parts/5051-02.svg",
+    "spec_zh": "2 位排针连接器，插件",
+    "spec_ru": "Штыревой разъём на 2 контакта, выводной"
   },
   {
     "b": "Littelfuse",
@@ -1416,7 +1672,9 @@
     "spec": "Surface mount fuse, 2.5A, 32V",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/04672-5nr.svg"
+    "image": "/images/parts/04672-5nr.svg",
+    "spec_zh": "贴片保险丝，2.5A，32V",
+    "spec_ru": "SMD-предохранитель, 2,5 А, 32 В"
   },
   {
     "b": "Bourns",
@@ -1427,7 +1685,9 @@
     "spec": "Shielded power inductor, 10uH, 0.42A",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/srn2012ta-100m.svg"
+    "image": "/images/parts/srn2012ta-100m.svg",
+    "spec_zh": "屏蔽功率电感，10uH，0.42A",
+    "spec_ru": "Экранированная силовая индуктивность, 10 мкГн, 0,42 А"
   },
   {
     "b": "Kemet",
@@ -1438,7 +1698,9 @@
     "spec": "MLCC, 0.1uF, 50V, X7R",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/c1210c104k5ractu.svg"
+    "image": "/images/parts/c1210c104k5ractu.svg",
+    "spec_zh": "多层陶瓷电容 MLCC，0.1uF，50V，X7R",
+    "spec_ru": "Керамический конденсатор MLCC, 0,1 мкФ, 50 В, X7R"
   },
   {
     "b": "NXP",
@@ -1449,7 +1711,9 @@
     "spec": "16-bit I2C/SMBus I/O expander with interrupt",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/pca9555bs-118.svg"
+    "image": "/images/parts/pca9555bs-118.svg",
+    "spec_zh": "16 位 I2C/SMBus I/O 扩展器，带中断",
+    "spec_ru": "16-разрядный расширитель I/O I2C/SMBus с прерыванием"
   },
   {
     "b": "Texas Instruments",
@@ -1460,7 +1724,9 @@
     "spec": "1-to-8 I2C multiplexer with reset",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/tca9548apwr.svg"
+    "image": "/images/parts/tca9548apwr.svg",
+    "spec_zh": "1 转 8 路 I2C 多路复用器，带复位",
+    "spec_ru": "Мультиплексор I2C 1-в-8 с функцией сброса"
   },
   {
     "b": "Analog Devices",
@@ -1471,6 +1737,671 @@
     "spec": "16-bit ADC, 4-channel, I2C, 860SPS",
     "sn": "",
     "price": "询价",
-    "image": "/images/parts/ads1115idgs.svg"
+    "image": "/images/parts/ads1115idgs.svg",
+    "spec_zh": "16 位 ADC，4 通道，I2C，860SPS",
+    "spec_ru": "16-разрядный АЦП, 4 канала, I2C, 860 отсчётов/с"
+  },
+  {
+    "b": "Texas Instruments",
+    "m": "LM324DR",
+    "c": "运算放大器",
+    "q": "100",
+    "p": "SOIC-14",
+    "spec": "Quad low-power operational amplifier, 3-32V, 1.2MHz",
+    "spec_zh": "四路低功耗运算放大器，3-32V，1.2MHz",
+    "spec_ru": "Счетверённый маломощный операционный усилитель, 3-32 В, 1,2 МГц",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/lm324dr.svg"
+  },
+  {
+    "b": "Texas Instruments",
+    "m": "LM339DR",
+    "c": "比较器",
+    "q": "100",
+    "p": "SOIC-14",
+    "spec": "Quad differential comparator, 2-36V",
+    "spec_zh": "四路差分比较器，2-36V",
+    "spec_ru": "Счетверённый дифференциальный компаратор, 2-36 В",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/lm339dr.svg"
+  },
+  {
+    "b": "Texas Instruments",
+    "m": "TL072CDR",
+    "c": "运算放大器",
+    "q": "100",
+    "p": "SOIC-8",
+    "spec": "Dual low-noise JFET-input operational amplifier",
+    "spec_zh": "双路低噪声 JFET 输入运算放大器",
+    "spec_ru": "Сдвоенный малошумящий операционный усилитель с JFET-входом",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/tl072cdr.svg"
+  },
+  {
+    "b": "Analog Devices",
+    "m": "OP07CDR",
+    "c": "运算放大器",
+    "q": "100",
+    "p": "SOIC-8",
+    "spec": "Ultra-low offset precision operational amplifier, ±22V",
+    "spec_zh": "超低失调精密运算放大器，±22V",
+    "spec_ru": "Прецизионный операционный усилитель со сверхмалым смещением, ±22 В",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/op07cdr.svg"
+  },
+  {
+    "b": "Texas Instruments",
+    "m": "LM393P",
+    "c": "比较器",
+    "q": "100",
+    "p": "DIP-8",
+    "spec": "Dual differential comparator, 2-36V, DIP-8",
+    "spec_zh": "双路差分比较器，2-36V，DIP 封装",
+    "spec_ru": "Сдвоенный дифференциальный компаратор, 2-36 В, DIP-8",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/lm393p.svg"
+  },
+  {
+    "b": "Microchip",
+    "m": "MCP6002T-I/SN",
+    "c": "运算放大器",
+    "q": "100",
+    "p": "SOIC-8",
+    "spec": "1MHz rail-to-rail dual op-amp, 1.8-6V",
+    "spec_zh": "1MHz 轨到轨双运放，1.8-6V",
+    "spec_ru": "Сдвоенный ОУ с выходом «rail-to-rail», 1 МГц, 1,8-6 В",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/mcp6002t-i-sn.svg"
+  },
+  {
+    "b": "Texas Instruments",
+    "m": "INA128PA",
+    "c": "放大器",
+    "q": "100",
+    "p": "DIP-8",
+    "spec": "Low-power precision instrumentation amplifier, gain 1-10000",
+    "spec_zh": "低功耗精密仪表放大器，增益 1-10000",
+    "spec_ru": "Прецизионный инструментальный усилитель, коэффициент 1-10000",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/ina128pa.svg"
+  },
+  {
+    "b": "Texas Instruments",
+    "m": "LM2596S-5.0",
+    "c": "稳压器",
+    "q": "100",
+    "p": "TO-263-5",
+    "spec": "3A step-down switching regulator, fixed 5V, 150kHz",
+    "spec_zh": "3A 降压开关稳压器，固定 5V 输出，150kHz",
+    "spec_ru": "Понижающий импульсный стабилизатор 3 А, 5 В, 150 кГц",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/lm2596s-5-0.svg"
+  },
+  {
+    "b": "Texas Instruments",
+    "m": "LM2576S-12",
+    "c": "稳压器",
+    "q": "100",
+    "p": "TO-263-5",
+    "spec": "3A step-down regulator, fixed 12V, 52kHz",
+    "spec_zh": "3A 降压稳压器，固定 12V 输出，52kHz",
+    "spec_ru": "Понижающий стабилизатор 3 А, 12 В, 52 кГц",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/lm2576s-12.svg"
+  },
+  {
+    "b": "Advanced Monolithic",
+    "m": "AMS1117-3.3",
+    "c": "稳压器",
+    "q": "100",
+    "p": "SOT-223",
+    "spec": "Fixed 3.3V LDO regulator, 1A",
+    "spec_zh": "3.3V 固定 LDO 稳压器，1A",
+    "spec_ru": "Линейный стабилизатор LDO 3,3 В, 1 А",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/ams1117-3-3.svg"
+  },
+  {
+    "b": "Advanced Monolithic",
+    "m": "AMS1117-5.0",
+    "c": "稳压器",
+    "q": "100",
+    "p": "SOT-223",
+    "spec": "Fixed 5.0V LDO regulator, 1A",
+    "spec_zh": "5.0V 固定 LDO 稳压器，1A",
+    "spec_ru": "Линейный стабилизатор LDO 5,0 В, 1 А",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/ams1117-5-0.svg"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "LD1117V33",
+    "c": "稳压器",
+    "q": "100",
+    "p": "TO-220",
+    "spec": "3.3V LDO regulator, 800mA",
+    "spec_zh": "3.3V LDO 稳压器，800mA",
+    "spec_ru": "Стабилизатор LDO 3,3 В, 800 мА",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/ld1117v33.svg"
+  },
+  {
+    "b": "Texas Instruments",
+    "m": "LM317T",
+    "c": "稳压器",
+    "q": "100",
+    "p": "TO-220",
+    "spec": "Adjustable linear regulator, 1.2-37V, 1.5A",
+    "spec_zh": "可调线性稳压器，1.2-37V，1.5A",
+    "spec_ru": "Регулируемый линейный стабилизатор, 1,2-37 В, 1,5 А",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/lm317t.svg"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "L7809CV",
+    "c": "稳压器",
+    "q": "100",
+    "p": "TO-220",
+    "spec": "Fixed 9V linear regulator, 1.5A",
+    "spec_zh": "9V 固定线性稳压器，1.5A",
+    "spec_ru": "Линейный стабилизатор 9 В, 1,5 А",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/l7809cv.svg"
+  },
+  {
+    "b": "Monolithic Power Systems",
+    "m": "MP1584EN",
+    "c": "稳压器",
+    "q": "100",
+    "p": "SOIC-8",
+    "spec": "3A synchronous step-down converter, 4.5-28V input",
+    "spec_zh": "3A 同步降压转换器，4.5-28V 输入",
+    "spec_ru": "Синхронный понижающий преобразователь 3 А, вход 4,5-28 В",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/mp1584en.svg"
+  },
+  {
+    "b": "Texas Instruments",
+    "m": "TPS5430DDA",
+    "c": "稳压器",
+    "q": "100",
+    "p": "HSOP-8",
+    "spec": "3A step-down converter, 5.5-36V input, 500kHz",
+    "spec_zh": "3A 降压转换器，5.5-36V 输入，500kHz",
+    "spec_ru": "Понижающий преобразователь 3 А, вход 5,5-36 В, 500 кГц",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/tps5430dda.svg"
+  },
+  {
+    "b": "WCH",
+    "m": "CH340G",
+    "c": "接口芯片",
+    "q": "100",
+    "p": "SOP-16",
+    "spec": "USB-to-serial bridge, 12Mbps, built-in oscillator",
+    "spec_zh": "USB 转串口桥接芯片，12Mbps，内置晶振",
+    "spec_ru": "Мост USB-UART, 12 Мбит/с, встроенный генератор",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/ch340g.svg"
+  },
+  {
+    "b": "Silicon Labs",
+    "m": "CP2102-GMR",
+    "c": "接口芯片",
+    "q": "100",
+    "p": "QFN-28",
+    "spec": "USB-to-UART bridge, integrated 1024B EEPROM",
+    "spec_zh": "USB 转 UART 桥接芯片，集成 1024B EEPROM",
+    "spec_ru": "Мост USB-UART со встроенной EEPROM 1024 Б",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/cp2102-gmr.svg"
+  },
+  {
+    "b": "FTDI",
+    "m": "FT232RL",
+    "c": "接口芯片",
+    "q": "100",
+    "p": "SSOP-28",
+    "spec": "USB-to-serial UART/FIFO interface, integrated EEPROM",
+    "spec_zh": "USB 转串口 UART/FIFO 接口芯片，集成 EEPROM",
+    "spec_ru": "Интерфейс USB-UART/FIFO со встроенной EEPROM",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/ft232rl.svg"
+  },
+  {
+    "b": "Maxim Integrated",
+    "m": "MAX485ESA",
+    "c": "接口芯片",
+    "q": "100",
+    "p": "SOIC-8",
+    "spec": "RS-485/RS-422 transceiver, half-duplex, 2.5Mbps",
+    "spec_zh": "RS-485/RS-422 收发器，半双工，2.5Mbps",
+    "spec_ru": "Приёмопередатчик RS-485/RS-422, полудуплекс, 2,5 Мбит/с",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/max485esa.svg"
+  },
+  {
+    "b": "NXP",
+    "m": "TJA1050T",
+    "c": "接口芯片",
+    "q": "100",
+    "p": "SOIC-8",
+    "spec": "High-speed CAN transceiver, 1Mbps",
+    "spec_zh": "高速 CAN 收发器，1Mbps",
+    "spec_ru": "Высокоскоростной CAN-трансивер, 1 Мбит/с",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/tja1050t.svg"
+  },
+  {
+    "b": "Maxim Integrated",
+    "m": "DS18B20",
+    "c": "传感器",
+    "q": "100",
+    "p": "TO-92",
+    "spec": "1-Wire digital thermometer, -55 to 125C, ±0.5C",
+    "spec_zh": "1-Wire 数字温度计，-55~125℃，±0.5℃",
+    "spec_ru": "Цифровой термометр 1-Wire, -55…125 °C, ±0,5 °C",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/ds18b20.svg"
+  },
+  {
+    "b": "Aosong",
+    "m": "DHT11",
+    "c": "传感器",
+    "q": "100",
+    "p": "Module",
+    "spec": "Digital temperature & humidity sensor, 0-50C, 20-90%RH",
+    "spec_zh": "数字温湿度传感器，0-50℃，20-90%RH",
+    "spec_ru": "Цифровой датчик температуры и влажности, 0-50 °C, 20-90 %RH",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/dht11.svg"
+  },
+  {
+    "b": "TDK InvenSense",
+    "m": "MPU6050",
+    "c": "传感器",
+    "q": "100",
+    "p": "QFN-24",
+    "spec": "6-axis MEMS gyroscope + accelerometer, I2C",
+    "spec_zh": "六轴 MEMS 陀螺仪 + 加速度计，I2C",
+    "spec_ru": "6-осевой MEMS-гироскоп и акселерометр, I2C",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/mpu6050.svg"
+  },
+  {
+    "b": "Bosch",
+    "m": "BMP280",
+    "c": "传感器",
+    "q": "100",
+    "p": "LGA-8",
+    "spec": "Digital barometric pressure & temperature sensor, I2C/SPI",
+    "spec_zh": "数字气压与温度传感器，I2C/SPI，300-1100hPa",
+    "spec_ru": "Цифровой датчик давления и температуры, I2C/SPI",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/bmp280.svg"
+  },
+  {
+    "b": "ROHM",
+    "m": "BH1750FVI",
+    "c": "传感器",
+    "q": "100",
+    "p": "WSOF-6",
+    "spec": "Ambient light sensor, I2C, 1-65535 lx",
+    "spec_zh": "环境光强度传感器，I2C，1-65535lx",
+    "spec_ru": "Датчик освещённости, I2C, 1-65535 лк",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/bh1750fvi.svg"
+  },
+  {
+    "b": "Allegro",
+    "m": "ACS712ELCTR-05B-T",
+    "c": "传感器",
+    "q": "100",
+    "p": "SOIC-8",
+    "spec": "Hall-effect current sensor, ±5A, 185mV/A",
+    "spec_zh": "霍尔效应电流传感器，±5A，185mV/A",
+    "spec_ru": "Датчик тока на эффекте Холла, ±5 А, 185 мВ/А",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/acs712elctr-05b-t.svg"
+  },
+  {
+    "b": "Infineon",
+    "m": "IRFZ44NPBF",
+    "c": "MOSFET",
+    "q": "100",
+    "p": "TO-220",
+    "spec": "N-channel MOSFET, 55V, 49A, 17.5mOhm",
+    "spec_zh": "N 沟道 MOSFET，55V，49A，17.5mΩ",
+    "spec_ru": "N-канальный МОП-транзистор, 55 В, 49 А, 17,5 мОм",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/irfz44npbf.svg"
+  },
+  {
+    "b": "Alpha & Omega",
+    "m": "AO3400A",
+    "c": "MOSFET",
+    "q": "100",
+    "p": "SOT-23",
+    "spec": "N-channel MOSFET, 30V, 5.7A",
+    "spec_zh": "N 沟道 MOSFET，30V，5.7A",
+    "spec_ru": "N-канальный МОП-транзистор, 30 В, 5,7 А",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/ao3400a.svg"
+  },
+  {
+    "b": "Infineon",
+    "m": "IR2104S",
+    "c": "驱动芯片",
+    "q": "100",
+    "p": "SOIC-8",
+    "spec": "Half-bridge MOSFET gate driver, 600V",
+    "spec_zh": "半桥 MOSFET 栅极驱动器，600V",
+    "spec_ru": "Драйвер полумоста MOSFET, 600 В",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/ir2104s.svg"
+  },
+  {
+    "b": "Toshiba",
+    "m": "TB6612FNG",
+    "c": "驱动芯片",
+    "q": "100",
+    "p": "SSOP-24",
+    "spec": "Dual DC motor driver, 1.2A per channel",
+    "spec_zh": "双路直流电机驱动，1.2A/通道",
+    "spec_ru": "Сдвоенный драйвер двигателя постоянного тока, 1,2 А на канал",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/tb6612fng.svg"
+  },
+  {
+    "b": "Vishay",
+    "m": "1N4007",
+    "c": "二极管",
+    "q": "100",
+    "p": "DO-41",
+    "spec": "General-purpose rectifier diode, 1000V, 1A",
+    "spec_zh": "通用整流二极管，1000V，1A",
+    "spec_ru": "Выпрямительный диод общего назначения, 1000 В, 1 А",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/1n4007.svg"
+  },
+  {
+    "b": "onsemi",
+    "m": "1N5408",
+    "c": "二极管",
+    "q": "100",
+    "p": "DO-201AD",
+    "spec": "Rectifier diode, 1000V, 3A",
+    "spec_zh": "整流二极管，1000V，3A",
+    "spec_ru": "Выпрямительный диод, 1000 В, 3 А",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/1n5408.svg"
+  },
+  {
+    "b": "Diodes Incorporated",
+    "m": "FR107",
+    "c": "二极管",
+    "q": "100",
+    "p": "DO-41",
+    "spec": "Fast recovery rectifier diode, 1000V, 1A",
+    "spec_zh": "快恢复整流二极管，1000V，1A",
+    "spec_ru": "Быстровосстанавливающийся выпрямительный диод, 1000 В, 1 А",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/fr107.svg"
+  },
+  {
+    "b": "onsemi",
+    "m": "MBR20100CT",
+    "c": "二极管",
+    "q": "100",
+    "p": "TO-220",
+    "spec": "Dual Schottky rectifier, 100V, 20A",
+    "spec_zh": "双肖特基整流管，100V，20A",
+    "spec_ru": "Сдвоенный выпрямительный диод Шоттки, 100 В, 20 А",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/mbr20100ct.svg"
+  },
+  {
+    "b": "Littelfuse",
+    "m": "P6KE6.8A",
+    "c": "二极管",
+    "q": "100",
+    "p": "DO-15",
+    "spec": "TVS transient suppressor diode, 600W, 6.8V",
+    "spec_zh": "TVS 瞬态抑制二极管，600W，6.8V",
+    "spec_ru": "Подавитель переходных напряжений TVS, 600 Вт, 6,8 В",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/p6ke6-8a.svg"
+  },
+  {
+    "b": "onsemi",
+    "m": "2N2222A",
+    "c": "三极管",
+    "q": "100",
+    "p": "TO-92",
+    "spec": "NPN switching transistor, 40V, 0.6A",
+    "spec_zh": "NPN 开关三极管，40V，0.6A",
+    "spec_ru": "NPN-транзистор ключевой, 40 В, 0,6 А",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/2n2222a.svg"
+  },
+  {
+    "b": "Nexperia",
+    "m": "BC337",
+    "c": "三极管",
+    "q": "100",
+    "p": "TO-92",
+    "spec": "NPN bipolar transistor, 45V, 0.5A",
+    "spec_zh": "NPN 三极管，45V，0.5A",
+    "spec_ru": "NPN-транзистор, 45 В, 0,5 А",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/bc337.svg"
+  },
+  {
+    "b": "STMicroelectronics",
+    "m": "TIP41C",
+    "c": "三极管",
+    "q": "100",
+    "p": "TO-220",
+    "spec": "NPN power transistor, 100V, 6A",
+    "spec_zh": "NPN 功率三极管，100V，6A",
+    "spec_ru": "Мощный NPN-транзистор, 100 В, 6 А",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/tip41c.svg"
+  },
+  {
+    "b": "Sharp",
+    "m": "PC817",
+    "c": "光耦",
+    "q": "100",
+    "p": "DIP-4",
+    "spec": "Phototransistor optocoupler, 5000Vrms isolation",
+    "spec_zh": "晶体管输出光耦，隔离 5000Vrms，CTR 80-160%",
+    "spec_ru": "Транзисторный оптрон, изоляция 5000 В (ср. кв.)",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/pc817.svg"
+  },
+  {
+    "b": "Broadcom",
+    "m": "6N137",
+    "c": "光耦",
+    "q": "100",
+    "p": "DIP-8",
+    "spec": "High-speed 10MBd optocoupler, 5000Vrms",
+    "spec_zh": "高速光耦，10MBd，隔离 5000Vrms",
+    "spec_ru": "Высокоскоростной оптрон 10 МБод, изоляция 5000 В",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/6n137.svg"
+  },
+  {
+    "b": "Nexperia",
+    "m": "74HC14D",
+    "c": "逻辑器件",
+    "q": "100",
+    "p": "SOIC-14",
+    "spec": "Hex inverting Schmitt trigger, 2-6V",
+    "spec_zh": "六路施密特触发反相器，2-6V",
+    "spec_ru": "Шесть инверторов с триггером Шмитта, 2-6 В",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/74hc14d.svg"
+  },
+  {
+    "b": "Texas Instruments",
+    "m": "CD4017BE",
+    "c": "逻辑器件",
+    "q": "100",
+    "p": "DIP-16",
+    "spec": "Decade counter with 10 decoded outputs",
+    "spec_zh": "十进制计数器 / 10 路译码输出",
+    "spec_ru": "Десятичный счётчик с 10 дешифрованными выходами",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/cd4017be.svg"
+  },
+  {
+    "b": "Winbond",
+    "m": "W25Q64JVSSIQ",
+    "c": "存储器",
+    "q": "100",
+    "p": "SOIC-8",
+    "spec": "SPI NOR Flash, 64Mbit, 133MHz",
+    "spec_zh": "SPI NOR 闪存芯片，64Mbit，133MHz",
+    "spec_ru": "SPI NOR Flash, 64 Мбит, 133 МГц",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/w25q64jvssiq.svg"
+  },
+  {
+    "b": "Murata",
+    "m": "GRM21BR71A106KE51L",
+    "c": "电容",
+    "q": "100",
+    "p": "0805",
+    "spec": "MLCC, 10uF, 10V, X7R",
+    "spec_zh": "多层陶瓷电容 MLCC，10uF，10V，X7R",
+    "spec_ru": "Керамический конденсатор MLCC, 10 мкФ, 10 В, X7R",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/grm21br71a106ke51l.svg"
+  },
+  {
+    "b": "Yageo",
+    "m": "RC0805FR-071KL",
+    "c": "电阻",
+    "q": "100",
+    "p": "0805",
+    "spec": "Thick film resistor, 1kOhm, 1%, 1/8W",
+    "spec_zh": "厚膜电阻，1kΩ，1%，1/8W",
+    "spec_ru": "Толстоплёночный резистор, 1 кОм, 1%, 1/8 Вт",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/rc0805fr-071kl.svg"
+  },
+  {
+    "b": "Bourns",
+    "m": "SRN6045TA-100M",
+    "c": "电感",
+    "q": "100",
+    "p": "6045",
+    "spec": "Shielded power inductor, 10uH, 3A",
+    "spec_zh": "屏蔽功率电感，10uH，3A",
+    "spec_ru": "Экранированная силовая индуктивность, 10 мкГн, 3 А",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/srn6045ta-100m.svg"
+  },
+  {
+    "b": "Abracon",
+    "m": "ABM8G-12.000MHZ-4Y-T3",
+    "c": "晶振",
+    "q": "100",
+    "p": "SMD 3225-4P",
+    "spec": "12MHz SMD crystal, 12pF, ±10ppm",
+    "spec_zh": "12MHz 贴片晶振，12pF，±10ppm",
+    "spec_ru": "Кварцевый резонатор SMD 12 МГц, 12 пФ, ±10 ppm",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/abm8g-12-000mhz-4y-t3.svg"
+  },
+  {
+    "b": "Kingbright",
+    "m": "APT1608QBC/D",
+    "c": "发光二极管",
+    "q": "100",
+    "p": "0603",
+    "spec": "Blue SMD LED, 470nm, 3.2V",
+    "spec_zh": "蓝色贴片 LED，470nm，3.2V",
+    "spec_ru": "Синий SMD-светодиод, 470 нм, 3,2 В",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/apt1608qbc-d.svg"
+  },
+  {
+    "b": "Omron",
+    "m": "B3F-1000",
+    "c": "开关",
+    "q": "100",
+    "p": "6x6mm",
+    "spec": "Tactile switch, 6x6mm, through-hole",
+    "spec_zh": "轻触开关，6x6mm，插件",
+    "spec_ru": "Тактовая кнопка 6x6 мм, выводная",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/b3f-1000.svg"
+  },
+  {
+    "b": "Bourns",
+    "m": "MF-RG300",
+    "c": "保险丝",
+    "q": "100",
+    "p": "1206",
+    "spec": "PTC resettable fuse, 3A, 6V",
+    "spec_zh": "自恢复保险丝 PPTC，3A，6V",
+    "spec_ru": "Самовосстанавливающийся предохранитель PTC, 3 А, 6 В",
+    "sn": "",
+    "price": "询价",
+    "image": "/images/parts/mf-rg300.svg"
   }
 ]

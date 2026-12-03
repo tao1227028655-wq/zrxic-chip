@@ -52,7 +52,13 @@ textarea{width:100%;min-height:110px;background:var(--panel);border:1px solid va
 .empty{color:var(--text2);text-align:center;padding:40px 0}
 footer{border-top:1px solid var(--border);padding:26px 0;text-align:center;color:var(--text2);font-size:.82rem}
 @media(max-width:820px){.layout{grid-template-columns:1fr}.side{display:none}.tag{display:none}.bar{gap:10px}.hero h1{font-size:1.8rem}}
+
+.langs{display:flex;gap:5px}
+.langs a{border:1px solid var(--border);border-radius:6px;padding:6px 10px;color:var(--text2);font-size:.78rem}
+.langs a:hover,.langs a.on{border-color:var(--accent);color:var(--accent);text-decoration:none}
+.card .specline{font-size:.74rem;color:var(--text2);line-height:1.5;margin:8px 0;height:3em;overflow:hidden}
 </style>
+<script src="/parts-i18n.js"></script>
 </head>
 <body>
 <header><div class="wrap bar">
@@ -62,7 +68,8 @@ footer{border-top:1px solid var(--border);padding:26px 0;text-align:center;color
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg>
     <input id="q" placeholder="Search by MPN or brand, e.g. IRF640NPBF" autocomplete="off">
   </div>
-  <button class="cartbtn" onclick="openCart()">RFQ List <span class="badge" id="badge">0</span></button>
+  <nav class="langs" id="catLangs"><a href="?lang=en" data-lang="en">EN</a><a href="?lang=ru" data-lang="ru">RU</a><a href="?lang=zh" data-lang="zh">中文</a></nav>
+<button class="cartbtn" onclick="openCart()">RFQ List <span class="badge" id="badge">0</span></button>
 </div></header>
 
 <section class="hero"><div class="wrap">
@@ -226,18 +233,72 @@ const PARTS = [
 ["Kemet","C1210C104K5RACTU","Capacitor"],
 ["NXP","PCA9555BS,118","IC"],
 ["Texas Instruments","TCA9548APWR","IC"],
-["Analog Devices","ADS1115IDGS","ADC"]
+["Analog Devices","ADS1115IDGS","ADC"],
+["Texas Instruments","LM324DR","Op Amp"],
+["Texas Instruments","LM339DR","Comparator"],
+["Texas Instruments","TL072CDR","Op Amp"],
+["Analog Devices","OP07CDR","Op Amp"],
+["Texas Instruments","LM393P","Comparator"],
+["Microchip","MCP6002T-I/SN","Op Amp"],
+["Texas Instruments","INA128PA","Amplifier"],
+["Texas Instruments","LM2596S-5.0","Regulator"],
+["Texas Instruments","LM2576S-12","Regulator"],
+["Advanced Monolithic","AMS1117-3.3","Regulator"],
+["Advanced Monolithic","AMS1117-5.0","Regulator"],
+["STMicroelectronics","LD1117V33","Regulator"],
+["Texas Instruments","LM317T","Regulator"],
+["STMicroelectronics","L7809CV","Regulator"],
+["Monolithic Power Systems","MP1584EN","Regulator"],
+["Texas Instruments","TPS5430DDA","Regulator"],
+["WCH","CH340G","Interface"],
+["Silicon Labs","CP2102-GMR","Interface"],
+["FTDI","FT232RL","Interface"],
+["Maxim Integrated","MAX485ESA","Interface"],
+["NXP","TJA1050T","Interface"],
+["Maxim Integrated","DS18B20","Sensor"],
+["Aosong","DHT11","Sensor"],
+["TDK InvenSense","MPU6050","Sensor"],
+["Bosch","BMP280","Sensor"],
+["ROHM","BH1750FVI","Sensor"],
+["Allegro","ACS712ELCTR-05B-T","Sensor"],
+["Infineon","IRFZ44NPBF","MOSFET"],
+["Alpha & Omega","AO3400A","MOSFET"],
+["Infineon","IR2104S","Driver"],
+["Toshiba","TB6612FNG","Driver"],
+["Vishay","1N4007","Diode"],
+["onsemi","1N5408","Diode"],
+["Diodes Incorporated","FR107","Diode"],
+["onsemi","MBR20100CT","Diode"],
+["Littelfuse","P6KE6.8A","Diode"],
+["onsemi","2N2222A","Transistor"],
+["Nexperia","BC337","Transistor"],
+["STMicroelectronics","TIP41C","Transistor"],
+["Sharp","PC817","Optocoupler"],
+["Broadcom","6N137","Optocoupler"],
+["Nexperia","74HC14D","Logic"],
+["Texas Instruments","CD4017BE","Logic"],
+["Winbond","W25Q64JVSSIQ","Memory"],
+["Murata","GRM21BR71A106KE51L","Capacitor"],
+["Yageo","RC0805FR-071KL","Resistor"],
+["Bourns","SRN6045TA-100M","Inductor"],
+["Abracon","ABM8G-12.000MHZ-4Y-T3","Crystal"],
+["Kingbright","APT1608QBC/D","LED"],
+["Omron","B3F-1000","Switch"],
+["Bourns","MF-RG300","Fuse"]
 ];
 let cart = new Set(), fCat = null, fBrand = null;
+var CL=ZX_getLang();
+window.ZX_SLUGS={"MFR025FTB-47R":"mfr025ftb-47r","KLS6-MF-1/4W-33R-F":"kls6-mf-1-4w-33r-f","IKW40N120H3FKSA1":"ikw40n120h3fksa1","VS-60EPU04-N3":"vs-60epu04-n3","SQP500JB-56R":"sqp500jb-56r","CK45-B3FD222KYGNA":"ck45-b3fd222kygna","IRF640NPBF":"irf640npbf","ZTX653":"ztx653","LTV-817-A":"ltv-817-a","49S 0.20T":"49s-0-20t","OL7272LF":"ol7272lf","G7M-DR60A":"g7m-dr60a","416.17.25":"416-17-25","416.15.25":"416-15-25","071N0808":"071n0808","TGRD71 18047053":"tgrd71-18047053","MT8766V":"mt8766v","DAA200X1800NA":"daa200x1800na","MT9800GLPTCH":"mt9800glptch","ESP32-S3R8":"esp32-s3r8","HMC8205BF10":"hmc8205bf10","SM-K26-XCL2GI-ED":"sm-k26-xcl2gi-ed","BCM89830A0BWMLG":"bcm89830a0bwmlg","SI2400-KS":"si2400-ks","MA2C85600E":"ma2c85600e","AD7960BCPZ":"ad7960bcpz","PIC16F870-I/SP":"pic16f870-i-sp","STM32G441KBU6":"stm32g441kbu6","SR560":"sr560","SR340":"sr340","1N5822":"1n5822","SR3200":"sr3200","AD7192BRUZ-REEL":"ad7192bruz-reel","AD7124-4BRUZ-RL7":"ad7124-4bruz-rl7","AD24C02":"ad24c02","AD8605ARTZ-REEL7":"ad8605artz-reel7","AD7689BCPZRL7":"ad7689bcpzrl7","AD623ARZ-R7":"ad623arz-r7","AD7190BRUZ-REEL":"ad7190bruz-reel","AD8628ARTZ-REEL7":"ad8628artz-reel7","AD7606BSTZ":"ad7606bstz","AD7124-8BCPZ-RL7":"ad7124-8bcpz-rl7","AD8066ARZ-R7":"ad8066arz-r7","AD8310ARMZ-REEL7":"ad8310armz-reel7","AD5791BRUZ":"ad5791bruz","AD620ARZ-REEL":"ad620arz-reel","AD7792BRUZ-REEL":"ad7792bruz-reel","AD8421ARZ-R7":"ad8421arz-r7","AD7616BSTZ":"ad7616bstz","AD7799BRUZ-REEL":"ad7799bruz-reel","AD8603AUJZ-REEL7":"ad8603aujz-reel7","AD7606BSTZ-RL":"ad7606bstz-rl","AD8253ARMZ-R7":"ad8253armz-r7","AD7682BCPZRL7":"ad7682bcpzrl7","AD7606BBSTZ":"ad7606bbstz","AD8616ARMZ-REEL":"ad8616armz-reel","AD7124-8BCPZ":"ad7124-8bcpz","AD8221ARZ-R7":"ad8221arz-r7","STM32F103C8T6":"stm32f103c8t6","STM32F030F4P6TR":"stm32f030f4p6tr","STM32F030C8T6":"stm32f030c8t6","STM32F407VET6":"stm32f407vet6","STM32F103CBT6":"stm32f103cbt6","STM32F103RCT6":"stm32f103rct6","STM32G031G8U6":"stm32g031g8u6","STM32F030K6T6":"stm32f030k6t6","STM32G030C8T6":"stm32g030c8t6","STM32G070CBT6":"stm32g070cbt6","STM32F103RET6":"stm32f103ret6","STM32L051C8T6":"stm32l051c8t6","STM32F407VGT6":"stm32f407vgt6","STM32G030K8T6":"stm32g030k8t6","STM32G070RBT6":"stm32g070rbt6","STM32G431CBT6":"stm32g431cbt6","STM32F103VET6":"stm32f103vet6","STM32F103VCT6":"stm32f103vct6","STM32F103RBT6":"stm32f103rbt6","STM32F405RGT6":"stm32f405rgt6","STM32F407ZGT6":"stm32f407zgt6","STM32F407ZET6":"stm32f407zet6","STM32G431CBU6":"stm32g431cbu6","STM32F030CCT6":"stm32f030cct6","STM32L151C8T6A":"stm32l151c8t6a","STM32F303CBT6":"stm32f303cbt6","STM32H750VBT6":"stm32h750vbt6","STM32G431RBT6":"stm32g431rbt6","STM32F107VCT6":"stm32f107vct6","STM32F105RCT6":"stm32f105rct6","STM32F401CCU6":"stm32f401ccu6","ESP32-WROOM-32E":"esp32-wroom-32e","ATMEGA328P-AU":"atmega328p-au","LM358DR":"lm358dr","NE555DR":"ne555dr","AD620ANZ":"ad620anz","LM1117-3.3":"lm1117-3-3","L7805CV":"l7805cv","MC34063ADR2G":"mc34063adr2g","IRF740PBF":"irf740pbf","IRLB8721PBF":"irlb8721pbf","BSS138":"bss138","1N4148":"1n4148","1N5819":"1n5819","SS14":"ss14","BYW29-200":"byw29-200","BC547":"bc547","2N3904":"2n3904","GRM155R71C104KA88D":"grm155r71c104ka88d","GRM188R71H103KA01D":"grm188r71h103ka01d","C3216X7R1H105K160AB":"c3216x7r1h105k160ab","UUD1E470MCL1GS":"uud1e470mcl1gs","RC0402FR-0710KL":"rc0402fr-0710kl","RC0603FR-07100KL":"rc0603fr-07100kl","ERJ-3EKF1002V":"erj-3ekf1002v","3296W-1-103LF":"3296w-1-103lf","24LC256-I/P":"24lc256-i-p","W25Q128JVSIQ":"w25q128jvsiq","M25P40-VMN6TP":"m25p40-vmn6tp","SN74HC595DR":"sn74hc595dr","74HC245D":"74hc245d","LM393DR":"lm393dr","ULN2003ADR":"uln2003adr","MAX3232ESE+":"max3232ese","LTV-817S":"ltv-817s","ABM8G-16.000MHZ-4Y-T3":"abm8g-16-000mhz-4y-t3","CSTCE8M00G55-R0":"cstce8m00g55-r0","APT2012EC":"apt2012ec","1-1743759-0":"1-1743759-0","5051-02":"5051-02","04672.5NR":"04672-5nr","SRN2012TA-100M":"srn2012ta-100m","C1210C104K5RACTU":"c1210c104k5ractu","PCA9555BS,118":"pca9555bs-118","TCA9548APWR":"tca9548apwr","ADS1115IDGS":"ads1115idgs","LM324DR":"lm324dr","LM339DR":"lm339dr","TL072CDR":"tl072cdr","OP07CDR":"op07cdr","LM393P":"lm393p","MCP6002T-I/SN":"mcp6002t-i-sn","INA128PA":"ina128pa","LM2596S-5.0":"lm2596s-5-0","LM2576S-12":"lm2576s-12","AMS1117-3.3":"ams1117-3-3","AMS1117-5.0":"ams1117-5-0","LD1117V33":"ld1117v33","LM317T":"lm317t","L7809CV":"l7809cv","MP1584EN":"mp1584en","TPS5430DDA":"tps5430dda","CH340G":"ch340g","CP2102-GMR":"cp2102-gmr","FT232RL":"ft232rl","MAX485ESA":"max485esa","TJA1050T":"tja1050t","DS18B20":"ds18b20","DHT11":"dht11","MPU6050":"mpu6050","BMP280":"bmp280","BH1750FVI":"bh1750fvi","ACS712ELCTR-05B-T":"acs712elctr-05b-t","IRFZ44NPBF":"irfz44npbf","AO3400A":"ao3400a","IR2104S":"ir2104s","TB6612FNG":"tb6612fng","1N4007":"1n4007","1N5408":"1n5408","FR107":"fr107","MBR20100CT":"mbr20100ct","P6KE6.8A":"p6ke6-8a","2N2222A":"2n2222a","BC337":"bc337","TIP41C":"tip41c","PC817":"pc817","6N137":"6n137","74HC14D":"74hc14d","CD4017BE":"cd4017be","W25Q64JVSSIQ":"w25q64jvssiq","GRM21BR71A106KE51L":"grm21br71a106ke51l","RC0805FR-071KL":"rc0805fr-071kl","SRN6045TA-100M":"srn6045ta-100m","ABM8G-12.000MHZ-4Y-T3":"abm8g-12-000mhz-4y-t3","APT1608QBC/D":"apt1608qbc-d","B3F-1000":"b3f-1000","MF-RG300":"mf-rg300"};
+
 const grid = document.getElementById('grid'), count = document.getElementById('count');
 
 function uniq(arr){return [...new Set(arr)].sort()}
 function buildFilters(){
   const cats = uniq(PARTS.map(p=>p[2])), brands = uniq(PARTS.map(p=>p[0]).filter(b=>b!=='-'));
   const cf = document.getElementById('catFilters'), bf = document.getElementById('brandFilters');
-  cf.innerHTML = '<button data-c="" class="on">All <span class="cnt">'+PARTS.length+'</span></button>' +
+  cf.innerHTML = '<button data-c="" class="on">'+ZX_ui('all',CL)+' <span class="cnt">'+PARTS.length+'</span></button>' +
     cats.map(c=>'<button data-c="'+c+'">'+c+' <span class="cnt">'+PARTS.filter(p=>p[2]===c).length+'</span></button>').join('');
-  bf.innerHTML = '<button data-b="" class="on">All brands</button>' +
+  bf.innerHTML = '<button data-b="" class="on">'+ZX_ui('allBrands',CL)+'</button>' +
     brands.map(b=>'<button data-b="'+b+'">'+b+'</button>').join('');
   cf.querySelectorAll('button').forEach(el=>el.onclick=()=>{fCat=el.dataset.c||null;cf.querySelectorAll('button').forEach(x=>x.classList.remove('on'));el.classList.add('on');render()});
   bf.querySelectorAll('button').forEach(el=>el.onclick=()=>{fBrand=el.dataset.b||null;bf.querySelectorAll('button').forEach(x=>x.classList.remove('on'));el.classList.add('on');render()});
@@ -245,14 +306,16 @@ function buildFilters(){
 function render(){
   const q = document.getElementById('q').value.trim().toUpperCase();
   const list = PARTS.filter(p=>(!fCat||p[2]===fCat)&&(!fBrand||p[0]===fBrand)&&(!q||p[0].toUpperCase().includes(q)||p[1].toUpperCase().includes(q)));
-  count.textContent = list.length + ' part' + (list.length===1?'':'s') + ' in stock list · price on request';
+  count.textContent = list.length + ' ' + ZX_ui('countSuffix', CL);
   grid.innerHTML = list.length ? list.map(p=>{
     const key = p[1];
-    return '<div class="card"><div class="brand">'+p[0]+'</div><div class="mpn">'+p[1]+'</div>'+
-      '<div class="cat">'+p[2]+'</div><div class="meta">Original · Shenzhen / HK stock</div>'+
-      '<div class="price">Price on request<small>Quote within 24 hours</small></div>'+
+    return '<div class="card"><div class="brand">'+p[0]+'</div><div class="mpn"><a href="/parts/'+(window.ZX_SLUGS&&ZX_SLUGS[p[1]]||'')+'.html?lang='+CL+'" style="color:inherit">'+p[1]+'</a></div>'+
+      '<div class="cat" data-cat="'+p[2]+'">'+p[2]+'</div><div class="specline" data-spec="'+p[1]+'"></div>'+
+      '<div class="meta" data-ui="original">Original · Shenzhen / HK stock</div>'+
+      '<div class="price"><span data-ui="priceOnReq">Price on request</span><small data-ui="quote24">Quote within 24 hours</small></div>'+
       '<button class="add" onclick="addPart(this)" data-m="'+key+'">'+(cart.has(key)?'✓ Added to RFQ':'+ Add to RFQ List')+'</button></div>';
-  }).join('') : '<div class="empty">No parts match. Send us your BOM — we source hard-to-find parts.</div>';
+  }).join('') : '<div class="empty">'+ZX_ui('noMatch',CL)+'</div>';
+  ZX_applyStatic(document.getElementById('grid'),CL);
 }
 function addPart(el){const m=el.dataset.m;cart.has(m)?cart.delete(m):cart.add(m);updateBadge();render()}
 function updateBadge(){document.getElementById('badge').textContent=cart.size}
@@ -277,6 +340,15 @@ function sendRFQ(){
 document.getElementById('q').addEventListener('input',render);
 document.getElementById('drawer').addEventListener('click',e=>{if(e.target.id==='drawer')closeCart()});
 buildFilters(); render(); updateBadge();
+document.documentElement.lang=CL;
+document.querySelectorAll('#catLangs [data-lang]').forEach(function(el){
+  el.classList.toggle('on',el.getAttribute('data-lang')===CL);
+  el.onclick=function(e){e.preventDefault();CL=el.getAttribute('data-lang');ZX_setLang(CL);
+    try{history.replaceState(null,'','?lang='+CL)}catch(err){}
+    document.documentElement.lang=CL;buildFilters();render();
+    document.querySelectorAll('#catLangs [data-lang]').forEach(function(x){x.classList.toggle('on',x.getAttribute('data-lang')===CL)});};
+});
+ZX_applyStatic(document,CL);
 </script>
 </body>
 </html>

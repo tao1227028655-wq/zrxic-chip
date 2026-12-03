@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<rect width="400" height="300" fill="#ffffff"/>
+<rect x="14" y="14" width="372" height="272" rx="10" fill="#fbfcfe" stroke="#e8edf3"/>
+<text x="30" y="42" font-size="13" font-weight="700" fill="#1668dc">ZRXIC</text>
+<text x="370" y="42" text-anchor="end" font-size="10" fill="#98a2b3">Inductor · 6045</text>
+<rect x="112" y="122" width="176" height="62" rx="12" fill="#4d3b30"/><path d="M135 128v50" stroke="#b08a5a" stroke-width="7"/><path d="M161 128v50" stroke="#b08a5a" stroke-width="7"/><path d="M187 128v50" stroke="#b08a5a" stroke-width="7"/><path d="M213 128v50" stroke="#b08a5a" stroke-width="7"/><path d="M239 128v50" stroke="#b08a5a" stroke-width="7"/>
+<text x="200" y="270" text-anchor="middle" font-size="12" fill="#667085">SRN6045TA-100M</text>
+</svg>
