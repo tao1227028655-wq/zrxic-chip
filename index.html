@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" translate="no">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
@@ -289,7 +289,7 @@ textarea:focus{border-color:var(--accent);background:#fff}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"ZRXIC","legalName":"Shenzhen Zhirui Xin Electronics","url":"https://www.zrxic-chip.com/","email":"zhouguitao@zrxic-chip.com","description":"Independent distributor of original electronic components, sourcing from Shenzhen and Hong Kong with delivery to Russia, Kazakhstan and the CIS."}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ZRXIC Component Catalog","url":"https://www.zrxic-chip.com/","publisher":{"@type":"Organization","name":"ZRXIC"},"inLanguage":["en","ru","zh"],"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.zrxic-chip.com/?q={search_term_string}"},"query-input":"required name=search_term_string"}}</script>
-<script src="/parts-i18n.js"></script>
+<script src="/parts-i18n.js?v=20261203-230"></script>
 </head>
 <body>
 
@@ -832,7 +832,7 @@ const DETAIL_I18N={
  ru:{spec:"Характеристики",brand:"Бренд",mpn:"Артикул",pkg:"Корпус",cat:"Категория",datasheet:"Datasheet",datasheetNote:"Официальный datasheet производителя.",openDs:"Открыть datasheet производителя ↗",noDs:"Datasheet по запросу",add:"В запрос",added:"Добавлено",price:"Цена",onReq:"По запросу",refNo:"№ позиции"}
 };
 function dt(k){return (DETAIL_I18N[lang]&&DETAIL_I18N[lang][k])||DETAIL_I18N.en[k]||k}
-const CAT_I18N={en:{},zh:{},ru:{}};CAT_EN.forEach(function(c){['en','zh','ru'].forEach(function(l){CAT_I18N[l][c]=(window.ZX_CAT&&ZX_CAT[c]&&ZX_CAT[c][l])||c})});CAT_EN.forEach(function(c){['en','zh','ru'].forEach(function(l){CAT_I18N[l][c]=(window.ZX_CAT&&ZX_CAT[c]&&ZX_CAT[c][l])||c})});CAT_EN.forEach(function(c){['en','zh','ru'].forEach(function(l){CAT_I18N[l][c]=(window.ZX_CAT&&ZX_CAT[c]&&ZX_CAT[c][l])||c})});
+const CAT_I18N={en:{},zh:{},ru:{}};CAT_EN.forEach(function(c){['en','zh','ru'].forEach(function(l){CAT_I18N[l][c]=(window.ZX_CAT&&ZX_CAT[c]&&ZX_CAT[c][l])||c})});CAT_EN.forEach(function(c){['en','zh','ru'].forEach(function(l){CAT_I18N[l][c]=(window.ZX_CAT&&ZX_CAT[c]&&ZX_CAT[c][l])||c})});CAT_EN.forEach(function(c){['en','zh','ru'].forEach(function(l){CAT_I18N[l][c]=(window.ZX_CAT&&ZX_CAT[c]&&ZX_CAT[c][l])||c})});CAT_EN.forEach(function(c){['en','zh','ru'].forEach(function(l){CAT_I18N[l][c]=(window.ZX_CAT&&ZX_CAT[c]&&ZX_CAT[c][l])||c})});CAT_EN.forEach(function(c){['en','zh','ru'].forEach(function(l){CAT_I18N[l][c]=(window.ZX_CAT&&ZX_CAT[c]&&ZX_CAT[c][l])||c})});
 CAT_EN.forEach(function(c,idx){CAT_I18N.en[c]=c});
 ["电阻","IGBT","二极管","电容","MOSFET","晶体管","光耦","晶振","IC","模块","MCU/WiFi","FPGA模块","ADC","MCU"].forEach(function(v,i){CAT_I18N.zh[CAT_EN[i]]=v});
 ["Резистор","IGBT","Диод","Конденсатор","МОП-транзистор","Транзистор","Оптрон","Кварц","Микросхема","Модуль","MCU / WiFi","FPGA-модуль","АЦП","MCU"].forEach(function(v,i){CAT_I18N.ru[CAT_EN[i]]=v});
