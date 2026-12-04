@@ -77,9 +77,15 @@ p.desc{font-size:15px;line-height:1.7;color:var(--muted);margin:0 0 22px}
  var nav=(navigator.language||"zh").toLowerCase();
  if(nav.indexOf("ru")===0) set("ru"); else if(nav.indexOf("zh")!==0) set("en");
  var n=3,el=document.getElementById("sec");
- var timer=setInterval(function(){
-   n--; if(n<=0){clearInterval(timer);location.replace(HOME);} else el.textContent=String(n);
- },1000);
+ var p=location.pathname.replace(/\/+$/,"")||"/";
+ var skip=(p==="/"||p==="/index.html"||p==="/404.html"||p==="/404");
+ if(skip){
+   el.parentNode.style.display="none";
+ }else{
+   var timer=setInterval(function(){
+     n--; if(n<=0){clearInterval(timer);location.replace(HOME);} else el.textContent=String(n);
+   },1000);
+ }
 })();
 </script>
 </body>
