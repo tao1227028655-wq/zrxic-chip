@@ -1389,4 +1389,13 @@
 <changefreq>weekly</changefreq>
 <priority>0.7</priority>
 </url>
+<url>
+<loc>https://www.zrxic-chip.com/parts-index.html</loc>
+<xhtml:link rel="alternate" hreflang="zh" href="https://www.zrxic-chip.com/parts-index.html" />
+<xhtml:link rel="alternate" hreflang="en" href="https://www.zrxic-chip.com/parts-index.html" />
+<xhtml:link rel="alternate" hreflang="ru" href="https://www.zrxic-chip.com/parts-index.html" />
+<lastmod>2026-12-04</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
 </urlset>
