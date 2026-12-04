@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 62" width="430" height="62" role="img" aria-label="ZRXIC Electronic Components">
+  <defs>
+    <linearGradient id="zrxicMarkFull" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00A9F0"/>
+      <stop offset="0.55" stop-color="#0093E6"/>
+      <stop offset="1" stop-color="#0064B0"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(0, -1)">
+    <rect x="1" y="1" width="60" height="60" rx="15" fill="url(#zrxicMarkFull)"/>
+    <path d="M18 20 H45 L18 43 H45" fill="none" stroke="#FFFFFF" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="18" cy="20" r="3.3" fill="#FFFFFF"/>
+    <circle cx="45" cy="43" r="3.3" fill="#FFFFFF"/>
+    <path d="M10 31.5 H15 M48 31.5 H53" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.82"/>
+  </g>
+  <g transform="translate(74, 12)">
+    <text x="0" y="25" font-family="'Microsoft YaHei', Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="0.5" fill="#0093E6">ZRXIC</text>
+    <text x="1" y="42" font-family="Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.5" fill="#6C6C6C">ELECTRONIC COMPONENTS</text>
+  </g>
+</svg>

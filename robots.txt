@@ -1,14 +1,5 @@
-User-agent: *
+User-Agent: *
 Allow: /
-Allow: /en/
-Allow: /ru/
-Allow: /zh/
-Allow: /blog/
 
+Host: https://www.zrxic-chip.com
 Sitemap: https://www.zrxic-chip.com/sitemap.xml
-
-# Crawl-delay for polite scraping
-Crawl-delay: 10
-
-# Disallow nothing useful for bots
-Disallow: /cdn-cgi/

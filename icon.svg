@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="zrxicFavicon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00A9F0"/>
+      <stop offset="0.55" stop-color="#0093E6"/>
+      <stop offset="1" stop-color="#0064B0"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="16" fill="url(#zrxicFavicon)"/>
+  <path d="M19 21 H46 L19 44 H46" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="19" cy="21" r="3.5" fill="#FFFFFF"/>
+  <circle cx="46" cy="44" r="3.5" fill="#FFFFFF"/>
+  <path d="M11 32.5 H16 M49 32.5 H54" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" opacity="0.82"/>
+</svg>
