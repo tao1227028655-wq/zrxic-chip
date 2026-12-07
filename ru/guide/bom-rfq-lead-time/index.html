@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Запрос цены по BOM и сроки поставки | Точное КП за 24 часа | ZRXIC</title>
+<meta name="description" content="Как выглядит полная строка BOM, как отметить допустимые аналоги, разница между наличием и сроком поставки, что должно быть в коммерческом предложении, условия поставки и оплаты.">
+<meta name="keywords" content="запрос цены BOM, КП на компоненты, срок поставки, MOQ, Incoterms, закупка электронных компонентов, аналоги, наличие">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.zrxic-chip.com/ru/guide/bom-rfq-lead-time/"/>
+<link rel="alternate" hrefLang="en" href="https://www.zrxic-chip.com/guide/bom-rfq-lead-time/"/>
+<link rel="alternate" hrefLang="ru" href="https://www.zrxic-chip.com/ru/guide/bom-rfq-lead-time/"/>
+<link rel="alternate" hrefLang="zh" href="https://www.zrxic-chip.com/zh/guide/bom-rfq-lead-time/"/>
+<link rel="alternate" hrefLang="x-default" href="https://www.zrxic-chip.com/guide/bom-rfq-lead-time/"/>
+<meta property="og:type" content="article">
+<meta property="og:title" content="Запрос цены по BOM и сроки поставки: как получить точное КП за 24 часа">
+<meta property="og:description" content="Как выглядит полная строка BOM, как отметить допустимые аналоги, разница между наличием и сроком поставки, что должно быть в коммерческом предложении, условия поставки и оплаты.">
+<meta property="og:url" content="https://www.zrxic-chip.com/ru/guide/bom-rfq-lead-time/">
+<meta property="og:site_name" content="ZRXIC">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:image" content="https://www.zrxic-chip.com/sites/zrxic/scenes/guide-main.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Запрос цены по BOM и сроки поставки: как получить точное КП за 24 часа">
+<meta name="twitter:description" content="Как выглядит полная строка BOM, как отметить допустимые аналоги, разница между наличием и сроком поставки, что должно быть в коммерческом предложении, условия поставки и оплаты.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+</head>
+<style>
+:root{--blue:#0b4da2;--blue2:#1e7be0;--ink:#0f1c2e;--muted:#5c6b7f;--line:#e3ebf6;--bg:#f6f9fe}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Microsoft YaHei",sans-serif;
+ color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+header.site{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+header.site .in{max-width:980px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.brand{font-size:20px;font-weight:800;letter-spacing:.14em;color:var(--blue);text-decoration:none}
+header.site nav{display:flex;gap:16px;align-items:center;margin-left:auto;flex-wrap:wrap}
+header.site nav a{font-size:14px;color:var(--muted)}
+header.site nav a.btn{background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;padding:8px 16px;border-radius:8px;font-weight:600}
+.langs{display:flex;gap:6px}
+.langs a{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--muted)}
+.langs a.on{background:var(--blue);border-color:var(--blue);color:#fff}
+main{max-width:820px;margin:0 auto;padding:26px 20px 60px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:18px}
+article{background:#fff;border:1px solid var(--line);border-radius:16px;padding:34px 32px;box-shadow:0 10px 30px rgba(11,77,162,.06)}
+h1{font-size:30px;line-height:1.35;margin:0 0 10px}
+.meta{font-size:13px;color:var(--muted);margin:0 0 20px}
+.lead{font-size:17px;color:#33455e;background:#f2f7ff;border-left:4px solid var(--blue);padding:14px 18px;border-radius:0 10px 10px 0;margin:0 0 24px}
+img.hero{width:100%;height:auto;border-radius:12px;margin:0 0 26px;display:block}
+h2{font-size:21px;margin:32px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+h3{font-size:17px;margin:22px 0 8px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px;padding-left:22px}
+li{margin-bottom:7px}
+table{width:100%;border-collapse:collapse;margin:0 0 20px;font-size:14px}
+th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+th{background:#f2f7ff;font-weight:600}
+.note{background:#fff8e8;border:1px solid #f2e2b8;border-radius:10px;padding:14px 18px;margin:0 0 20px;font-size:14px}
+.faq details{border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin-bottom:10px;background:#fbfdff}
+.faq summary{cursor:pointer;font-weight:600}
+.faq p{margin:10px 0 0;font-size:15px;color:#33455e}
+.related ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.related li{margin:0}
+.related li a{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:14px;background:#fbfdff}
+.cta{margin-top:34px;background:linear-gradient(135deg,#f2f7ff,#e8f1ff);border:1px solid #d5e4fb;border-radius:14px;padding:24px 26px;text-align:center}
+.cta h2{border:0;margin:0 0 8px;font-size:20px}
+.cta p{margin:0 0 16px;font-size:15px;color:#33455e}
+.cta a.btn{display:inline-block;background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;padding:12px 26px;border-radius:10px;font-weight:600;text-decoration:none}
+footer{max-width:820px;margin:0 auto;padding:0 20px 40px;font-size:13px;color:var(--muted);text-align:center}
+.idx{list-style:none;padding:0}
+.idx li{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px;background:#fbfdff}
+.idx li a{font-size:17px;font-weight:600}
+.idx li p{margin:6px 0 0;font-size:14px;color:var(--muted)}
+@media (max-width:640px){article{padding:22px 18px}h1{font-size:24px}table{font-size:13px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Запрос цены по BOM и сроки поставки: как получить точное КП за 24 часа", "description": "Как выглядит полная строка BOM, как отметить допустимые аналоги, разница между наличием и сроком поставки, что должно быть в коммерческом предложении, условия поставки и оплаты.", "image": "https://www.zrxic-chip.com/sites/zrxic/scenes/guide-main.jpg", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "inLanguage": "ru", "author": {"@type": "Organization", "name": "ZRXIC", "url": "https://www.zrxic-chip.com/"}, "publisher": {"@type": "Organization", "name": "ZRXIC", "url": "https://www.zrxic-chip.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.zrxic-chip.com/ru/guide/bom-rfq-lead-time/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Как быстро можно получить КП?", "acceptedAnswer": {"@type": "Answer", "text": "По стандартным позициям с полной строкой BOM реально получить ответ за 24 часа. Позиции, требующие запроса на завод, нестандартного корпуса или большого объёма, занимают больше времени, и поставщик должен указать, какие именно."}}, {"@type": "Question", "name": "Что делать, если количество меньше минимальной партии?", "acceptedAnswer": {"@type": "Answer", "text": "Укажите, готовы ли вы принять минимальное количество в упаковке. Иначе поставщику приходится гадать, и часто ответ будет, что позицию поставить нельзя."}}, {"@type": "Question", "name": "Нужно ли указывать целевую цену?", "acceptedAnswer": {"@type": "Answer", "text": "Да, если она есть. Целевая цена показывает, стоит ли искать аналог, и делает предложение сопоставимым с тем, что вы уже видели."}}, {"@type": "Question", "name": "Чем MOQ отличается от MPQ?", "acceptedAnswer": {"@type": "Answer", "text": "MOQ - минимальное количество заказа, которое продавец готов отгрузить. MPQ - минимальное количество в упаковке, например полная катушка 2500 штук. Иногда приходится покупать катушку целиком, даже если нужно меньше."}}, {"@type": "Question", "name": "Можно ли зафиксировать цену надолго?", "acceptedAnswer": {"@type": "Answer", "text": "У КП обычно есть срок действия, часто от 7 до 30 дней, потому что цены и наличие на компоненты меняются. Для длинного проекта попросите срок действия, соответствующий дате вашего решения."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://www.zrxic-chip.com/"}, {"@type": "ListItem", "position": 2, "name": "Справочники", "item": "https://www.zrxic-chip.com/ru/guide/"}, {"@type": "ListItem", "position": 3, "name": "Запрос цены по BOM и сроки поставки: как получить точное КП за 24 часа", "item": "https://www.zrxic-chip.com/ru/guide/bom-rfq-lead-time/"}]}</script>
+<body>
+<header class="site"><div class="in">
+<a class="brand" href="/">ZRXIC</a>
+<nav>
+<a href="/">Главная</a>
+<a href="/#catalog">Каталог компонентов</a>
+<a href="https://www.zrxic-chip.com/ru/guide/">Справочники</a>
+<a class="btn" href="mailto:zhouguitao@zrxic-chip.com?subject=RFQ">Запросить цену</a>
+</nav>
+<div class="langs"><a class="" href="https://www.zrxic-chip.com/guide/bom-rfq-lead-time/">EN</a><a class="on" href="https://www.zrxic-chip.com/ru/guide/bom-rfq-lead-time/">RU</a><a class="" href="https://www.zrxic-chip.com/zh/guide/bom-rfq-lead-time/">中文</a></div>
+</div></header>
+<main>
+<nav class="crumb"><a href="/">Главная</a> &rsaquo; <a href="https://www.zrxic-chip.com/ru/guide/">Справочники</a> &rsaquo; <span>Запрос цены по BOM и сроки поставки: как получить точное КП за 24 часа</span></nav>
+<article>
+<h1>Запрос цены по BOM и сроки поставки: как получить точное КП за 24 часа</h1>
+<p class="meta">Обновлено 2026-12-07 &middot; 6 мин чтения</p>
+<p class="lead">Большинство задержек с ценой возникает по трём причинам: неполный номер позиции, количество меньше минимальной партии и отсутствие целевой цены. В этом руководстве показано, как выглядит полная строка BOM, что должно содержать серьёзное КП и как пройти путь от запроса до поставки без сюрпризов.</p>
+<img class="hero" src="/sites/zrxic/scenes/quote-24h.jpg" alt="Запрос цены по BOM и сроки поставки: как получить точное КП за 24 часа" loading="lazy">
+<h2>Как выглядит полная строка BOM</h2>
+<p>Дистрибьютор может дать цену только на то, что он однозначно идентифицировал. Неполная строка означает ручной поиск, а именно ручной поиск превращает ответ за сутки в неделю.</p>
+<div class="note">Если нельзя раскрыть применение, так и напишите. Поставщик, понимающий задачу, часто предлагает более дешёвую или доступную позицию - но только если знает, что деталь должна делать.</div>
+<table><thead><tr><th>Поле</th><th>Зачем нужно</th><th>Пример</th></tr></thead><tbody><tr><td>Номер позиции производителя</td><td>Определяет точное изделие и ревизию</td><td>STM32F103C8T6</td></tr><tr><td>Производитель</td><td>Один и тот же MPN бывает у разных заводов</td><td>STMicroelectronics</td></tr><tr><td>Корпус</td><td>Определяет, подходит ли деталь физически</td><td>LQFP-48</td></tr><tr><td>Количество</td><td>Влияет на цену, MOQ и упаковку</td><td>2 000 шт.</td></tr><tr><td>Целевая цена</td><td>Позволяет предложить реальную альтернативу</td><td>1,20 USD</td></tr><tr><td>Требуемая дата</td><td>Определяет, нужен ли склад или срок поставки</td><td>15.02.2027</td></tr><tr><td>Применение</td><td>Позволяет предложить более подходящий аналог</td><td>Промышленный датчик</td></tr></tbody></table>
+<h2>Как отметить допустимые аналоги</h2>
+<p>Отметка аналогов заранее - самый действенный способ ускорить получение цены. Если позиция срочная, укажите, допустима ли замена с тем же расположением выводов, допустим ли другой корпус или нужна строго оригинальная деталь.</p>
+<ul><li>Только оригинал - аналоги не принимаются, например если изделие уже сертифицировано</li><li>Допустим pin-to-pin аналог - тот же корпус и распиновка, другой бренд</li><li>Допустим функциональный аналог - та же функция, возможна доработка платы</li><li>Любой эквивалент - поставщик предлагает ближайшую доступную позицию</li></ul>
+<h2>Наличие, срок поставки и бэк-ордер</h2>
+<p>Эти три термина описывают, где находятся компоненты, и у них совершенно разные риски и стоимость.</p>
+<table><thead><tr><th>Термин</th><th>Что значит</th><th>Типовой срок</th><th>Риск</th></tr></thead><tbody><tr><td>В наличии</td><td>Компоненты физически есть на складе</td><td>Отгрузка 1-3 дня</td><td>Низкий, но проверьте date code</td></tr><tr><td>Срок поставки</td><td>Нужно заказывать с завода или у franchise-дистрибьютора</td><td>4-16 недель</td><td>Риск срыва сроков, цена может измениться</td></tr><tr><td>Бэк-ордер</td><td>Заказ принят, но завод не даёт твёрдой даты</td><td>Не определён</td><td>Высокий, нужен второй источник</td></tr><tr><td>Заводской излишек</td><td>Оригинальный сток из чужого заказа</td><td>Отгрузка 1-5 дней</td><td>Проверьте date code и упаковку</td></tr></tbody></table>
+<h2>Что должно быть в коммерческом предложении</h2>
+<p>КП, на которое можно опираться, содержит больше, чем цену за штуку. Если чего-то нет, уточните до подтверждения.</p>
+<ul><li>Цена за единицу с указанием ценовой ступени и валюты</li><li>Общее количество и указание, полное оно или частичное</li><li>Наличие: склад с date code или срок поставки с завода</li><li>Минимальная партия и минимальное количество в упаковке</li><li>Условия поставки Incoterm и место, например EXW Shenzhen или DDP Москва</li><li>Условия оплаты и срок действия предложения</li><li>Оценка доставки и указание, включены ли таможенные платежи</li></ul>
+<h2>Условия оплаты и Incoterms</h2>
+<p>Incoterm определяет, кто платит за перевозку, страхование и таможню, а значит, что реально входит в цену. Для закупки компонентов четырёх условий хватает почти всегда.</p>
+<div class="note">Если нужна окончательная стоимость на складе, просите DDP. Если есть свой экспедитор, просите EXW или FOB и сравнивайте фрахт самостоятельно.</div>
+<table><thead><tr><th>Incoterm</th><th>Что оплачивает продавец</th><th>Что оплачивает покупатель</th><th>Когда используют</th></tr></thead><tbody><tr><td>EXW</td><td>Только упаковку</td><td>Перевозку, страхование, таможню, пошлины</td><td>У покупателя свой логист</td></tr><tr><td>FOB</td><td>Доставку до порта, экспортное оформление</td><td>Основной фрахт, страхование, импорт</td><td>Морские и авиаперевозки</td></tr><tr><td>CIF</td><td>Фрахт и страхование до порта назначения</td><td>Импортное оформление и пошлины</td><td>Перевозки порт-порт</td></tr><tr><td>DDP</td><td>Всё, включая импортные пошлины</td><td>Ничего</td><td>Доставка до двери, цена окончательная</td></tr></tbody></table>
+<h2>От запроса до поставки: порядок шагов</h2>
+<ol><li>Отправьте BOM с количествами, целевыми ценами и требуемыми датами</li><li>Получите КП - по стандартным позициям обычно в течение 24 часов</li><li>Письменно подтвердите позиции, количества и условия поставки</li><li>Оплатите согласно agreed условиям</li><li>Товар резервируется и проверяется, включая этикетку и date code</li><li>Груз упаковывается, фотографируется и отправляется с трек-номером</li><li>Таможенное оформление и доставка, документы отправляются заранее</li></ol>
+<h2>Типичные ошибки, замедляющие получение цены</h2>
+<ul><li>Номер позиции без суффикса, поэтому корпус или температурный класс неизвестны</li><li>Количество меньше минимальной партии без указания округлить вверх</li><li>Нет целевой цены, поэтому поставщик не понимает, искать ли аналог</li><li>В одной строке смешаны разные позиции, например катушка и отрезок ленты</li><li>Требуемая дата уже нереалистична, а гибкость не указана</li><li>Запрос цены на снятую с производства позицию без просьбы подобрать аналог</li></ul>
+<section class="faq">
+<h2>Частые вопросы</h2>
+<details><summary>Как быстро можно получить КП?</summary><p>По стандартным позициям с полной строкой BOM реально получить ответ за 24 часа. Позиции, требующие запроса на завод, нестандартного корпуса или большого объёма, занимают больше времени, и поставщик должен указать, какие именно.</p></details>
+<details><summary>Что делать, если количество меньше минимальной партии?</summary><p>Укажите, готовы ли вы принять минимальное количество в упаковке. Иначе поставщику приходится гадать, и часто ответ будет, что позицию поставить нельзя.</p></details>
+<details><summary>Нужно ли указывать целевую цену?</summary><p>Да, если она есть. Целевая цена показывает, стоит ли искать аналог, и делает предложение сопоставимым с тем, что вы уже видели.</p></details>
+<details><summary>Чем MOQ отличается от MPQ?</summary><p>MOQ - минимальное количество заказа, которое продавец готов отгрузить. MPQ - минимальное количество в упаковке, например полная катушка 2500 штук. Иногда приходится покупать катушку целиком, даже если нужно меньше.</p></details>
+<details><summary>Можно ли зафиксировать цену надолго?</summary><p>У КП обычно есть срок действия, часто от 7 до 30 дней, потому что цены и наличие на компоненты меняются. Для длинного проекта попросите срок действия, соответствующий дате вашего решения.</p></details>
+</section>
+<section class="related">
+<h2>Связанные компоненты</h2>
+<ul><li><a href="/product/stm32f103c8t6/">STM32F103C8T6 - МК</a></li><li><a href="/product/lm358dr/">LM358DR - ОУ</a></li><li><a href="/product/irf640npbf/">IRF640NPBF - MOSFET</a></li><li><a href="/product/grm21r71e220k/">GRM21R71E220K - конденсатор</a></li><li><a href="/product/mfr025ftb-47r/">MFR025FTB-47R - резистор</a></li><li><a href="/product/ads1015idgs/">ADS1015IDGS - АЦП</a></li></ul>
+<h2>Категории</h2>
+<ul><li><a href="/#catalog">Микроконтроллеры</a></li><li><a href="/#catalog">Пассивные компоненты</a></li><li><a href="/#catalog">Питание</a></li><li><a href="/#catalog">Разъёмы</a></li></ul>
+</section>
+<section class="cta">
+<h2>Нужна цена?</h2>
+<p>Пришлите BOM или список позиций. Ответим с ценой и сроком в течение 24 часов, доставка в Россию, Казахстан и СНГ за 7-14 дней.</p>
+<a class="btn" href="mailto:zhouguitao@zrxic-chip.com?subject=RFQ%20-%20bom-rfq-lead-time">Отправить BOM на почту</a>
+</section>
+<p style="margin-top:22px;font-size:14px"><a href="https://www.zrxic-chip.com/ru/guide/">&larr; Все справочники</a></p>
+</article>
+</main>
+<footer>ZRXIC - независимый дистрибьютор оригинальных электронных компонентов. Поставки из Шэньчжэня и Гонконга.<br><a href="/">Главная</a> &middot; <a href="/#catalog">Каталог компонентов</a> &middot; <a href="mailto:zhouguitao@zrxic-chip.com">zhouguitao@zrxic-chip.com</a></footer>
+</body>
+</html>

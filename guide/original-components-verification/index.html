@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Verify Original Electronic Components | Anti-Counterfeit Guide | ZRXIC</title>
+<meta name="description" content="Learn how to check that ICs, MCUs and passives are genuine: packaging and labels, date codes, marking, X-ray and decapsulation tests, third-party labs and supplier due diligence.">
+<meta name="keywords" content="original electronic components, counterfeit detection, date code, IC marking, X-ray inspection, decapsulation, certificate of conformance, independent distributor">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.zrxic-chip.com/guide/original-components-verification/"/>
+<link rel="alternate" hrefLang="en" href="https://www.zrxic-chip.com/guide/original-components-verification/"/>
+<link rel="alternate" hrefLang="ru" href="https://www.zrxic-chip.com/ru/guide/original-components-verification/"/>
+<link rel="alternate" hrefLang="zh" href="https://www.zrxic-chip.com/zh/guide/original-components-verification/"/>
+<link rel="alternate" hrefLang="x-default" href="https://www.zrxic-chip.com/guide/original-components-verification/"/>
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Verify Original Electronic Components: A Practical Anti-Counterfeit Guide">
+<meta property="og:description" content="Learn how to check that ICs, MCUs and passives are genuine: packaging and labels, date codes, marking, X-ray and decapsulation tests, third-party labs and supplier due diligence.">
+<meta property="og:url" content="https://www.zrxic-chip.com/guide/original-components-verification/">
+<meta property="og:site_name" content="ZRXIC">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://www.zrxic-chip.com/sites/zrxic/scenes/guide-main.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Verify Original Electronic Components: A Practical Anti-Counterfeit Guide">
+<meta name="twitter:description" content="Learn how to check that ICs, MCUs and passives are genuine: packaging and labels, date codes, marking, X-ray and decapsulation tests, third-party labs and supplier due diligence.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+</head>
+<style>
+:root{--blue:#0b4da2;--blue2:#1e7be0;--ink:#0f1c2e;--muted:#5c6b7f;--line:#e3ebf6;--bg:#f6f9fe}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Microsoft YaHei",sans-serif;
+ color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+header.site{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+header.site .in{max-width:980px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.brand{font-size:20px;font-weight:800;letter-spacing:.14em;color:var(--blue);text-decoration:none}
+header.site nav{display:flex;gap:16px;align-items:center;margin-left:auto;flex-wrap:wrap}
+header.site nav a{font-size:14px;color:var(--muted)}
+header.site nav a.btn{background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;padding:8px 16px;border-radius:8px;font-weight:600}
+.langs{display:flex;gap:6px}
+.langs a{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--muted)}
+.langs a.on{background:var(--blue);border-color:var(--blue);color:#fff}
+main{max-width:820px;margin:0 auto;padding:26px 20px 60px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:18px}
+article{background:#fff;border:1px solid var(--line);border-radius:16px;padding:34px 32px;box-shadow:0 10px 30px rgba(11,77,162,.06)}
+h1{font-size:30px;line-height:1.35;margin:0 0 10px}
+.meta{font-size:13px;color:var(--muted);margin:0 0 20px}
+.lead{font-size:17px;color:#33455e;background:#f2f7ff;border-left:4px solid var(--blue);padding:14px 18px;border-radius:0 10px 10px 0;margin:0 0 24px}
+img.hero{width:100%;height:auto;border-radius:12px;margin:0 0 26px;display:block}
+h2{font-size:21px;margin:32px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+h3{font-size:17px;margin:22px 0 8px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px;padding-left:22px}
+li{margin-bottom:7px}
+table{width:100%;border-collapse:collapse;margin:0 0 20px;font-size:14px}
+th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+th{background:#f2f7ff;font-weight:600}
+.note{background:#fff8e8;border:1px solid #f2e2b8;border-radius:10px;padding:14px 18px;margin:0 0 20px;font-size:14px}
+.faq details{border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin-bottom:10px;background:#fbfdff}
+.faq summary{cursor:pointer;font-weight:600}
+.faq p{margin:10px 0 0;font-size:15px;color:#33455e}
+.related ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.related li{margin:0}
+.related li a{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:14px;background:#fbfdff}
+.cta{margin-top:34px;background:linear-gradient(135deg,#f2f7ff,#e8f1ff);border:1px solid #d5e4fb;border-radius:14px;padding:24px 26px;text-align:center}
+.cta h2{border:0;margin:0 0 8px;font-size:20px}
+.cta p{margin:0 0 16px;font-size:15px;color:#33455e}
+.cta a.btn{display:inline-block;background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;padding:12px 26px;border-radius:10px;font-weight:600;text-decoration:none}
+footer{max-width:820px;margin:0 auto;padding:0 20px 40px;font-size:13px;color:var(--muted);text-align:center}
+.idx{list-style:none;padding:0}
+.idx li{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px;background:#fbfdff}
+.idx li a{font-size:17px;font-weight:600}
+.idx li p{margin:6px 0 0;font-size:14px;color:var(--muted)}
+@media (max-width:640px){article{padding:22px 18px}h1{font-size:24px}table{font-size:13px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to Verify Original Electronic Components: A Practical Anti-Counterfeit Guide", "description": "Learn how to check that ICs, MCUs and passives are genuine: packaging and labels, date codes, marking, X-ray and decapsulation tests, third-party labs and supplier due diligence.", "image": "https://www.zrxic-chip.com/sites/zrxic/scenes/guide-main.jpg", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "inLanguage": "en", "author": {"@type": "Organization", "name": "ZRXIC", "url": "https://www.zrxic-chip.com/"}, "publisher": {"@type": "Organization", "name": "ZRXIC", "url": "https://www.zrxic-chip.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.zrxic-chip.com/guide/original-components-verification/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is a date code that is five years old a problem?", "acceptedAnswer": {"@type": "Answer", "text": "Not by itself. Parts stored in sealed moisture barrier bags with desiccant can remain perfectly usable for many years. The practical risk is solderability, so ask for a solderability test on old stock before committing to production."}}, {"@type": "Question", "name": "Can a functional test prove a part is original?", "acceptedAnswer": {"@type": "Answer", "text": "No. A functional test proves the part works and matches the datasheet parameters, but a well-made copy can pass it. Only inspection of the die, for example by X-ray or decapsulation, can confirm the manufacturer."}}, {"@type": "Question", "name": "What is the cheapest check that catches most counterfeits?", "acceptedAnswer": {"@type": "Answer", "text": "A careful label and marking comparison against a known-good reference sample, plus a look at the leads under magnification. This costs almost nothing and catches most remarked and recycled parts."}}, {"@type": "Question", "name": "Do independent distributors sell counterfeit parts?", "acceptedAnswer": {"@type": "Answer", "text": "The channel itself does not guarantee authenticity either way. Independent distributors source from factory excess, franchise stock and open market, so the checks described here matter regardless of who you buy from."}}, {"@type": "Question", "name": "How many samples should I test?", "acceptedAnswer": {"@type": "Answer", "text": "For a first order from a new source, test a random sample of at least a few parts from different positions in the reel. For high-value orders, use a sampling plan agreed with the test laboratory."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.zrxic-chip.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://www.zrxic-chip.com/guide/"}, {"@type": "ListItem", "position": 3, "name": "How to Verify Original Electronic Components: A Practical Anti-Counterfeit Guide", "item": "https://www.zrxic-chip.com/guide/original-components-verification/"}]}</script>
+<body>
+<header class="site"><div class="in">
+<a class="brand" href="/">ZRXIC</a>
+<nav>
+<a href="/">Home</a>
+<a href="/#catalog">Component catalog</a>
+<a href="https://www.zrxic-chip.com/guide/">Guides</a>
+<a class="btn" href="mailto:zhouguitao@zrxic-chip.com?subject=RFQ">Request a quote</a>
+</nav>
+<div class="langs"><a class="on" href="https://www.zrxic-chip.com/guide/original-components-verification/">EN</a><a class="" href="https://www.zrxic-chip.com/ru/guide/original-components-verification/">RU</a><a class="" href="https://www.zrxic-chip.com/zh/guide/original-components-verification/">中文</a></div>
+</div></header>
+<main>
+<nav class="crumb"><a href="/">Home</a> &rsaquo; <a href="https://www.zrxic-chip.com/guide/">Guides</a> &rsaquo; <span>How to Verify Original Electronic Components: A Practical Anti-Counterfeit Guide</span></nav>
+<article>
+<h1>How to Verify Original Electronic Components: A Practical Anti-Counterfeit Guide</h1>
+<p class="meta">Updated 2026-12-07 &middot; 7 min read</p>
+<p class="lead">Counterfeit and remarked parts are the biggest risk when buying components outside the authorized channel. This guide walks through the checks that actually catch them - from a 30-second label inspection to laboratory analysis - and explains what level of testing each order really needs.</p>
+<img class="hero" src="/sites/zrxic/scenes/esd-selection.jpg" alt="How to Verify Original Electronic Components: A Practical Anti-Counterfeit Guide" loading="lazy">
+<h2>Why counterfeit parts are a real risk</h2>
+<p>Counterfeiting is not limited to expensive FPGAs. Ordinary op amps, regulators, logic ICs and even ceramic capacitors are remarked, re-balled and resold as new. The problem grows when a part goes on allocation or is discontinued, because buyers are under time pressure and the price gap between genuine and fake stock widens.</p>
+<p>A counterfeit part usually fails in one of three ways: it never works, it works initially and fails in the field, or it works but drifts outside the datasheet limits. The third case is the expensive one, because it reaches the customer before anyone notices.</p>
+<ul><li>Remarked parts - a cheaper or older die re-marked with a premium part number</li><li>Recycled parts - pulled from scrap boards, cleaned, re-tinned and sold as new</li><li>Empty or wrong-die parts - correct package, no die or a different die inside</li><li>Downgraded parts - industrial grade sold as automotive or military grade</li><li>Copies - a look-alike package that is not made by the named manufacturer at all</li></ul>
+<h2>Level 1: packaging and labels (no tools required)</h2>
+<p>Most counterfeits are caught at the packaging stage, before any test equipment is involved. Compare every incoming reel, tray and tube against a known-good reference from the same manufacturer, and treat any deviation as a reason to stop and investigate.</p>
+<div class="note">Keep a reference sample of every part number you buy regularly. Comparing against a photo is useful; comparing against a physical golden sample is far better.</div>
+<table><thead><tr><th>Label field</th><th>What is normal</th><th>Warning signs</th></tr></thead><tbody><tr><td>Manufacturer logo</td><td>Correct logo, consistent print quality</td><td>Blurred edges, wrong font, colour off</td></tr><tr><td>Part number</td><td>Matches the ordered MPN exactly</td><td>Suffix missing, wrong package code, typos</td></tr><tr><td>Quantity</td><td>Matches the reel or tray count</td><td>Reel seal broken, count does not match</td></tr><tr><td>Lot / date code</td><td>Present, consistent across the reel</td><td>Missing, hand-written, different on every unit</td></tr><tr><td>Barcode</td><td>Scannable, matches the human-readable text</td><td>Does not scan, or scans to another part</td></tr><tr><td>MSL and moisture barrier bag</td><td>MSL printed, sealed bag with desiccant and HIC</td><td>No MSL, torn bag, no humidity indicator card</td></tr></tbody></table>
+<h2>Level 2: date code, lot number and traceability</h2>
+<p>The date code tells you when the part was made, usually as a two-digit year plus a two-digit week, for example 2345 for week 45 of 2023. Some manufacturers use a different scheme, so always check the packaging note or the manufacturer's own documentation.</p>
+<p>Age is not a defect by itself - properly stored parts in sealed moisture barrier bags can sit for years - but it changes the risk profile. Old stock needs a solderability check, and very old stock of a part that has since been revised may not be what the current datasheet describes.</p>
+<ul><li>Check that the date code is consistent across the whole lot</li><li>Check that the lot number on the label matches the lot number on the inner packaging</li><li>For parts older than five years, request a solderability test before use</li><li>Ask for the original manufacturer packing list or certificate of conformance where available</li></ul>
+<h2>Level 3: marking and physical inspection</h2>
+<p>Under a 10x loupe or a stereo microscope, a genuine part is remarkably consistent. The marking is laser-etched or printed with a fixed pattern, the pin one indicator is in the correct position, and the package edges are clean.</p>
+<div class="note">A part that has been remarked often shows a slightly different surface texture where the original marking was removed, even when the new marking looks perfect.</div>
+<ul><li>Marking font, size and position identical across the lot</li><li>No sanding marks, no residue from solvent cleaning, no re-tinning on the leads</li><li>Pin one indicator present and in the correct corner for that package</li><li>Lead coplanarity and plating uniform, no discolouration or pitting</li><li>For BGA and QFN parts, balls or pads are uniform in size and colour</li></ul>
+<h2>Level 4: electrical and functional test</h2>
+<p>Electrical testing confirms that the part behaves like the datasheet says, but it does not prove the die is genuine. A well-made copy can pass a basic functional test. Use electrical tests to catch wrong parts and dead parts, not to prove authenticity on their own.</p>
+<ul><li>Compare key parameters against the datasheet: supply current, output voltage, offset, speed</li><li>Run the part at the temperature extremes of its stated grade where the application needs it</li><li>For memory and programmable parts, check the device ID and revision register</li><li>For power devices, check leakage current and breakdown voltage at room temperature</li></ul>
+<h2>Level 5: laboratory analysis</h2>
+<p>When the value of the order justifies it - or when the application is safety-critical - send samples to an independent test laboratory. These tests look inside the package, which is the only way to be certain about the die.</p>
+<div class="note">Ask the laboratory for the raw images, not only a pass or fail conclusion. A die photo is the strongest evidence you can keep on file.</div>
+<table><thead><tr><th>Method</th><th>What it reveals</th><th>Destructive</th><th>Typical turnaround</th></tr></thead><tbody><tr><td>X-ray inspection</td><td>Die size, bond wires, voids, missing die</td><td>No</td><td>1-3 days</td></tr><tr><td>XRF</td><td>RoHS compliance, lead finish composition</td><td>No</td><td>1-3 days</td></tr><tr><td>SAM / acoustic microscopy</td><td>Delamination, cracks, die attach voids</td><td>No</td><td>2-5 days</td></tr><tr><td>Decapsulation</td><td>Die marking, manufacturer logo, date code on die</td><td>Yes</td><td>3-7 days</td></tr><tr><td>Solderability</td><td>Whether leads will wet properly in production</td><td>Yes</td><td>2-5 days</td></tr><tr><td>Full electrical characterisation</td><td>Parameters against the datasheet limits</td><td>No</td><td>3-10 days</td></tr></tbody></table>
+<h2>Documents and supplier due diligence</h2>
+<p>Testing catches problems after the fact; due diligence avoids most of them. Before placing a first order with a new supplier, check who they are, where the stock comes from and what they will commit to in writing.</p>
+<ul><li>Certificate of conformance or original manufacturer packing list for the lot</li><li>Clear statement of the supply channel: authorized, independent, or factory excess stock</li><li>Written warranty on authenticity, and a defined process for claims</li><li>Photographs of the actual stock, including labels and date codes, before shipment</li><li>Agreement to third-party testing at the buyer's cost if the parts are suspect</li><li>Company registration details, address and a contact who answers technical questions</li></ul>
+<h2>A practical checklist before you pay</h2>
+<ol><li>Compare the label against a known-good reference and confirm the part number, quantity and lot</li><li>Confirm the date code and decide whether the age requires a solderability test</li><li>Inspect the marking and the leads under magnification on a random sample</li><li>Run a functional test on a sample from the lot, not on a part the supplier picked</li><li>For high-value or safety-critical parts, send samples for X-ray or decapsulation</li><li>Keep the evidence: photos, test reports and the certificate of conformance</li></ol>
+<section class="faq">
+<h2>Frequently asked questions</h2>
+<details><summary>Is a date code that is five years old a problem?</summary><p>Not by itself. Parts stored in sealed moisture barrier bags with desiccant can remain perfectly usable for many years. The practical risk is solderability, so ask for a solderability test on old stock before committing to production.</p></details>
+<details><summary>Can a functional test prove a part is original?</summary><p>No. A functional test proves the part works and matches the datasheet parameters, but a well-made copy can pass it. Only inspection of the die, for example by X-ray or decapsulation, can confirm the manufacturer.</p></details>
+<details><summary>What is the cheapest check that catches most counterfeits?</summary><p>A careful label and marking comparison against a known-good reference sample, plus a look at the leads under magnification. This costs almost nothing and catches most remarked and recycled parts.</p></details>
+<details><summary>Do independent distributors sell counterfeit parts?</summary><p>The channel itself does not guarantee authenticity either way. Independent distributors source from factory excess, franchise stock and open market, so the checks described here matter regardless of who you buy from.</p></details>
+<details><summary>How many samples should I test?</summary><p>For a first order from a new source, test a random sample of at least a few parts from different positions in the reel. For high-value orders, use a sampling plan agreed with the test laboratory.</p></details>
+</section>
+<section class="related">
+<h2>Related parts</h2>
+<ul><li><a href="/product/ads1015idgs/">ADS1015IDGS - ADC</a></li><li><a href="/product/stm32f103c8t6/">STM32F103C8T6 - MCU</a></li><li><a href="/product/irf640npbf/">IRF640NPBF - MOSFET</a></li><li><a href="/product/lm358dr/">LM358DR - Op Amp</a></li><li><a href="/product/74hc595d/">74HC595D - Logic</a></li><li><a href="/product/esp32-s3r8/">ESP32-S3R8 - Module</a></li></ul>
+<h2>Browse by category</h2>
+<ul><li><a href="/#catalog">ADC</a></li><li><a href="/#catalog">MCU</a></li><li><a href="/#catalog">MOSFET</a></li><li><a href="/#catalog">Logic</a></li><li><a href="/#catalog">Op Amp</a></li></ul>
+</section>
+<section class="cta">
+<h2>Need a quotation?</h2>
+<p>Send us your BOM or part list. We reply with price and lead time within 24 hours, with delivery to Russia, Kazakhstan and the CIS in 7-14 days.</p>
+<a class="btn" href="mailto:zhouguitao@zrxic-chip.com?subject=RFQ%20-%20original-components-verification">Send BOM by email</a>
+</section>
+<p style="margin-top:22px;font-size:14px"><a href="https://www.zrxic-chip.com/guide/">&larr; All guides</a></p>
+</article>
+</main>
+<footer>ZRXIC - Independent distributor of original electronic components. Shenzhen & Hong Kong sourcing.<br><a href="/">Home</a> &middot; <a href="/#catalog">Component catalog</a> &middot; <a href="mailto:zhouguitao@zrxic-chip.com">zhouguitao@zrxic-chip.com</a></footer>
+</body>
+</html>
