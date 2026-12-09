@@ -190,3 +190,39 @@ All prices are on request (RFQ). Send a BOM to zhouguitao@zrxic-chip.com for a q
 - [Sensor](https://www.zrxic-chip.com/category/sensor/): 21 part numbers
 - [Switch](https://www.zrxic-chip.com/category/switch/): 10 part numbers
 - [Transistor](https://www.zrxic-chip.com/category/transistor/): 22 part numbers
+
+## Packages
+
+- [0402](https://www.zrxic-chip.com/package/0402/): 288 part numbers
+- [0603](https://www.zrxic-chip.com/package/0603/): 352 part numbers
+- [0805](https://www.zrxic-chip.com/package/0805/): 356 part numbers
+- [1206](https://www.zrxic-chip.com/package/1206/): 334 part numbers
+- [2.0MM](https://www.zrxic-chip.com/package/2-0mm/): 8 part numbers
+- [3296](https://www.zrxic-chip.com/package/3296/): 5 part numbers
+- [3MM](https://www.zrxic-chip.com/package/3mm/): 30 part numbers
+- [4018](https://www.zrxic-chip.com/package/4018/): 42 part numbers
+- [5MM](https://www.zrxic-chip.com/package/5mm/): 30 part numbers
+- [5X20MM](https://www.zrxic-chip.com/package/5x20mm/): 7 part numbers
+- [6045](https://www.zrxic-chip.com/package/6045/): 41 part numbers
+- [6X6](https://www.zrxic-chip.com/package/6x6/): 8 part numbers
+- [DIP-16](https://www.zrxic-chip.com/package/dip-16/): 5 part numbers
+- [DIP-8](https://www.zrxic-chip.com/package/dip-8/): 14 part numbers
+- [DO-201](https://www.zrxic-chip.com/package/do-201/): 7 part numbers
+- [DO-201AD](https://www.zrxic-chip.com/package/do-201ad/): 5 part numbers
+- [DO-35](https://www.zrxic-chip.com/package/do-35/): 10 part numbers
+- [DO-41](https://www.zrxic-chip.com/package/do-41/): 22 part numbers
+- [HC-49S](https://www.zrxic-chip.com/package/hc-49s/): 46 part numbers
+- [LQFP-100(14x14)](https://www.zrxic-chip.com/package/lqfp-100-14x14/): 6 part numbers
+- [LQFP-48(7x7)](https://www.zrxic-chip.com/package/lqfp-48-7x7/): 9 part numbers
+- [LQFP-64(10x10)](https://www.zrxic-chip.com/package/lqfp-64-10x10/): 10 part numbers
+- [SMA](https://www.zrxic-chip.com/package/sma/): 19 part numbers
+- [SMB](https://www.zrxic-chip.com/package/smb/): 7 part numbers
+- [SMD 3225](https://www.zrxic-chip.com/package/smd-3225/): 45 part numbers
+- [SOIC-16](https://www.zrxic-chip.com/package/soic-16/): 16 part numbers
+- [SOIC-8](https://www.zrxic-chip.com/package/soic-8/): 39 part numbers
+- [SOT-23](https://www.zrxic-chip.com/package/sot-23/): 16 part numbers
+- [SOT-23-5](https://www.zrxic-chip.com/package/sot-23-5/): 7 part numbers
+- [TO-220](https://www.zrxic-chip.com/package/to-220/): 28 part numbers
+- [TO-247](https://www.zrxic-chip.com/package/to-247/): 5 part numbers
+- [TO-92](https://www.zrxic-chip.com/package/to-92/): 18 part numbers
+- [TSSOP-24](https://www.zrxic-chip.com/package/tssop-24/): 5 part numbers
