@@ -81,3 +81,112 @@
 ## Ordering
 
 All prices are on request (RFQ). Send a BOM to zhouguitao@zrxic-chip.com for a quote within 24 hours.
+
+## Brands
+
+- [Abracon](https://www.zrxic-chip.com/brand/abracon/): 21 part numbers
+- [Adesto](https://www.zrxic-chip.com/brand/adesto/): 2 part numbers
+- [Advanced Monolithic](https://www.zrxic-chip.com/brand/advanced-monolithic/): 2 part numbers
+- [Allegro](https://www.zrxic-chip.com/brand/allegro/): 2 part numbers
+- [Alpha & Omega](https://www.zrxic-chip.com/brand/alpha-omega/): 2 part numbers
+- [Analog Devices](https://www.zrxic-chip.com/brand/analog-devices/): 39 part numbers
+- [Aosong](https://www.zrxic-chip.com/brand/aosong/): 2 part numbers
+- [Avia](https://www.zrxic-chip.com/brand/avia/): 1 part numbers
+- [BRAHMA](https://www.zrxic-chip.com/brand/brahma/): 1 part numbers
+- [Bosch](https://www.zrxic-chip.com/brand/bosch/): 3 part numbers
+- [Bourns](https://www.zrxic-chip.com/brand/bourns/): 168 part numbers
+- [Broadcom](https://www.zrxic-chip.com/brand/broadcom/): 27 part numbers
+- [C&K](https://www.zrxic-chip.com/brand/c-k/): 4 part numbers
+- [Danfoss](https://www.zrxic-chip.com/brand/danfoss/): 1 part numbers
+- [Diodes](https://www.zrxic-chip.com/brand/diodes/): 1 part numbers
+- [Diodes Incorporated](https://www.zrxic-chip.com/brand/diodes-incorporated/): 30 part numbers
+- [Ducati Energia](https://www.zrxic-chip.com/brand/ducati-energia/): 2 part numbers
+- [Epson](https://www.zrxic-chip.com/brand/epson/): 18 part numbers
+- [Espressif](https://www.zrxic-chip.com/brand/espressif/): 7 part numbers
+- [Everlight](https://www.zrxic-chip.com/brand/everlight/): 24 part numbers
+- [FTDI](https://www.zrxic-chip.com/brand/ftdi/): 2 part numbers
+- [GCT](https://www.zrxic-chip.com/brand/gct/): 1 part numbers
+- [Hirose](https://www.zrxic-chip.com/brand/hirose/): 1 part numbers
+- [Hitano](https://www.zrxic-chip.com/brand/hitano/): 1 part numbers
+- [IDCHIP](https://www.zrxic-chip.com/brand/idchip/): 1 part numbers
+- [ISSI](https://www.zrxic-chip.com/brand/issi/): 2 part numbers
+- [IXYS](https://www.zrxic-chip.com/brand/ixys/): 2 part numbers
+- [Infineon](https://www.zrxic-chip.com/brand/infineon/): 16 part numbers
+- [JST](https://www.zrxic-chip.com/brand/jst/): 6 part numbers
+- [Kemet](https://www.zrxic-chip.com/brand/kemet/): 1 part numbers
+- [Kingbright](https://www.zrxic-chip.com/brand/kingbright/): 27 part numbers
+- [Kyocera](https://www.zrxic-chip.com/brand/kyocera/): 1 part numbers
+- [LS/LG](https://www.zrxic-chip.com/brand/ls-lg/): 1 part numbers
+- [Lite-On](https://www.zrxic-chip.com/brand/lite-on/): 27 part numbers
+- [Littelfuse](https://www.zrxic-chip.com/brand/littelfuse/): 21 part numbers
+- [Maxim Integrated](https://www.zrxic-chip.com/brand/maxim-integrated/): 8 part numbers
+- [MediaTek](https://www.zrxic-chip.com/brand/mediatek/): 3 part numbers
+- [Microchip](https://www.zrxic-chip.com/brand/microchip/): 20 part numbers
+- [Molex](https://www.zrxic-chip.com/brand/molex/): 5 part numbers
+- [Monolithic Power Systems](https://www.zrxic-chip.com/brand/monolithic-power-systems/): 3 part numbers
+- [Murata](https://www.zrxic-chip.com/brand/murata/): 180 part numbers
+- [NXP](https://www.zrxic-chip.com/brand/nxp/): 10 part numbers
+- [Nexperia](https://www.zrxic-chip.com/brand/nexperia/): 14 part numbers
+- [Nichicon](https://www.zrxic-chip.com/brand/nichicon/): 2 part numbers
+- [Nordic Semiconductor](https://www.zrxic-chip.com/brand/nordic-semiconductor/): 2 part numbers
+- [OPTOLAB](https://www.zrxic-chip.com/brand/optolab/): 1 part numbers
+- [Omron](https://www.zrxic-chip.com/brand/omron/): 3 part numbers
+- [Panasonic](https://www.zrxic-chip.com/brand/panasonic/): 93 part numbers
+- [R+O](https://www.zrxic-chip.com/brand/r-o/): 4 part numbers
+- [ROHM](https://www.zrxic-chip.com/brand/rohm/): 97 part numbers
+- [Raspberry Pi](https://www.zrxic-chip.com/brand/raspberry-pi/): 1 part numbers
+- [STMicroelectronics](https://www.zrxic-chip.com/brand/stmicroelectronics/): 58 part numbers
+- [Samsung](https://www.zrxic-chip.com/brand/samsung/): 134 part numbers
+- [Sharp](https://www.zrxic-chip.com/brand/sharp/): 1 part numbers
+- [Silicon Labs](https://www.zrxic-chip.com/brand/silicon-labs/): 3 part numbers
+- [Skyworks](https://www.zrxic-chip.com/brand/skyworks/): 2 part numbers
+- [Sunlord](https://www.zrxic-chip.com/brand/sunlord/): 65 part numbers
+- [TDK](https://www.zrxic-chip.com/brand/tdk/): 198 part numbers
+- [TDK InvenSense](https://www.zrxic-chip.com/brand/tdk-invensense/): 3 part numbers
+- [TE Connectivity](https://www.zrxic-chip.com/brand/te-connectivity/): 3 part numbers
+- [TXC](https://www.zrxic-chip.com/brand/txc/): 18 part numbers
+- [Texas Instruments](https://www.zrxic-chip.com/brand/texas-instruments/): 42 part numbers
+- [Toshiba](https://www.zrxic-chip.com/brand/toshiba/): 2 part numbers
+- [Uniroyal](https://www.zrxic-chip.com/brand/uniroyal/): 97 part numbers
+- [Vishay](https://www.zrxic-chip.com/brand/vishay/): 154 part numbers
+- [WCH](https://www.zrxic-chip.com/brand/wch/): 3 part numbers
+- [Winbond](https://www.zrxic-chip.com/brand/winbond/): 4 part numbers
+- [Winsen](https://www.zrxic-chip.com/brand/winsen/): 1 part numbers
+- [Wurth](https://www.zrxic-chip.com/brand/wurth/): 1 part numbers
+- [Xilinx](https://www.zrxic-chip.com/brand/xilinx/): 3 part numbers
+- [YXC](https://www.zrxic-chip.com/brand/yxc/): 18 part numbers
+- [Yageo](https://www.zrxic-chip.com/brand/yageo/): 248 part numbers
+- [onsemi](https://www.zrxic-chip.com/brand/onsemi/): 28 part numbers
+
+## Categories
+
+- [ADC](https://www.zrxic-chip.com/category/adc/): 22 part numbers
+- [Amplifier](https://www.zrxic-chip.com/category/amplifier/): 1 part numbers
+- [Capacitor](https://www.zrxic-chip.com/category/capacitor/): 575 part numbers
+- [Comparator](https://www.zrxic-chip.com/category/comparator/): 2 part numbers
+- [Connector](https://www.zrxic-chip.com/category/connector/): 17 part numbers
+- [Converter](https://www.zrxic-chip.com/category/converter/): 8 part numbers
+- [Crystal](https://www.zrxic-chip.com/category/crystal/): 95 part numbers
+- [Diode](https://www.zrxic-chip.com/category/diode/): 84 part numbers
+- [Driver](https://www.zrxic-chip.com/category/driver/): 8 part numbers
+- [FPGA Module](https://www.zrxic-chip.com/category/fpga-module/): 3 part numbers
+- [Fuse](https://www.zrxic-chip.com/category/fuse/): 10 part numbers
+- [IC](https://www.zrxic-chip.com/category/ic/): 30 part numbers
+- [IGBT](https://www.zrxic-chip.com/category/igbt/): 7 part numbers
+- [Inductor](https://www.zrxic-chip.com/category/inductor/): 211 part numbers
+- [Interface](https://www.zrxic-chip.com/category/interface/): 22 part numbers
+- [LED](https://www.zrxic-chip.com/category/led/): 123 part numbers
+- [Logic](https://www.zrxic-chip.com/category/logic/): 12 part numbers
+- [MCU](https://www.zrxic-chip.com/category/mcu/): 48 part numbers
+- [MCU / WiFi](https://www.zrxic-chip.com/category/mcu-wifi/): 5 part numbers
+- [MOSFET](https://www.zrxic-chip.com/category/mosfet/): 23 part numbers
+- [Memory](https://www.zrxic-chip.com/category/memory/): 14 part numbers
+- [Module](https://www.zrxic-chip.com/category/module/): 7 part numbers
+- [Op Amp](https://www.zrxic-chip.com/category/op-amp/): 13 part numbers
+- [Optocoupler](https://www.zrxic-chip.com/category/optocoupler/): 7 part numbers
+- [Potentiometer](https://www.zrxic-chip.com/category/potentiometer/): 6 part numbers
+- [Regulator](https://www.zrxic-chip.com/category/regulator/): 23 part numbers
+- [Resistor](https://www.zrxic-chip.com/category/resistor/): 571 part numbers
+- [Sensor](https://www.zrxic-chip.com/category/sensor/): 21 part numbers
+- [Switch](https://www.zrxic-chip.com/category/switch/): 10 part numbers
+- [Transistor](https://www.zrxic-chip.com/category/transistor/): 22 part numbers
