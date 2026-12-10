@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Дата-код радиодеталей: как расшифровать | Справочник ZRXIC</title>
+<meta name="description" content="Что такое дата-код, как расшифровать четырех- и трехзначные форматы, почему на одной катушке встречаются разные коды, и как дата-код влияет на цену, гарантию и входной контроль.">
+<meta name="keywords" content="дата-код, date code, дата-код микросхемы, расшифровка дата-кода, год выпуска компонента, срок хранения, MSL, влагочувствительность">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.zrxic-chip.com/ru/guide/date-code-explained/"/>
+<link rel="alternate" hrefLang="en" href="https://www.zrxic-chip.com/guide/date-code-explained/"/>
+<link rel="alternate" hrefLang="ru" href="https://www.zrxic-chip.com/ru/guide/date-code-explained/"/>
+<link rel="alternate" hrefLang="zh" href="https://www.zrxic-chip.com/zh/guide/date-code-explained/"/>
+<link rel="alternate" hrefLang="x-default" href="https://www.zrxic-chip.com/guide/date-code-explained/"/>
+<meta property="og:type" content="article">
+<meta property="og:title" content="Дата-код микросхем: как читать и что он реально означает">
+<meta property="og:description" content="Что такое дата-код, как расшифровать четырех- и трехзначные форматы, почему на одной катушке встречаются разные коды, и как дата-код влияет на цену, гарантию и входной контроль.">
+<meta property="og:url" content="https://www.zrxic-chip.com/ru/guide/date-code-explained/">
+<meta property="og:site_name" content="ZRXIC">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:image" content="https://www.zrxic-chip.com/sites/zrxic/scenes/guide-main.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Дата-код микросхем: как читать и что он реально означает">
+<meta name="twitter:description" content="Что такое дата-код, как расшифровать четырех- и трехзначные форматы, почему на одной катушке встречаются разные коды, и как дата-код влияет на цену, гарантию и входной контроль.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+</head>
+<style>
+:root{--blue:#0b4da2;--blue2:#1e7be0;--ink:#0f1c2e;--muted:#5c6b7f;--line:#e3ebf6;--bg:#f6f9fe}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Microsoft YaHei",sans-serif;
+ color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+header.site{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+header.site .in{max-width:980px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.brand{font-size:20px;font-weight:800;letter-spacing:.14em;color:var(--blue);text-decoration:none}
+header.site nav{display:flex;gap:16px;align-items:center;margin-left:auto;flex-wrap:wrap}
+header.site nav a{font-size:14px;color:var(--muted)}
+header.site nav a.btn{background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;padding:8px 16px;border-radius:8px;font-weight:600}
+.langs{display:flex;gap:6px}
+.langs a{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--muted)}
+.langs a.on{background:var(--blue);border-color:var(--blue);color:#fff}
+main{max-width:820px;margin:0 auto;padding:26px 20px 60px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:18px}
+article{background:#fff;border:1px solid var(--line);border-radius:16px;padding:34px 32px;box-shadow:0 10px 30px rgba(11,77,162,.06)}
+h1{font-size:30px;line-height:1.35;margin:0 0 10px}
+.meta{font-size:13px;color:var(--muted);margin:0 0 20px}
+.lead{font-size:17px;color:#33455e;background:#f2f7ff;border-left:4px solid var(--blue);padding:14px 18px;border-radius:0 10px 10px 0;margin:0 0 24px}
+img.hero{width:100%;height:auto;border-radius:12px;margin:0 0 26px;display:block}
+h2{font-size:21px;margin:32px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+h3{font-size:17px;margin:22px 0 8px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px;padding-left:22px}
+li{margin-bottom:7px}
+table{width:100%;border-collapse:collapse;margin:0 0 20px;font-size:14px}
+th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+th{background:#f2f7ff;font-weight:600}
+.note{background:#fff8e8;border:1px solid #f2e2b8;border-radius:10px;padding:14px 18px;margin:0 0 20px;font-size:14px}
+.faq details{border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin-bottom:10px;background:#fbfdff}
+.faq summary{cursor:pointer;font-weight:600}
+.faq p{margin:10px 0 0;font-size:15px;color:#33455e}
+.related ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.related li{margin:0}
+.related li a{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:14px;background:#fbfdff}
+.cta{margin-top:34px;background:linear-gradient(135deg,#f2f7ff,#e8f1ff);border:1px solid #d5e4fb;border-radius:14px;padding:24px 26px;text-align:center}
+.cta h2{border:0;margin:0 0 8px;font-size:20px}
+.cta p{margin:0 0 16px;font-size:15px;color:#33455e}
+.cta a.btn{display:inline-block;background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;padding:12px 26px;border-radius:10px;font-weight:600;text-decoration:none}
+footer{max-width:820px;margin:0 auto;padding:0 20px 40px;font-size:13px;color:var(--muted);text-align:center}
+.idx{list-style:none;padding:0}
+.idx li{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px;background:#fbfdff}
+.idx li a{font-size:17px;font-weight:600}
+.idx li p{margin:6px 0 0;font-size:14px;color:var(--muted)}
+@media (max-width:640px){article{padding:22px 18px}h1{font-size:24px}table{font-size:13px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Дата-код микросхем: как читать и что он реально означает", "description": "Что такое дата-код, как расшифровать четырех- и трехзначные форматы, почему на одной катушке встречаются разные коды, и как дата-код влияет на цену, гарантию и входной контроль.", "image": "https://www.zrxic-chip.com/sites/zrxic/scenes/guide-main.jpg", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "inLanguage": "ru", "author": {"@type": "Organization", "name": "ZRXIC", "url": "https://www.zrxic-chip.com/"}, "publisher": {"@type": "Organization", "name": "ZRXIC", "url": "https://www.zrxic-chip.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.zrxic-chip.com/ru/guide/date-code-explained/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Старый дата-код означает, что деталь поддельная?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Сам по себе возраст ничего не говорит о подлинности. Старый дата-код - нормальное следствие долгого жизненного цикла изделия. Важно, соответствует ли дата-код истории выпуска детали, совпадают ли этикетка и маркировка и является ли упаковка оригинальной."}}, {"@type": "Question", "name": "Что означает дата-код 2345?", "acceptedAnswer": {"@type": "Answer", "text": "В самом распространенном формате ГГНН это 2023 год, 45-я неделя. Некоторые производители используют трехзначный формат ГНН, где та же информация записывается как 345. Всегда сверяйтесь со спецификацией на упаковку конкретной детали."}}, {"@type": "Question", "name": "Можно ли вернуть детали из-за слишком старого дата-кода?", "acceptedAnswer": {"@type": "Answer", "text": "Зависит от того, что было согласовано на этапе коммерческого предложения. Если дата-код был указан в КП и вы его приняли, поставщик выполнил условия. Если не был указан - уточняйте до заказа: дата-код в письменном КП является самой простой защитой."}}, {"@type": "Question", "name": "У всех ли деталей есть дата-код?", "acceptedAnswer": {"@type": "Answer", "text": "Практически у всех полупроводников и у большинства пассивных компонентов. У некоторых простых изделий - разъемов, крепежа, механики - может быть только номер партии или не быть ничего. Если деталь обычно имеет дата-код, а у полученной его нет, это повод задать вопрос."}}, {"@type": "Question", "name": "Дата-код - это то же самое, что номер партии?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Дата-код определяет период производства. Номер партии идентифицирует конкретный производственный запуск и используется производителем для прослеживаемости. Некоторые производители объединяют оба в одну маркировку, поэтому код может выглядеть длиннее обычных четырех цифр."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://www.zrxic-chip.com/"}, {"@type": "ListItem", "position": 2, "name": "Справочники", "item": "https://www.zrxic-chip.com/ru/guide/"}, {"@type": "ListItem", "position": 3, "name": "Дата-код микросхем: как читать и что он реально означает", "item": "https://www.zrxic-chip.com/ru/guide/date-code-explained/"}]}</script>
+<body>
+<header class="site"><div class="in">
+<a class="brand" href="/">ZRXIC</a>
+<nav>
+<a href="/">Главная</a>
+<a href="/#catalog">Каталог компонентов</a>
+<a href="https://www.zrxic-chip.com/ru/guide/">Справочники</a>
+<a class="btn" href="mailto:zhouguitao@zrxic-chip.com?subject=RFQ">Запросить цену</a>
+</nav>
+<div class="langs"><a class="" href="https://www.zrxic-chip.com/guide/date-code-explained/">EN</a><a class="on" href="https://www.zrxic-chip.com/ru/guide/date-code-explained/">RU</a><a class="" href="https://www.zrxic-chip.com/zh/guide/date-code-explained/">中文</a></div>
+</div></header>
+<main>
+<nav class="crumb"><a href="/">Главная</a> &rsaquo; <a href="https://www.zrxic-chip.com/ru/guide/">Справочники</a> &rsaquo; <span>Дата-код микросхем: как читать и что он реально означает</span></nav>
+<article>
+<h1>Дата-код микросхем: как читать и что он реально означает</h1>
+<p class="meta">Обновлено 2026-12-10 &middot; 6 мин чтения</p>
+<p class="lead">Дата-код - это четыре или пять символов на этикетке катушки, которые почти никто не читает, пока что-то не пойдет не так. Он показывает, когда деталь произведена, а это влияет на цену, гарантию и на то, насколько можно доверять остаткам. Он не говорит о подлинности детали и не является номером партии. В этом справочнике разберем, как его расшифровать и что с этой информацией делать.</p>
+<img class="hero" src="/sites/zrxic/scenes/warehouse.jpg" alt="Дата-код микросхем: как читать и что он реально означает" loading="lazy">
+<h2>Что такое дата-код</h2>
+<p>Дата-код - это маркировка производителя, которая определяет период выпуска детали. Его печатают на этикетке катушки, на внутренней коробке и часто наносят лазером на сам корпус. Он нужен производителю, чтобы в случае дефекта отследить деталь до конкретной партии.</p>
+<p>Это идентификатор партии, а не показатель качества. Деталь со старым дата-кодом не обязательно хуже новой, а деталь со свежим кодом не обязательно хороша. Важно то, как деталь хранилась и цела ли упаковка.</p>
+<h2>Основные форматы</h2>
+<p>Единого стандарта нет. Большинство производителей используют один из нескольких вариантов, и формат обычно описан в даташите или в спецификации на упаковку.</p>
+<div class="note">Одна и та же деталь с разных заводов одного производителя может маркироваться по-разному. Всегда сверяйтесь со спецификацией на упаковку именно для этой детали и корпуса, а не с общим правилом.</div>
+<table><thead><tr><th>Формат</th><th>Пример</th><th>Значение</th></tr></thead><tbody><tr><td>ГГНН</td><td>2345</td><td>2023 год, 45-я неделя</td></tr><tr><td>ГНН</td><td>345</td><td>2023 год, 45-я неделя (первая цифра 2 подразумевается)</td></tr><tr><td>ГГММ</td><td>2311</td><td>ноябрь 2023 года</td></tr><tr><td>ГММ</td><td>311</td><td>ноябрь 2023 года</td></tr><tr><td>ГГНН + суффикс линии</td><td>2345A</td><td>45-я неделя 2023 года, линия или смена A</td></tr><tr><td>Юлианский день</td><td>23345</td><td>2023 год, 345-й день года</td></tr></tbody></table>
+<h2>Почему на одной катушке два разных кода</h2>
+<p>Это нормально и чаще всего становится причиной отклонения совершенно нормального товара.</p>
+<p>На этикетке катушки указывают дату упаковки или запечатывания. На корпусе самой микросхемы - дату сборки кристалла в корпус. Между ними может быть несколько недель или месяцев, особенно если сборка и упаковка идут на разных площадках.</p>
+<p>Вторая причина кажущегося расхождения - двухстрочная маркировка, где верхняя строка является кодом сборки, а нижняя - кодом партии. Чтение только одной строки дает половину информации.</p>
+<h2>Как дата-код влияет на цену</h2>
+<p>Цену определяет предложение, а не только возраст, но возраст - один из факторов. Закономерность достаточно устойчивая, чтобы учитывать ее до переговоров.</p>
+<ul><li>Текущее производство, свежий дата-код - цена на уровне рынка, товар легко перепродать своему заказчику.</li><li>Старее, но в пределах срока хранения производителя - обычно скидка, и чем старше, тем больше.</li><li>За пределами заявленного срока хранения - скидка существенно больше, но многие покупатели не примут такой товар без протокола перепроверки.</li><li>Дата-код старше даты выхода самой детали на рынок - красный флаг. Деталь не может быть произведена раньше, чем она разработана, значит речь о перемаркировке или подделке.</li></ul>
+<h2>Срок хранения и влагочувствительность</h2>
+<p>К хранящимся деталям применяются два разных ограничения.</p>
+<p>Срок хранения - это период, в течение которого производитель гарантирует деталь в оригинальной запечатанной упаковке при заданных условиях. Обычно отсчитывается от дата-кода и зависит от типа упаковки. Детали в барьерных пакетах с влагопоглотителем хранятся намного дольше, чем в обычных тубусах.</p>
+<p>Уровень влагочувствительности (MSL) относится к SMD-деталям после вскрытия пакета. Деталь MSL 3 должна быть установлена в течение 168 часов после вскрытия, иначе перед пайкой ее нужно сушить. Если вы получаете вскрытый пакет, нужно знать, когда его вскрыли и как он хранился.</p>
+<table><thead><tr><th>MSL</th><th>Срок жизни после вскрытия</th><th>Типовое обращение</th></tr></thead><tbody><tr><td>1</td><td>не ограничен</td><td>сушка не нужна, но хранить чисто и сухо</td></tr><tr><td>2</td><td>1 год</td><td>сушить, если пакет был открыт дольше</td></tr><tr><td>3</td><td>168 часов</td><td>сушить при превышении, затем запечатать с влагопоглотителем</td></tr><tr><td>4</td><td>72 часа</td><td>короткое окно, планируйте производство под него</td></tr><tr><td>5 / 5a</td><td>24-48 часов</td><td>сушить перед использованием практически в любом реальном графике</td></tr></tbody></table>
+<h2>Что спросить у поставщика</h2>
+<p>Эти вопросы отличают поставщика, который реально держит товар, от того, кто перепродает чужой список.</p>
+<ul><li>Какой дата-код у предлагаемого товара, один это код или смесь?</li><li>Можете прислать фото реальной этикетки катушки, а не картинку из каталога?</li><li>Упаковка оригинальная и запечатанная, или ее вскрывали и запечатывали заново?</li><li>Если вскрывали - когда и хранили ли в сушильном шкафу?</li><li>Входит ли деталь в заявленный производителем срок хранения для этой упаковки?</li><li>Если дата-код старый, есть ли протокол перепроверки или сушки?</li></ul>
+<section class="faq">
+<h2>Частые вопросы</h2>
+<details><summary>Старый дата-код означает, что деталь поддельная?</summary><p>Нет. Сам по себе возраст ничего не говорит о подлинности. Старый дата-код - нормальное следствие долгого жизненного цикла изделия. Важно, соответствует ли дата-код истории выпуска детали, совпадают ли этикетка и маркировка и является ли упаковка оригинальной.</p></details>
+<details><summary>Что означает дата-код 2345?</summary><p>В самом распространенном формате ГГНН это 2023 год, 45-я неделя. Некоторые производители используют трехзначный формат ГНН, где та же информация записывается как 345. Всегда сверяйтесь со спецификацией на упаковку конкретной детали.</p></details>
+<details><summary>Можно ли вернуть детали из-за слишком старого дата-кода?</summary><p>Зависит от того, что было согласовано на этапе коммерческого предложения. Если дата-код был указан в КП и вы его приняли, поставщик выполнил условия. Если не был указан - уточняйте до заказа: дата-код в письменном КП является самой простой защитой.</p></details>
+<details><summary>У всех ли деталей есть дата-код?</summary><p>Практически у всех полупроводников и у большинства пассивных компонентов. У некоторых простых изделий - разъемов, крепежа, механики - может быть только номер партии или не быть ничего. Если деталь обычно имеет дата-код, а у полученной его нет, это повод задать вопрос.</p></details>
+<details><summary>Дата-код - это то же самое, что номер партии?</summary><p>Нет. Дата-код определяет период производства. Номер партии идентифицирует конкретный производственный запуск и используется производителем для прослеживаемости. Некоторые производители объединяют оба в одну маркировку, поэтому код может выглядеть длиннее обычных четырех цифр.</p></details>
+</section>
+<section class="related">
+<h2>Связанные компоненты</h2>
+<ul><li><a href="/product/stm32f103c8t6/">STM32F103C8T6 - МК</a></li><li><a href="/product/atmega328p-au/">ATMEGA328P-AU - МК</a></li><li><a href="/product/ads1115idgsr/">ADS1115IDGSR - АЦП</a></li><li><a href="/product/lm358dr/">LM358DR - ОУ</a></li><li><a href="/product/74hc595d/">74HC595D - логика</a></li><li><a href="/product/ch340g/">CH340G - интерфейс</a></li></ul>
+<h2>Категории</h2>
+<ul><li><a href="/category/mcu/">Микроконтроллеры</a></li><li><a href="/category/adc/">АЦП</a></li><li><a href="/category/logic/">Логика</a></li><li><a href="/category/memory/">Память</a></li></ul>
+</section>
+<section class="cta">
+<h2>Нужна цена?</h2>
+<p>Пришлите BOM или список позиций. Ответим с ценой и сроком в течение 24 часов, доставка в Россию, Казахстан и СНГ за 7-14 дней.</p>
+<a class="btn" href="mailto:zhouguitao@zrxic-chip.com?subject=RFQ%20-%20date-code-explained">Отправить BOM на почту</a>
+</section>
+<p style="margin-top:22px;font-size:14px"><a href="https://www.zrxic-chip.com/ru/guide/">&larr; Все справочники</a></p>
+</article>
+</main>
+<footer>ZRXIC - независимый дистрибьютор оригинальных электронных компонентов. Поставки из Шэньчжэня и Гонконга.<br><a href="/">Главная</a> &middot; <a href="/#catalog">Каталог компонентов</a> &middot; <a href="mailto:zhouguitao@zrxic-chip.com">zhouguitao@zrxic-chip.com</a></footer>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IC 日期码查询与解读指南 | 如何看芯片生产周期 | ZRXIC</title>
+<meta name="description" content="日期码是什么、常见四位与三位格式怎么解读、为什么同一盘料会出现两个不同的码，以及日期码如何影响价格、质保与来料检验。">
+<meta name="keywords" content="日期码,date code,芯片日期码,生产周期,封装日期,存储期限,MSL,湿敏等级,元器件年份">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.zrxic-chip.com/zh/guide/date-code-explained/"/>
+<link rel="alternate" hrefLang="en" href="https://www.zrxic-chip.com/guide/date-code-explained/"/>
+<link rel="alternate" hrefLang="ru" href="https://www.zrxic-chip.com/ru/guide/date-code-explained/"/>
+<link rel="alternate" hrefLang="zh" href="https://www.zrxic-chip.com/zh/guide/date-code-explained/"/>
+<link rel="alternate" hrefLang="x-default" href="https://www.zrxic-chip.com/guide/date-code-explained/"/>
+<meta property="og:type" content="article">
+<meta property="og:title" content="芯片日期码（Date Code）怎么看，以及它真正说明了什么">
+<meta property="og:description" content="日期码是什么、常见四位与三位格式怎么解读、为什么同一盘料会出现两个不同的码，以及日期码如何影响价格、质保与来料检验。">
+<meta property="og:url" content="https://www.zrxic-chip.com/zh/guide/date-code-explained/">
+<meta property="og:site_name" content="ZRXIC">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://www.zrxic-chip.com/sites/zrxic/scenes/guide-main.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="芯片日期码（Date Code）怎么看，以及它真正说明了什么">
+<meta name="twitter:description" content="日期码是什么、常见四位与三位格式怎么解读、为什么同一盘料会出现两个不同的码，以及日期码如何影响价格、质保与来料检验。">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+</head>
+<style>
+:root{--blue:#0b4da2;--blue2:#1e7be0;--ink:#0f1c2e;--muted:#5c6b7f;--line:#e3ebf6;--bg:#f6f9fe}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Microsoft YaHei",sans-serif;
+ color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+header.site{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+header.site .in{max-width:980px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.brand{font-size:20px;font-weight:800;letter-spacing:.14em;color:var(--blue);text-decoration:none}
+header.site nav{display:flex;gap:16px;align-items:center;margin-left:auto;flex-wrap:wrap}
+header.site nav a{font-size:14px;color:var(--muted)}
+header.site nav a.btn{background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;padding:8px 16px;border-radius:8px;font-weight:600}
+.langs{display:flex;gap:6px}
+.langs a{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--muted)}
+.langs a.on{background:var(--blue);border-color:var(--blue);color:#fff}
+main{max-width:820px;margin:0 auto;padding:26px 20px 60px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:18px}
+article{background:#fff;border:1px solid var(--line);border-radius:16px;padding:34px 32px;box-shadow:0 10px 30px rgba(11,77,162,.06)}
+h1{font-size:30px;line-height:1.35;margin:0 0 10px}
+.meta{font-size:13px;color:var(--muted);margin:0 0 20px}
+.lead{font-size:17px;color:#33455e;background:#f2f7ff;border-left:4px solid var(--blue);padding:14px 18px;border-radius:0 10px 10px 0;margin:0 0 24px}
+img.hero{width:100%;height:auto;border-radius:12px;margin:0 0 26px;display:block}
+h2{font-size:21px;margin:32px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+h3{font-size:17px;margin:22px 0 8px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px;padding-left:22px}
+li{margin-bottom:7px}
+table{width:100%;border-collapse:collapse;margin:0 0 20px;font-size:14px}
+th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+th{background:#f2f7ff;font-weight:600}
+.note{background:#fff8e8;border:1px solid #f2e2b8;border-radius:10px;padding:14px 18px;margin:0 0 20px;font-size:14px}
+.faq details{border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin-bottom:10px;background:#fbfdff}
+.faq summary{cursor:pointer;font-weight:600}
+.faq p{margin:10px 0 0;font-size:15px;color:#33455e}
+.related ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.related li{margin:0}
+.related li a{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:14px;background:#fbfdff}
+.cta{margin-top:34px;background:linear-gradient(135deg,#f2f7ff,#e8f1ff);border:1px solid #d5e4fb;border-radius:14px;padding:24px 26px;text-align:center}
+.cta h2{border:0;margin:0 0 8px;font-size:20px}
+.cta p{margin:0 0 16px;font-size:15px;color:#33455e}
+.cta a.btn{display:inline-block;background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;padding:12px 26px;border-radius:10px;font-weight:600;text-decoration:none}
+footer{max-width:820px;margin:0 auto;padding:0 20px 40px;font-size:13px;color:var(--muted);text-align:center}
+.idx{list-style:none;padding:0}
+.idx li{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px;background:#fbfdff}
+.idx li a{font-size:17px;font-weight:600}
+.idx li p{margin:6px 0 0;font-size:14px;color:var(--muted)}
+@media (max-width:640px){article{padding:22px 18px}h1{font-size:24px}table{font-size:13px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "芯片日期码（Date Code）怎么看，以及它真正说明了什么", "description": "日期码是什么、常见四位与三位格式怎么解读、为什么同一盘料会出现两个不同的码，以及日期码如何影响价格、质保与来料检验。", "image": "https://www.zrxic-chip.com/sites/zrxic/scenes/guide-main.jpg", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "inLanguage": "zh", "author": {"@type": "Organization", "name": "ZRXIC", "url": "https://www.zrxic-chip.com/"}, "publisher": {"@type": "Organization", "name": "ZRXIC", "url": "https://www.zrxic-chip.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.zrxic-chip.com/zh/guide/date-code-explained/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "日期码旧是不是就说明是假料？", "acceptedAnswer": {"@type": "Answer", "text": "不是。年份本身说明不了真伪。日期码旧是产品生命周期长的正常结果。真正要看的是：日期码是否与该料号的发布历史吻合、标签与本体打标是否一致、包装是否为原厂。"}}, {"@type": "Question", "name": "日期码 2345 表示什么？", "acceptedAnswer": {"@type": "Answer", "text": "按最常见的年周四位格式，2345 表示 2023 年第 45 周。部分原厂使用三位年周格式，同样的信息写作 345。请以具体料号的包装规范为准。"}}, {"@type": "Question", "name": "能否因为日期码比预期旧而退货？", "acceptedAnswer": {"@type": "Answer", "text": "取决于报价阶段约定了什么。如果报价单上写明了日期码而你接受了，供应商已经履约。如果没写，下单前就要问清楚——把日期码写进报价单是最简单的保护。"}}, {"@type": "Question", "name": "所有元器件都有日期码吗？", "acceptedAnswer": {"@type": "Answer", "text": "几乎所有半导体和大多数被动元件都有。部分简单物料如连接器、紧固件、纯结构件可能只有批号，甚至什么都没有。如果某种料通常带日期码而你收到的没有，这就是值得追问的疑点。"}}, {"@type": "Question", "name": "日期码和批号是同一回事吗？", "acceptedAnswer": {"@type": "Answer", "text": "不是。日期码标明生产周期，批号标识具体某一次生产投料，是原厂做追溯用的参考。部分原厂会把两者合成一个码，所以有的码看起来比常见的四位更长。"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://www.zrxic-chip.com/"}, {"@type": "ListItem", "position": 2, "name": "行业指南", "item": "https://www.zrxic-chip.com/zh/guide/"}, {"@type": "ListItem", "position": 3, "name": "芯片日期码（Date Code）怎么看，以及它真正说明了什么", "item": "https://www.zrxic-chip.com/zh/guide/date-code-explained/"}]}</script>
+<body>
+<header class="site"><div class="in">
+<a class="brand" href="/">ZRXIC</a>
+<nav>
+<a href="/">首页</a>
+<a href="/#catalog">产品目录</a>
+<a href="https://www.zrxic-chip.com/zh/guide/">行业指南</a>
+<a class="btn" href="mailto:zhouguitao@zrxic-chip.com?subject=RFQ">索取报价</a>
+</nav>
+<div class="langs"><a class="" href="https://www.zrxic-chip.com/guide/date-code-explained/">EN</a><a class="" href="https://www.zrxic-chip.com/ru/guide/date-code-explained/">RU</a><a class="on" href="https://www.zrxic-chip.com/zh/guide/date-code-explained/">中文</a></div>
+</div></header>
+<main>
+<nav class="crumb"><a href="/">首页</a> &rsaquo; <a href="https://www.zrxic-chip.com/zh/guide/">行业指南</a> &rsaquo; <span>芯片日期码（Date Code）怎么看，以及它真正说明了什么</span></nav>
+<article>
+<h1>芯片日期码（Date Code）怎么看，以及它真正说明了什么</h1>
+<p class="meta">更新于 2026-12-10 &middot; 6 分钟阅读</p>
+<p class="lead">日期码是盘料标签上那四五个字符，很多人不看，直到出了问题才回头查。它说明这颗料是什么时候生产的，而这会影响价格、质保和你对库存的信任程度。它不能证明料是正品，也不等于批号。本文说明怎么解读，以及拿到信息后该怎么做。</p>
+<img class="hero" src="/sites/zrxic/scenes/warehouse.jpg" alt="芯片日期码（Date Code）怎么看，以及它真正说明了什么" loading="lazy">
+<h2>日期码是什么</h2>
+<p>日期码是原厂定义的标识，用来标明元件的生产周期。它印在盘料标签、内盒上，通常也会激光打标在器件本体上。它的作用是让原厂在后续发现缺陷时，能把料追溯到具体生产批次。</p>
+<p>它是批次标识，不是质量等级。日期码旧的料不一定比新的差，日期码新的料也不一定好。真正重要的是料是怎么存的、包装是否完好。</p>
+<h2>常见格式</h2>
+<p>没有统一标准。多数原厂使用少数几种惯例，格式一般写在数据手册或包装规范里。</p>
+<div class="note">同一料号在原厂不同工厂可能使用不同格式。请以该料号该封装的包装规范为准，不要套用通用规则。</div>
+<table><thead><tr><th>格式</th><th>示例</th><th>含义</th></tr></thead><tbody><tr><td>年周（4 位）</td><td>2345</td><td>2023 年第 45 周</td></tr><tr><td>年周（3 位）</td><td>345</td><td>2023 年第 45 周（首位 2 省略）</td></tr><tr><td>年月（4 位）</td><td>2311</td><td>2023 年 11 月</td></tr><tr><td>年月（3 位）</td><td>311</td><td>2023 年 11 月</td></tr><tr><td>年周 + 产线后缀</td><td>2345A</td><td>2023 年第 45 周，A 产线或班次</td></tr><tr><td>儒略日</td><td>23345</td><td>2023 年第 345 天</td></tr></tbody></table>
+<h2>为什么同一盘会出现两个不同的码</h2>
+<p>这是正常现象，也是合格库存被误判拒收的最常见原因之一。</p>
+<p>盘料标签上的是包装或封盘日期，器件本体上的是晶圆封装成型的日期。两者可能相差数周甚至数月，尤其当封装和包装在不同地点完成时。</p>
+<p>另一种看似不一致的情况是两行打标：上行是装配码，下行是批号码。只读一行，得到的信息只有一半。</p>
+<h2>日期码如何影响价格</h2>
+<p>价格由供需决定，不只看年份，但年份是其中一个因素。这个规律足够稳定，值得在议价前先弄明白。</p>
+<ul><li>当前生产、日期码较新：价格接近市场价，也最容易转手给自己的客户。</li><li>偏旧但仍在原厂存储期限内：通常有折扣，越旧折扣越大。</li><li>超出标称存储期限：折扣明显更大，但很多买家在没有复检报告时根本不会接受。</li><li>日期码早于该料号本身的发布年份：属于红旗。器件不可能在设计出来之前生产，这指向重新打标或假料。</li></ul>
+<h2>存储期限与湿敏等级</h2>
+<p>存放的料受两个不同限制约束。</p>
+<p>存储期限是原厂对原始密封包装在规定条件下的保证期，一般从日期码起算，并随包装类型而不同。铝箔防潮袋加干燥剂的料，保存时间远长于普通管装料。</p>
+<p>湿敏等级（MSL）针对的是开袋之后的贴片料。MSL 3 的料开袋后必须在 168 小时内完成回流焊，否则要先烘烤。收到已开袋的料时，需要知道什么时候开的、之后怎么存的。</p>
+<table><thead><tr><th>MSL</th><th>开袋后可使用时间</th><th>典型处理方式</th></tr></thead><tbody><tr><td>1</td><td>不限</td><td>无需烘烤，但保持清洁干燥</td></tr><tr><td>2</td><td>1 年</td><td>开袋超时需烘烤</td></tr><tr><td>3</td><td>168 小时</td><td>超时需烘烤，之后加干燥剂重新密封</td></tr><tr><td>4</td><td>72 小时</td><td>窗口很短，生产排程要围绕它安排</td></tr><tr><td>5 / 5a</td><td>24–48 小时</td><td>几乎任何实际排期下都要先烘烤</td></tr></tbody></table>
+<h2>该向供应商问什么</h2>
+<p>下面几个问题能区分真正持有库存的供应商和只是转手别人清单的贸易商。</p>
+<ul><li>报价的库存日期码是多少？是单一日期码还是混批？</li><li>能否提供实物盘料标签照片，而不是目录图片？</li><li>包装是原厂原封，还是开过袋后重新封装？</li><li>如果开过袋，是什么时候开的？是否存放在防潮柜中？</li><li>该批次是否仍在原厂对此包装规定的存储期限内？</li><li>如果日期码偏旧，能否提供复检或烘烤记录？</li></ul>
+<section class="faq">
+<h2>常见问题</h2>
+<details><summary>日期码旧是不是就说明是假料？</summary><p>不是。年份本身说明不了真伪。日期码旧是产品生命周期长的正常结果。真正要看的是：日期码是否与该料号的发布历史吻合、标签与本体打标是否一致、包装是否为原厂。</p></details>
+<details><summary>日期码 2345 表示什么？</summary><p>按最常见的年周四位格式，2345 表示 2023 年第 45 周。部分原厂使用三位年周格式，同样的信息写作 345。请以具体料号的包装规范为准。</p></details>
+<details><summary>能否因为日期码比预期旧而退货？</summary><p>取决于报价阶段约定了什么。如果报价单上写明了日期码而你接受了，供应商已经履约。如果没写，下单前就要问清楚——把日期码写进报价单是最简单的保护。</p></details>
+<details><summary>所有元器件都有日期码吗？</summary><p>几乎所有半导体和大多数被动元件都有。部分简单物料如连接器、紧固件、纯结构件可能只有批号，甚至什么都没有。如果某种料通常带日期码而你收到的没有，这就是值得追问的疑点。</p></details>
+<details><summary>日期码和批号是同一回事吗？</summary><p>不是。日期码标明生产周期，批号标识具体某一次生产投料，是原厂做追溯用的参考。部分原厂会把两者合成一个码，所以有的码看起来比常见的四位更长。</p></details>
+</section>
+<section class="related">
+<h2>相关型号</h2>
+<ul><li><a href="/product/stm32f103c8t6/">STM32F103C8T6 - MCU</a></li><li><a href="/product/atmega328p-au/">ATMEGA328P-AU - MCU</a></li><li><a href="/product/ads1115idgsr/">ADS1115IDGSR - ADC</a></li><li><a href="/product/lm358dr/">LM358DR - 运算放大器</a></li><li><a href="/product/74hc595d/">74HC595D - 逻辑</a></li><li><a href="/product/ch340g/">CH340G - 接口</a></li></ul>
+<h2>按分类浏览</h2>
+<ul><li><a href="/category/mcu/">MCU</a></li><li><a href="/category/adc/">ADC</a></li><li><a href="/category/logic/">逻辑</a></li><li><a href="/category/memory/">存储器</a></li></ul>
+</section>
+<section class="cta">
+<h2>需要报价？</h2>
+<p>发送 BOM 或型号清单，我们 24 小时内回复价格与交期，俄罗斯、哈萨克斯坦及独联体 7-14 天交付。</p>
+<a class="btn" href="mailto:zhouguitao@zrxic-chip.com?subject=RFQ%20-%20date-code-explained">邮件发送 BOM</a>
+</section>
+<p style="margin-top:22px;font-size:14px"><a href="https://www.zrxic-chip.com/zh/guide/">&larr; 全部指南</a></p>
+</article>
+</main>
+<footer>ZRXIC — 独立原装元器件分销商，深圳与香港采购。<br><a href="/">首页</a> &middot; <a href="/#catalog">产品目录</a> &middot; <a href="mailto:zhouguitao@zrxic-chip.com">zhouguitao@zrxic-chip.com</a></footer>
+</body>
+</html>

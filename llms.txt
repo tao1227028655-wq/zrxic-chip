@@ -14,6 +14,12 @@
 - [BOM RFQ and lead time guide](https://www.zrxic-chip.com/guide/bom-rfq-lead-time/): Sourcing guide
 - [Shipping to Russia & CIS](https://www.zrxic-chip.com/guide/russia-cis-shipping-customs/): Logistics guide
 - [Obsolete parts & cross reference](https://www.zrxic-chip.com/guide/obsolete-parts-cross-reference/): Engineering guide
+- [IC date code explained](https://www.zrxic-chip.com/guide/date-code-explained/): How to read manufacturing date codes, shelf life and MSL
+- [MOQ, MPQ and SPQ explained](https://www.zrxic-chip.com/guide/moq-mpq-spq-explained/): Why order quantity changes the unit price
+- [Authorized vs independent distributor](https://www.zrxic-chip.com/guide/authorized-vs-independent-distributor/): Which channel to use per line
+- [BOM cost reduction](https://www.zrxic-chip.com/guide/bom-cost-reduction/): Seven levers that do not risk quality
+
+All guides are also available in Russian under /ru/guide/ and in Chinese under /zh/guide/.
 
 ## Part pages (sample of representative parts)
 
