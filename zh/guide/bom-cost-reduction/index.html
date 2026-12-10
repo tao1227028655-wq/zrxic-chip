@@ -72,6 +72,11 @@ footer{max-width:820px;margin:0 auto;padding:0 20px 40px;font-size:13px;color:va
 .idx li{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px;background:#fbfdff}
 .idx li a{font-size:17px;font-weight:600}
 .idx li p{margin:6px 0 0;font-size:14px;color:var(--muted)}
+.video{margin:26px 0 8px}
+.video h2{margin:0 0 14px}
+.video .wrap{display:flex;justify-content:center}
+.video iframe{width:320px;max-width:100%;aspect-ratio:9/16;border:0;border-radius:14px;background:#000}
+.video .cap{font-size:14px;color:var(--muted);text-align:center;margin-top:10px}
 @media (max-width:640px){article{padding:22px 18px}h1{font-size:24px}table{font-size:13px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "如何在不牺牲质量的前提下降低 BOM 成本", "description": "降低物料清单成本的七个务实做法——从第二货源、封装归一到工厂余料和规格复核，并逐一说明各自的取舍与风险。", "image": "https://www.zrxic-chip.com/sites/zrxic/scenes/guide-main.jpg", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "inLanguage": "zh", "author": {"@type": "Organization", "name": "ZRXIC", "url": "https://www.zrxic-chip.com/"}, "publisher": {"@type": "Organization", "name": "ZRXIC", "url": "https://www.zrxic-chip.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.zrxic-chip.com/zh/guide/bom-cost-reduction/"}}</script>
@@ -95,6 +100,7 @@ footer{max-width:820px;margin:0 auto;padding:0 20px 40px;font-size:13px;color:va
 <p class="meta">更新于 2026-12-10 &middot; 8 分钟阅读</p>
 <p class="lead">BOM 降本常被当成一场议价，其实不是。大部分节省在报价之前很久就已经决定了——你用了多少种料、有几个货源、设计是否冻结。本文列出真正有效的抓手，并如实说明每个的取舍，因为让你在客户现场失效的节省，不叫节省。</p>
 <img class="hero" src="/sites/zrxic/scenes/search-bom.jpg" alt="如何在不牺牲质量的前提下降低 BOM 成本" loading="lazy">
+
 <h2>钱到底在哪里</h2>
 <p>在谈任何条件之前，先按金额而不是按行数给 BOM 排序。典型设计中，少数几颗料就占了大部分成本。</p>
 <p>常见的情况是：几颗有源器件加一两类被动件主导总额，其余各行单价便宜但处理成本高。这两组需要完全不同的策略。</p>

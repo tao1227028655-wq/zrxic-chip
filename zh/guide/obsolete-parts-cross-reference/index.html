@@ -72,6 +72,11 @@ footer{max-width:820px;margin:0 auto;padding:0 20px 40px;font-size:13px;color:va
 .idx li{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px;background:#fbfdff}
 .idx li a{font-size:17px;font-weight:600}
 .idx li p{margin:6px 0 0;font-size:14px;color:var(--muted)}
+.video{margin:26px 0 8px}
+.video h2{margin:0 0 14px}
+.video .wrap{display:flex;justify-content:center}
+.video iframe{width:320px;max-width:100%;aspect-ratio:9/16;border:0;border-radius:14px;background:#000}
+.video .cap{font-size:14px;color:var(--muted);text-align:center;margin-top:10px}
 @media (max-width:640px){article{padding:22px 18px}h1{font-size:24px}table{font-size:13px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "停产与生命周期末期元器件：如何选择并验证替代料", "description": "如何识别即将停产的型号、三类替代方式、必须对比的参数、候选来源，以及从样品到量产的替代料验证流程。", "image": "https://www.zrxic-chip.com/sites/zrxic/scenes/guide-main.jpg", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "inLanguage": "zh", "author": {"@type": "Organization", "name": "ZRXIC", "url": "https://www.zrxic-chip.com/"}, "publisher": {"@type": "Organization", "name": "ZRXIC", "url": "https://www.zrxic-chip.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.zrxic-chip.com/zh/guide/obsolete-parts-cross-reference/"}}</script>
@@ -95,6 +100,7 @@ footer{max-width:820px;margin:0 auto;padding:0 20px 40px;font-size:13px;color:va
 <p class="meta">更新于 2026-12-10 &middot; 7 分钟阅读</p>
 <p class="lead">任何长期生产的产品最终都会遇到停产或配额物料。替代决策难，往往不是因为数据手册，而是因为手册里看不到的东西。本文说明如何提前发现预警信号、如何给候选替代料分类，以及如何在进入量产前完成验证。</p>
 <img class="hero" src="/sites/zrxic/scenes/small-batch.jpg" alt="停产与生命周期末期元器件：如何选择并验证替代料" loading="lazy">
+
 <h2>如何发现型号即将停产</h2>
 <p>原厂很少毫无预警地停产。信号会出现在产品变更通知与数据手册的状态栏里，提前读懂能为你争取数月的主动权。</p>
 <table><thead><tr><th>信号</th><th>含义</th><th>该怎么做</th></tr></thead><tbody><tr><td>NRND</td><td>不建议用于新设计</td><td>新设计不要用；现有设计开始规划替代</td></tr><tr><td>PCN</td><td>产品变更通知：晶圆、封装或工艺变更</td><td>读通知，若影响应用则重新验证</td></tr><tr><td>LTB</td><td>最后一次采购：宣布最终下单窗口</td><td>立即下单或尽快确认替代料</td></tr><tr><td>EOL / 停产</td><td>不再生产</td><td>寻找余料或切换替代</td></tr><tr><td>配额</td><td>供应受限、按比例分配</td><td>锁定库存、准备第二货源</td></tr></tbody></table>

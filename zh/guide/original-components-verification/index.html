@@ -72,6 +72,11 @@ footer{max-width:820px;margin:0 auto;padding:0 20px 40px;font-size:13px;color:va
 .idx li{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px;background:#fbfdff}
 .idx li a{font-size:17px;font-weight:600}
 .idx li p{margin:6px 0 0;font-size:14px;color:var(--muted)}
+.video{margin:26px 0 8px}
+.video h2{margin:0 0 14px}
+.video .wrap{display:flex;justify-content:center}
+.video iframe{width:320px;max-width:100%;aspect-ratio:9/16;border:0;border-radius:14px;background:#000}
+.video .cap{font-size:14px;color:var(--muted);text-align:center;margin-top:10px}
 @media (max-width:640px){article{padding:22px 18px}h1{font-size:24px}table{font-size:13px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "如何验证原装正品电子元器件：实用防伪指南", "description": "如何确认 IC、MCU 与被动件为原装正品：包装与标签、日期码、丝印核对、X-ray 与开盖检测、第三方实验室以及供应商尽调清单。", "image": "https://www.zrxic-chip.com/sites/zrxic/scenes/guide-main.jpg", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "inLanguage": "zh", "author": {"@type": "Organization", "name": "ZRXIC", "url": "https://www.zrxic-chip.com/"}, "publisher": {"@type": "Organization", "name": "ZRXIC", "url": "https://www.zrxic-chip.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.zrxic-chip.com/zh/guide/original-components-verification/"}}</script>
@@ -95,6 +100,7 @@ footer{max-width:820px;margin:0 auto;padding:0 20px 40px;font-size:13px;color:va
 <p class="meta">更新于 2026-12-10 &middot; 7 分钟阅读</p>
 <p class="lead">在授权渠道之外采购元器件，最大的风险就是假货与翻新件。本指南梳理真正能查出问题的检查手段——从 30 秒的标签核对到实验室分析——并说明每类订单实际需要哪一级检测。</p>
 <img class="hero" src="/sites/zrxic/scenes/esd-selection.jpg" alt="如何验证原装正品电子元器件：实用防伪指南" loading="lazy">
+
 <h2>为什么假货是真实存在的风险</h2>
 <p>假货并不只出现在昂贵的 FPGA 上。普通运放、稳压器、逻辑 IC 甚至陶瓷电容都会被重新打标、重新植球后当作新品出售。当某个型号进入配额或停产时，问题会放大：采购方时间紧迫，原装与假货的价差也随之拉大。</p>
 <p>假货通常以三种方式失效：完全不能工作、初期可用但在现场失效、或者能工作但参数超出规格。第三种代价最高，因为它会先到达终端客户才被发现。</p>
