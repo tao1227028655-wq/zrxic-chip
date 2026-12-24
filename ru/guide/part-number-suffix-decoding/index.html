@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<!-- zrxic-ga4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-N1M9GTLXH0"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-N1M9GTLXH0');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как читать партномер микросхемы: расшифровка суффиксов | ZRXIC</title>
+<meta name="description" content="Что означают буквы в конце партномера микросхемы? Разбираем суффиксы корпуса, температурного диапазона, упаковки и бессвинцового исполнения на реальных примерах: 24LC256-I/P и 24LC256-I/SN, ATMEGA328P-AU и ATmega328P-PU. Как составить строку BOM, которую нельзя прочитать неправильно.">
+<meta name="keywords" content="суффикс партномера, как читать маркировку микросхемы, расшифровка партномера, суффикс корпуса, температурный диапазон, упаковка катушка, PBF бессвинцовый, 24LC256-I/P, ATMEGA328P-AU, ошибка в BOM">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.zrxic-chip.com/ru/guide/part-number-suffix-decoding/"/>
+<link rel="alternate" hrefLang="en" href="https://www.zrxic-chip.com/guide/part-number-suffix-decoding/"/>
+<link rel="alternate" hrefLang="ru" href="https://www.zrxic-chip.com/ru/guide/part-number-suffix-decoding/"/>
+<link rel="alternate" hrefLang="zh" href="https://www.zrxic-chip.com/zh/guide/part-number-suffix-decoding/"/>
+<link rel="alternate" hrefLang="x-default" href="https://www.zrxic-chip.com/guide/part-number-suffix-decoding/"/>
+<meta property="og:type" content="article">
+<meta property="og:title" content="Как читать маркировку микросхемы: суффиксы, корпуса и почему последние символы решают всё">
+<meta property="og:description" content="Что означают буквы в конце партномера микросхемы? Разбираем суффиксы корпуса, температурного диапазона, упаковки и бессвинцового исполнения на реальных примерах: 24LC256-I/P и 24LC256-I/SN, ATMEGA328P-AU и ATmega328P-PU. Как составить строку BOM, которую нельзя прочитать неправильно.">
+<meta property="og:url" content="https://www.zrxic-chip.com/ru/guide/part-number-suffix-decoding/">
+<meta property="og:site_name" content="ZRXIC">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:image" content="https://www.zrxic-chip.com/sites/zrxic/scenes/guide-main.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Как читать маркировку микросхемы: суффиксы, корпуса и почему последние символы решают всё">
+<meta name="twitter:description" content="Что означают буквы в конце партномера микросхемы? Разбираем суффиксы корпуса, температурного диапазона, упаковки и бессвинцового исполнения на реальных примерах: 24LC256-I/P и 24LC256-I/SN, ATMEGA328P-AU и ATmega328P-PU. Как составить строку BOM, которую нельзя прочитать неправильно.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+</head>
+<style>
+:root{--blue:#0b4da2;--blue2:#1e7be0;--ink:#0f1c2e;--muted:#5c6b7f;--line:#e3ebf6;--bg:#f6f9fe}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Microsoft YaHei",sans-serif;
+ color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+header.site{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+header.site .in{max-width:980px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.brand{font-size:20px;font-weight:800;letter-spacing:.14em;color:var(--blue);text-decoration:none}
+header.site nav{display:flex;gap:16px;align-items:center;margin-left:auto;flex-wrap:wrap}
+header.site nav a{font-size:14px;color:var(--muted)}
+header.site nav a.btn{background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;padding:8px 16px;border-radius:8px;font-weight:600}
+.langs{display:flex;gap:6px}
+.langs a{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--muted)}
+.langs a.on{background:var(--blue);border-color:var(--blue);color:#fff}
+main{max-width:820px;margin:0 auto;padding:26px 20px 60px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:18px}
+article{background:#fff;border:1px solid var(--line);border-radius:16px;padding:34px 32px;box-shadow:0 10px 30px rgba(11,77,162,.06)}
+h1{font-size:30px;line-height:1.35;margin:0 0 10px}
+.meta{font-size:13px;color:var(--muted);margin:0 0 20px}
+.lead{font-size:17px;color:#33455e;background:#f2f7ff;border-left:4px solid var(--blue);padding:14px 18px;border-radius:0 10px 10px 0;margin:0 0 24px}
+img.hero{width:100%;height:auto;border-radius:12px;margin:0 0 26px;display:block}
+h2{font-size:21px;margin:32px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+h3{font-size:17px;margin:22px 0 8px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px;padding-left:22px}
+li{margin-bottom:7px}
+table{width:100%;border-collapse:collapse;margin:0 0 20px;font-size:14px}
+th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+th{background:#f2f7ff;font-weight:600}
+.note{background:#fff8e8;border:1px solid #f2e2b8;border-radius:10px;padding:14px 18px;margin:0 0 20px;font-size:14px}
+.faq details{border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin-bottom:10px;background:#fbfdff}
+.faq summary{cursor:pointer;font-weight:600}
+.faq p{margin:10px 0 0;font-size:15px;color:#33455e}
+.related ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.related li{margin:0}
+.related li a{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:14px;background:#fbfdff}
+.mguides{list-style:none;padding:0;margin:0}
+.mguides li{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;background:#fbfdff}
+.mguides li a{font-size:16px;font-weight:600}
+.mguides li p{margin:6px 0 0;font-size:14px;color:var(--muted)}
+.cta{margin-top:34px;background:linear-gradient(135deg,#f2f7ff,#e8f1ff);border:1px solid #d5e4fb;border-radius:14px;padding:24px 26px;text-align:center}
+.cta h2{border:0;margin:0 0 8px;font-size:20px}
+.cta p{margin:0 0 16px;font-size:15px;color:#33455e}
+.cta a.btn{display:inline-block;background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;padding:12px 26px;border-radius:10px;font-weight:600;text-decoration:none}
+footer{max-width:820px;margin:0 auto;padding:0 20px 40px;font-size:13px;color:var(--muted);text-align:center}
+.idx{list-style:none;padding:0}
+.idx li{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px;background:#fbfdff}
+.idx li a{font-size:17px;font-weight:600}
+.idx li p{margin:6px 0 0;font-size:14px;color:var(--muted)}
+.video{margin:26px 0 8px}
+.video h2{margin:0 0 14px}
+.video .wrap{display:flex;justify-content:center}
+.video iframe{width:320px;max-width:100%;aspect-ratio:9/16;border:0;border-radius:14px;background:#000}
+.video .cap{font-size:14px;color:var(--muted);text-align:center;margin-top:10px}
+@media (max-width:640px){article{padding:22px 18px}h1{font-size:24px}table{font-size:13px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Как читать маркировку микросхемы: суффиксы, корпуса и почему последние символы решают всё", "description": "Что означают буквы в конце партномера микросхемы? Разбираем суффиксы корпуса, температурного диапазона, упаковки и бессвинцового исполнения на реальных примерах: 24LC256-I/P и 24LC256-I/SN, ATMEGA328P-AU и ATmega328P-PU. Как составить строку BOM, которую нельзя прочитать неправильно.", "image": "https://www.zrxic-chip.com/sites/zrxic/scenes/guide-main.jpg", "datePublished": "2026-12-24", "dateModified": "2026-12-24", "inLanguage": "ru", "author": {"@type": "Organization", "name": "ZRXIC", "url": "https://www.zrxic-chip.com/"}, "publisher": {"@type": "Organization", "name": "ZRXIC", "url": "https://www.zrxic-chip.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.zrxic-chip.com/ru/guide/part-number-suffix-decoding/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Что означает суффикс в конце партномера микросхемы?", "acceptedAnswer": {"@type": "Answer", "text": "Он кодирует решения, отдельные от функции устройства: корпус, температурный диапазон, формат упаковки, бессвинцовое исполнение и иногда ревизию кристалла. Базовый номер говорит, что деталь делает; суффикс — что вы физически получаете. Для правильного заказа нужны оба."}}, {"@type": "Question", "name": "24LC256-I/P и 24LC256-I/SN — это одна и та же деталь?", "acceptedAnswer": {"@type": "Answer", "text": "Функция та же, корпус разный. Обе — EEPROM Microchip 256 Кбит с I2C на 2,5–5,5 В, но -I/P в корпусе DIP-8, а -I/SN в SOIC-8. На одно посадочное место они не ставятся и в одном питателе не работают."}}, {"@type": "Question", "name": "Чем отличаются ATMEGA328P-AU и ATmega328P-PU?", "acceptedAnswer": {"@type": "Answer", "text": "Корпусом. Обе — 8-разрядные AVR Microchip на 20 МГц с 32 КБ flash и 2 КБ SRAM, но -AU — это TQFP-32, а -PU — DIP-28. DIP-панелька TQFP-корпус не примет."}}, {"@type": "Question", "name": "Суффикс PBF меняет характеристики детали?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. PBF обозначает бессвинцовое исполнение, а не изменение кристалла. Он важен для бессвинцового процесса сборки и для декларации о бессвинцовом исполнении, но не для электрических параметров."}}, {"@type": "Question", "name": "Можно ли не указывать суффикс катушки, если упаковка не важна?", "acceptedAnswer": {"@type": "Answer", "text": "Можно, но скажите об этом прямо. Если суффикс написан, поставщик поставит именно эту упаковку. Если он опущен и указано, что подходит любая, поставщик предложит самый экономичный пригодный формат. Чего стоит избегать — молча опустить суффикс и оставить поставщика угадывать."}}, {"@type": "Question", "name": "Почему один и тот же базовый номер встречается у двух производителей?", "acceptedAnswer": {"@type": "Answer", "text": "Потому что несколько производителей выпускают эквивалентные функции под одним базовым номером, каждый со своей системой суффиксов. LM358DR — это Texas Instruments, LM358DT — STMicroelectronics, обе в SOIC-8. Суффикс D в обоих каталогах означает не одно и то же, поэтому всегда указывайте производителя полностью."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://www.zrxic-chip.com/"}, {"@type": "ListItem", "position": 2, "name": "Справочники", "item": "https://www.zrxic-chip.com/ru/guide/"}, {"@type": "ListItem", "position": 3, "name": "Как читать маркировку микросхемы: суффиксы, корпуса и почему последние символы решают всё", "item": "https://www.zrxic-chip.com/ru/guide/part-number-suffix-decoding/"}]}</script>
+<body>
+<header class="site"><div class="in">
+<a class="brand" href="/">ZRXIC</a>
+<nav>
+<a href="/">Главная</a>
+<a href="/#catalog">Каталог компонентов</a>
+<a href="https://www.zrxic-chip.com/ru/guide/">Справочники</a>
+<a class="btn" href="mailto:zhouguitao@zrxic-chip.com?subject=RFQ">Запросить цену</a>
+</nav>
+<div class="langs"><a class="" href="https://www.zrxic-chip.com/guide/part-number-suffix-decoding/">EN</a><a class="on" href="https://www.zrxic-chip.com/ru/guide/part-number-suffix-decoding/">RU</a><a class="" href="https://www.zrxic-chip.com/zh/guide/part-number-suffix-decoding/">中文</a></div>
+</div></header>
+<main>
+<nav class="crumb"><a href="/">Главная</a> &rsaquo; <a href="https://www.zrxic-chip.com/ru/guide/">Справочники</a> &rsaquo; <span>Как читать маркировку микросхемы: суффиксы, корпуса и почему последние символы решают всё</span></nav>
+<article>
+<h1>Как читать маркировку микросхемы: суффиксы, корпуса и почему последние символы решают всё</h1>
+<p class="meta">Обновлено 2026-12-24 &middot; 9 мин чтения</p>
+<p class="lead">Два партномера, отличающиеся только последними символами, могут оказаться одним и тем же кристаллом в разных корпусах — или действительно разными деталями. Закажете не тот — плата не соберётся или деталь не выдержит рабочую температуру. В этом справочнике разобрано, что именно кодирует суффикс, на реальных примерах из каталога, и как составить строку BOM, которую поставщик не сможет прочитать неправильно.</p>
+<img class="hero" src="/sites/zrxic/scenes/esd-selection.jpg" alt="Как читать маркировку микросхемы: суффиксы, корпуса и почему последние символы решают всё" loading="lazy">
+<h2>Почему суффикс весит больше, чем кажется по длине</h2>
+<p>Партномер — это не название. Это компактная запись нескольких независимых решений: что это за устройство, в каком корпусе оно поставляется, на какой температурный диапазон рассчитано, как упаковано и иногда какая ревизия кристалла вам достанется.</p>
+<p>Базовый номер определяет функцию. Суффикс определяет всё остальное. Поэтому базовый номер цитируют все, а суффикс решает, пригодна ли поставка.</p>
+<p>Дорогие ошибки почти никогда не бывают эффектными. Это катушка SOIC, пришедшая туда, где линия настроена под DIP, или деталь коммерческого температурного диапазона в корпусе, который зимой стоит на улице.</p>
+<h2>Суффикс корпуса: тот же кристалл, другая физическая деталь</h2>
+<p>Это самая частая ловушка, потому что электрическая функция совпадает и отличается только посадочное место.</p>
+<p>В нашем каталоге есть и 24LC256-I/P, и 24LC256-I/SN. Один производитель, одна и та же EEPROM 256 Кбит с интерфейсом I2C, одно и то же напряжение питания 2,5–5,5 В. Первая — в корпусе DIP-8, вторая — SOIC-8. На плате они не взаимозаменяемы и в питателе тоже.</p>
+<p>То же самое с ATmega328P: ATMEGA328P-AU — это TQFP-32, ATmega328P-PU — DIP-28. Одно и то же 8-разрядное ядро AVR на 20 МГц, те же 32 КБ flash и 2 КБ SRAM. Прототип, собранный на DIP-панельке, TQFP-корпус не примет вообще.</p>
+<table><thead><tr><th>Партномер</th><th>Производитель</th><th>Корпус</th><th>Та же функция?</th></tr></thead><tbody><tr><td>24LC256-I/P</td><td>Microchip</td><td>DIP-8</td><td>Да — EEPROM 256 Кбит, I2C</td></tr><tr><td>24LC256-I/SN</td><td>Microchip</td><td>SOIC-8</td><td>Да — EEPROM 256 Кбит, I2C</td></tr><tr><td>ATMEGA328P-AU</td><td>Microchip</td><td>TQFP-32</td><td>Да — 8-разр. AVR, 32 КБ flash</td></tr><tr><td>ATmega328P-PU</td><td>Microchip</td><td>DIP-28</td><td>Да — 8-разр. AVR, 32 КБ flash</td></tr></tbody></table>
+<h2>Суффикс напряжения и функции: другая деталь под похожим именем</h2>
+<p>Не каждый суффикс косметический. Иногда он выбирает другую электрическую конфигурацию, и воспринимать его как деталь упаковки — ошибка проектирования, а не закупки.</p>
+<p>LM2596S-5.0 — понижающий стабилизатор с фиксированным выходом 5 В. LM2596S-ADJ — регулируемая версия того же семейства. Те же 3 А, та же частота 150 кГц, тот же корпус TO-263, но одной нужны два внешних резистора для задания выхода, а другой — нет.</p>
+<p>То же касается семейства AMS1117 в нашем каталоге: AMS1117-3.3 — фиксированный LDO 3,3 В в SOT-223, AMS1117-5.0 — фиксированный LDO 5,0 В в SOT-89-3. Здесь меняются сразу и напряжение, и корпус, поэтому ошибка замены видна при осмотре, а не при первом включении.</p>
+<ul><li>Читайте суффикс по datasheet, а не по предыдущему заказу похожей детали.</li><li>Если у детали есть фиксированная и регулируемая версии, различить их может только суффикс.</li><li>Проверяйте, меняет ли суффикс корпус — в некоторых семействах он меняет и то и другое сразу.</li></ul>
+<h2>Суффикс упаковки: та же деталь, другая поставка</h2>
+<p>Некоторые суффиксы ничего не говорят о кремнии и всё говорят о том, как детали приедут. Именно их чаще всего теряют в BOM, потому что деталь после прихода всё равно работает.</p>
+<p>AD7124-8BCPZ и AD7124-8BCPZ-RL7 — один и тот же АЦП в LFCSP-32. Суффикс -RL7 означает упаковку в катушку, а не в лоток или пенал. Если ваша линия заряжается с катушки, лоток обернётся переупаковкой — а переупаковка как раз и нарушает прослеживаемость и вскрывает влагочувствительные детали.</p>
+<p>1N4148 и 1N4148-TAP — один и тот же импульсный диод DO-35, где -TAP обозначает ленту в пачке. В самой детали не меняется ничего, меняется только обработка.</p>
+<p class="note">Суффикс упаковки — всё равно реальное требование заказа. Его потеря обычно не мешает детали работать, поэтому он живёт в BOM гораздо дольше, чем следовало бы.</p>
+<h2>Суффиксы бессвинцового исполнения и экологии</h2>
+<p>Суффиксы вроде PBF встречаются у деталей, которые изначально выпускались со свинцовым покрытием. IRF3205 и IRF3205PBF есть в нашем каталоге в корпусе TO-220; версия PBF — бессвинцовое исполнение.</p>
+<p>Это важно по двум независимым причинам. Если ваш процесс бессвинцовый, свинцовая деталь загрязнит сборку. Если ваш клиент требует декларацию о бессвинцовом исполнении, суффикс — то, что доказывает, что именно вы купили.</p>
+<p>Относитесь к суффиксу бессвинцового исполнения так же, как к дата-коду: это доказательство, и оно должно быть видно в документах, пришедших с товаром.</p>
+<h2>Название производителя — тоже часть партномера</h2>
+<p>Ловушка, которая подстерегает даже опытных закупщиков: один и тот же базовый номер может быть в каталогах двух производителей с разными системами суффиксов.</p>
+<p>LM358DR в нашем каталоге — это Texas Instruments в SOIC-8. LM358DT — STMicroelectronics, тоже SOIC-8. Суффикс D в обоих каталогах означает не одно и то же, а детали не гарантированно идентичны, хотя функция совпадает.</p>
+<p>То же с LM324DR (Texas Instruments) и LM324DT (STMicroelectronics). Строка BOM, где написано просто LM324, неоднозначна, и поставщик, предлагающий самую дешёвую трактовку, не небрежничает — он отвечает на тот вопрос, который ему задали.</p>
+<ul><li>Всегда пишите полное название производителя рядом с партномером, а не ту аббревиатуру, что хранится в вашей ERP.</li><li>Не считайте, что суффикс означает одно и то же у разных производителей.</li><li>Если строка действительно не привязана к производителю, скажите это прямо и перечислите приемлемых.</li></ul>
+<h2>Как составить строку BOM, которую нельзя прочитать неправильно</h2>
+<p>Большинство ошибок с суффиксами закладывается в момент составления BOM, а не в момент размещения заказа. Исправление дешёвое и механическое.</p>
+<p>Отправляйте полный партномер точно так, как его пишет производитель, с полным названием производителя, а корпус — отдельным столбцом. Если есть чертёж или запись утверждённого поставщика, приложите ссылку.</p>
+<p>Если суффикс вам действительно безразличен — например, суффикс упаковки у детали, которую монтируют вручную, — скажите об этом. Тогда поставщик предложит самую дешёвую пригодную упаковку, вместо того чтобы угадывать.</p>
+<p>Если вы готовы принять другой корпус или другого производителя, перечислите приемлемые варианты. Поставщик, который знает правила замены, ответит за один проход; тот, кому приходится уточнять, вернётся через день.</p>
+<ol><li>Полный партномер, символ в символ, со всеми суффиксами.</li><li>Полное название производителя.</li><li>Корпус отдельным полем, чтобы несовпадение было видно до расчёта цены.</li><li>Количество и целевая цена, если она есть.</li><li>Явные правила замены или явное указание, что замена недопустима.</li></ol>
+<h2>Что проверить при приёмке</h2>
+<p>Ошибку с суффиксом намного дешевле поймать на приёмке, чем на линии. Проверка занимает секунды и не требует оборудования.</p>
+<p>Сверьте маркировку на катушке или пенале с заказанным партномером, символ в символ, включая суффикс. Сверьте корпус с полем корпуса в вашем BOM. Сверьте название производителя на этикетке, а не только логотип.</p>
+<p>Если на этикетке суффикс отличается от заказанного — спросите, прежде чем ставить детали на склад. Как только катушка вскрыта и смешана с остатками, ответ на этот вопрос становится дорогим.</p>
+<section class="faq">
+<h2>Частые вопросы</h2>
+<details><summary>Что означает суффикс в конце партномера микросхемы?</summary><p>Он кодирует решения, отдельные от функции устройства: корпус, температурный диапазон, формат упаковки, бессвинцовое исполнение и иногда ревизию кристалла. Базовый номер говорит, что деталь делает; суффикс — что вы физически получаете. Для правильного заказа нужны оба.</p></details>
+<details><summary>24LC256-I/P и 24LC256-I/SN — это одна и та же деталь?</summary><p>Функция та же, корпус разный. Обе — EEPROM Microchip 256 Кбит с I2C на 2,5–5,5 В, но -I/P в корпусе DIP-8, а -I/SN в SOIC-8. На одно посадочное место они не ставятся и в одном питателе не работают.</p></details>
+<details><summary>Чем отличаются ATMEGA328P-AU и ATmega328P-PU?</summary><p>Корпусом. Обе — 8-разрядные AVR Microchip на 20 МГц с 32 КБ flash и 2 КБ SRAM, но -AU — это TQFP-32, а -PU — DIP-28. DIP-панелька TQFP-корпус не примет.</p></details>
+<details><summary>Суффикс PBF меняет характеристики детали?</summary><p>Нет. PBF обозначает бессвинцовое исполнение, а не изменение кристалла. Он важен для бессвинцового процесса сборки и для декларации о бессвинцовом исполнении, но не для электрических параметров.</p></details>
+<details><summary>Можно ли не указывать суффикс катушки, если упаковка не важна?</summary><p>Можно, но скажите об этом прямо. Если суффикс написан, поставщик поставит именно эту упаковку. Если он опущен и указано, что подходит любая, поставщик предложит самый экономичный пригодный формат. Чего стоит избегать — молча опустить суффикс и оставить поставщика угадывать.</p></details>
+<details><summary>Почему один и тот же базовый номер встречается у двух производителей?</summary><p>Потому что несколько производителей выпускают эквивалентные функции под одним базовым номером, каждый со своей системой суффиксов. LM358DR — это Texas Instruments, LM358DT — STMicroelectronics, обе в SOIC-8. Суффикс D в обоих каталогах означает не одно и то же, поэтому всегда указывайте производителя полностью.</p></details>
+</section>
+<section class="related">
+<h2>Связанные компоненты</h2>
+<ul><li><a href="/product/24lc256-i-p/">24LC256-I/P - EEPROM</a></li><li><a href="/product/24lc256-i-sn/">24LC256-I/SN - EEPROM</a></li><li><a href="/product/atmega328p-au/">ATMEGA328P-AU - MCU</a></li><li><a href="/product/atmega328p-pu/">ATmega328P-PU - MCU</a></li><li><a href="/product/lm2596s-5-0/">LM2596S-5.0 - стабилизатор</a></li><li><a href="/product/irf3205pbf/">IRF3205PBF - MOSFET</a></li></ul>
+<h2>Категории</h2>
+<ul><li><a href="/category/mcu/">MCU</a></li><li><a href="/category/memory/">Память</a></li><li><a href="/category/regulator/">Стабилизаторы</a></li><li><a href="/category/mosfet/">MOSFET</a></li><li><a href="/category/adc/">АЦП</a></li><li><a href="/category/diode/">Диоды</a></li></ul>
+</section>
+<section class="related"><h2>Ещё справочники по закупкам</h2><ul class="mguides"><li><a href="/ru/guide/bom-rfq-lead-time/">Запрос цены по BOM и сроки поставки: как получить точное КП за 24 часа</a><p>Как выглядит полная строка BOM, как отметить допустимые аналоги, разница между наличием и сроком поставки, что должно быть в коммерческом предложении, условия поставки и оплаты.</p></li><li><a href="/ru/guide/moq-mpq-spq-explained/">MOQ, MPQ и SPQ: почему количество заказа меняет цену</a><p>Что означает SPQ в производстве? Разбираем MOQ, MPQ и SPQ на примере: почему заказ на 100 штук дороже в пересчете на штуку, как кратность упаковки задает цену и как оформить BOM-запрос, чтобы быстро получить КП.</p></li><li><a href="/ru/guide/original-components-verification/">Как проверить оригинальность электронных компонентов: практическое руководство</a><p>Как убедиться, что микросхемы, микроконтроллеры и пассивные компоненты оригинальные: упаковка и маркировка, date code, рентген и декапсуляция, независимые лаборатории и проверка поставщика.</p></li></ul></section><section class="cta">
+<h2>Нужна цена?</h2>
+<p>Пришлите BOM или список позиций. Ответим с ценой и сроком в течение 24 часов, доставка в Россию, Казахстан и СНГ за 7-14 дней.</p>
+<a class="btn" href="mailto:zhouguitao@zrxic-chip.com?subject=RFQ%20-%20part-number-suffix-decoding">Отправить BOM на почту</a>
+</section>
+<p style="margin-top:22px;font-size:14px"><a href="https://www.zrxic-chip.com/ru/guide/">&larr; Все справочники</a></p>
+</article>
+</main>
+<footer>ZRXIC - независимый дистрибьютор оригинальных электронных компонентов. Поставки из Шэньчжэня и Гонконга.<br><a href="/">Главная</a> &middot; <a href="/#catalog">Каталог компонентов</a> &middot; <a href="mailto:zhouguitao@zrxic-chip.com">zhouguitao@zrxic-chip.com</a></footer>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<!-- zrxic-ga4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-N1M9GTLXH0"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-N1M9GTLXH0');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>芯片型号后缀怎么看？含义与实例解析 | ZRXIC</title>
+<meta name="description" content="芯片型号结尾的字母代表什么？本文用真实型号讲清封装后缀、温度档、编带后缀与无铅后缀：24LC256-I/P 与 24LC256-I/SN、ATMEGA328P-AU 与 ATmega328P-PU 的区别，以及怎样写出一条不会被读错的 BOM 行。">
+<meta name="keywords" content="芯片型号后缀, 型号后缀含义, 封装后缀, 温度档后缀, 编带后缀, PBF 无铅, 24LC256-I/P, ATMEGA328P-AU, BOM 型号错误">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.zrxic-chip.com/zh/guide/part-number-suffix-decoding/"/>
+<link rel="alternate" hrefLang="en" href="https://www.zrxic-chip.com/guide/part-number-suffix-decoding/"/>
+<link rel="alternate" hrefLang="ru" href="https://www.zrxic-chip.com/ru/guide/part-number-suffix-decoding/"/>
+<link rel="alternate" hrefLang="zh" href="https://www.zrxic-chip.com/zh/guide/part-number-suffix-decoding/"/>
+<link rel="alternate" hrefLang="x-default" href="https://www.zrxic-chip.com/guide/part-number-suffix-decoding/"/>
+<meta property="og:type" content="article">
+<meta property="og:title" content="如何读懂芯片型号：后缀、封装，以及为什么最后几个字符决定你的订单">
+<meta property="og:description" content="芯片型号结尾的字母代表什么？本文用真实型号讲清封装后缀、温度档、编带后缀与无铅后缀：24LC256-I/P 与 24LC256-I/SN、ATMEGA328P-AU 与 ATmega328P-PU 的区别，以及怎样写出一条不会被读错的 BOM 行。">
+<meta property="og:url" content="https://www.zrxic-chip.com/zh/guide/part-number-suffix-decoding/">
+<meta property="og:site_name" content="ZRXIC">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://www.zrxic-chip.com/sites/zrxic/scenes/guide-main.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="如何读懂芯片型号：后缀、封装，以及为什么最后几个字符决定你的订单">
+<meta name="twitter:description" content="芯片型号结尾的字母代表什么？本文用真实型号讲清封装后缀、温度档、编带后缀与无铅后缀：24LC256-I/P 与 24LC256-I/SN、ATMEGA328P-AU 与 ATmega328P-PU 的区别，以及怎样写出一条不会被读错的 BOM 行。">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+</head>
+<style>
+:root{--blue:#0b4da2;--blue2:#1e7be0;--ink:#0f1c2e;--muted:#5c6b7f;--line:#e3ebf6;--bg:#f6f9fe}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Microsoft YaHei",sans-serif;
+ color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+header.site{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+header.site .in{max-width:980px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.brand{font-size:20px;font-weight:800;letter-spacing:.14em;color:var(--blue);text-decoration:none}
+header.site nav{display:flex;gap:16px;align-items:center;margin-left:auto;flex-wrap:wrap}
+header.site nav a{font-size:14px;color:var(--muted)}
+header.site nav a.btn{background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;padding:8px 16px;border-radius:8px;font-weight:600}
+.langs{display:flex;gap:6px}
+.langs a{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--muted)}
+.langs a.on{background:var(--blue);border-color:var(--blue);color:#fff}
+main{max-width:820px;margin:0 auto;padding:26px 20px 60px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:18px}
+article{background:#fff;border:1px solid var(--line);border-radius:16px;padding:34px 32px;box-shadow:0 10px 30px rgba(11,77,162,.06)}
+h1{font-size:30px;line-height:1.35;margin:0 0 10px}
+.meta{font-size:13px;color:var(--muted);margin:0 0 20px}
+.lead{font-size:17px;color:#33455e;background:#f2f7ff;border-left:4px solid var(--blue);padding:14px 18px;border-radius:0 10px 10px 0;margin:0 0 24px}
+img.hero{width:100%;height:auto;border-radius:12px;margin:0 0 26px;display:block}
+h2{font-size:21px;margin:32px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+h3{font-size:17px;margin:22px 0 8px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px;padding-left:22px}
+li{margin-bottom:7px}
+table{width:100%;border-collapse:collapse;margin:0 0 20px;font-size:14px}
+th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+th{background:#f2f7ff;font-weight:600}
+.note{background:#fff8e8;border:1px solid #f2e2b8;border-radius:10px;padding:14px 18px;margin:0 0 20px;font-size:14px}
+.faq details{border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin-bottom:10px;background:#fbfdff}
+.faq summary{cursor:pointer;font-weight:600}
+.faq p{margin:10px 0 0;font-size:15px;color:#33455e}
+.related ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.related li{margin:0}
+.related li a{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:14px;background:#fbfdff}
+.mguides{list-style:none;padding:0;margin:0}
+.mguides li{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;background:#fbfdff}
+.mguides li a{font-size:16px;font-weight:600}
+.mguides li p{margin:6px 0 0;font-size:14px;color:var(--muted)}
+.cta{margin-top:34px;background:linear-gradient(135deg,#f2f7ff,#e8f1ff);border:1px solid #d5e4fb;border-radius:14px;padding:24px 26px;text-align:center}
+.cta h2{border:0;margin:0 0 8px;font-size:20px}
+.cta p{margin:0 0 16px;font-size:15px;color:#33455e}
+.cta a.btn{display:inline-block;background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;padding:12px 26px;border-radius:10px;font-weight:600;text-decoration:none}
+footer{max-width:820px;margin:0 auto;padding:0 20px 40px;font-size:13px;color:var(--muted);text-align:center}
+.idx{list-style:none;padding:0}
+.idx li{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px;background:#fbfdff}
+.idx li a{font-size:17px;font-weight:600}
+.idx li p{margin:6px 0 0;font-size:14px;color:var(--muted)}
+.video{margin:26px 0 8px}
+.video h2{margin:0 0 14px}
+.video .wrap{display:flex;justify-content:center}
+.video iframe{width:320px;max-width:100%;aspect-ratio:9/16;border:0;border-radius:14px;background:#000}
+.video .cap{font-size:14px;color:var(--muted);text-align:center;margin-top:10px}
+@media (max-width:640px){article{padding:22px 18px}h1{font-size:24px}table{font-size:13px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "如何读懂芯片型号：后缀、封装，以及为什么最后几个字符决定你的订单", "description": "芯片型号结尾的字母代表什么？本文用真实型号讲清封装后缀、温度档、编带后缀与无铅后缀：24LC256-I/P 与 24LC256-I/SN、ATMEGA328P-AU 与 ATmega328P-PU 的区别，以及怎样写出一条不会被读错的 BOM 行。", "image": "https://www.zrxic-chip.com/sites/zrxic/scenes/guide-main.jpg", "datePublished": "2026-12-24", "dateModified": "2026-12-24", "inLanguage": "zh", "author": {"@type": "Organization", "name": "ZRXIC", "url": "https://www.zrxic-chip.com/"}, "publisher": {"@type": "Organization", "name": "ZRXIC", "url": "https://www.zrxic-chip.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.zrxic-chip.com/zh/guide/part-number-suffix-decoding/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "芯片型号结尾的后缀代表什么？", "acceptedAnswer": {"@type": "Answer", "text": "它编码的是与器件功能无关的若干选择：封装、温度档、包装形式、无铅镀层，有时还有晶圆版本。基础型号说明这颗料做什么，后缀说明你实际拿到什么。正确下单两者都需要。"}}, {"@type": "Question", "name": "24LC256-I/P 和 24LC256-I/SN 是同一颗料吗？", "acceptedAnswer": {"@type": "Answer", "text": "功能相同，封装不同。两者都是 Microchip 的 256Kbit I2C EEPROM，2.5–5.5V，但 -I/P 是 DIP-8，-I/SN 是 SOIC-8。同一焊盘装不下，同一供料器也不能共用。"}}, {"@type": "Question", "name": "ATMEGA328P-AU 和 ATmega328P-PU 有什么区别？", "acceptedAnswer": {"@type": "Answer", "text": "区别在封装。两者都是 Microchip 的 8 位 AVR，20MHz、32KB flash、2KB SRAM，但 -AU 是 TQFP-32，-PU 是 DIP-28。DIP 插座装不进 TQFP 的料。"}}, {"@type": "Question", "name": "PBF 后缀会改变器件性能吗？", "acceptedAnswer": {"@type": "Answer", "text": "不会。PBF 表示无铅镀层，不是晶圆变化。它对无铅装配工艺和无铅声明有意义，对电气参数没有影响。"}}, {"@type": "Question", "name": "如果不在乎包装，可以不写编带后缀吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以，但要明确写出来。写了后缀，供应商就按那个包装供货；不写并声明任何包装都可接受，供应商就能报最经济的可用形式。要避免的是默默省掉后缀、让供应商去猜。"}}, {"@type": "Question", "name": "为什么同一个基础型号会出现在两家原厂名下？", "acceptedAnswer": {"@type": "Answer", "text": "因为多家原厂用同一个基础型号做等效功能，各自的后缀体系不同。LM358DR 是 Texas Instruments，LM358DT 是 STMicroelectronics，都是 SOIC-8。D 后缀在两家目录里含义不同，所以务必写全原厂名称。"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://www.zrxic-chip.com/"}, {"@type": "ListItem", "position": 2, "name": "行业指南", "item": "https://www.zrxic-chip.com/zh/guide/"}, {"@type": "ListItem", "position": 3, "name": "如何读懂芯片型号：后缀、封装，以及为什么最后几个字符决定你的订单", "item": "https://www.zrxic-chip.com/zh/guide/part-number-suffix-decoding/"}]}</script>
+<body>
+<header class="site"><div class="in">
+<a class="brand" href="/">ZRXIC</a>
+<nav>
+<a href="/">首页</a>
+<a href="/#catalog">产品目录</a>
+<a href="https://www.zrxic-chip.com/zh/guide/">行业指南</a>
+<a class="btn" href="mailto:zhouguitao@zrxic-chip.com?subject=RFQ">索取报价</a>
+</nav>
+<div class="langs"><a class="" href="https://www.zrxic-chip.com/guide/part-number-suffix-decoding/">EN</a><a class="" href="https://www.zrxic-chip.com/ru/guide/part-number-suffix-decoding/">RU</a><a class="on" href="https://www.zrxic-chip.com/zh/guide/part-number-suffix-decoding/">中文</a></div>
+</div></header>
+<main>
+<nav class="crumb"><a href="/">首页</a> &rsaquo; <a href="https://www.zrxic-chip.com/zh/guide/">行业指南</a> &rsaquo; <span>如何读懂芯片型号：后缀、封装，以及为什么最后几个字符决定你的订单</span></nav>
+<article>
+<h1>如何读懂芯片型号：后缀、封装，以及为什么最后几个字符决定你的订单</h1>
+<p class="meta">更新于 2026-12-24 &middot; 9 分钟阅读</p>
+<p class="lead">两个只差最后几个字符的型号，可能是同一颗晶圆的不同封装，也可能是完全不同的料。订错了，板子贴不上，或者器件撑不过它的工作温度。本文用目录里的真实型号讲清后缀到底编码了什么，以及怎样写出一条供应商不会读错的 BOM 行。</p>
+<img class="hero" src="/sites/zrxic/scenes/esd-selection.jpg" alt="如何读懂芯片型号：后缀、封装，以及为什么最后几个字符决定你的订单" loading="lazy">
+<h2>后缀比它的长度看起来重要得多</h2>
+<p>型号不是名字，而是若干独立选择的紧凑编码：这是什么器件、什么封装、qualify 到哪个温度范围、怎么包装，有时还包括你拿到的是哪一版晶圆。</p>
+<p>基础型号决定功能，后缀决定其余一切。所以基础型号人人都会引用，而后缀才决定这批货能不能用。</p>
+<p>代价高的失误几乎都不戏剧化。它们是一卷 SOIC 料送到按 DIP 调好的产线，或者是商业温度档的料装进冬天放在室外的壳体。</p>
+<h2>封装后缀：同一颗晶圆，不同的物理料</h2>
+<p>这是最常见的后缀陷阱，因为电气功能完全相同，只有焊盘不同。</p>
+<p>我们目录里同时有 24LC256-I/P 和 24LC256-I/SN。同一家原厂、同样 256Kbit I2C EEPROM、同样 2.5–5.5V 供电范围。前者是 DIP-8，后者是 SOIC-8。板上不能互换，供料器里也不能互换。</p>
+<p>ATmega328P 是同样的情况：ATMEGA328P-AU 是 TQFP-32，ATmega328P-PU 是 DIP-28。同样的 8 位 AVR 内核 20MHz、同样的 32KB flash、2KB SRAM。用 DIP 插座做的样板根本装不进 TQFP 的料。</p>
+<table><thead><tr><th>型号</th><th>原厂</th><th>封装</th><th>功能相同？</th></tr></thead><tbody><tr><td>24LC256-I/P</td><td>Microchip</td><td>DIP-8</td><td>是 — 256Kbit I2C EEPROM</td></tr><tr><td>24LC256-I/SN</td><td>Microchip</td><td>SOIC-8</td><td>是 — 256Kbit I2C EEPROM</td></tr><tr><td>ATMEGA328P-AU</td><td>Microchip</td><td>TQFP-32</td><td>是 — 8 位 AVR，32KB flash</td></tr><tr><td>ATmega328P-PU</td><td>Microchip</td><td>DIP-28</td><td>是 — 8 位 AVR，32KB flash</td></tr></tbody></table>
+<h2>电压与功能后缀：相似名字下的另一颗料</h2>
+<p>不是每个后缀都只是外观。有时它选择的是真正不同的电气配置，把它当成包装细节是设计错误，而不是采购错误。</p>
+<p>LM2596S-5.0 是固定 5V 降压稳压器，LM2596S-ADJ 是同一系列的可调版本。同样 3A、同样 150kHz 开关频率、同样 TO-263 封装——但一颗需要两颗外部电阻设定输出，另一颗不需要。</p>
+<p>目录里的 AMS1117 系列同理：AMS1117-3.3 是 SOT-223 的固定 3.3V LDO，AMS1117-5.0 是 SOT-89-3 的固定 5.0V LDO。这里电压和封装同时变了，所以替换错误在外观检查时就能发现，而不是等到首次上电。</p>
+<ul><li>对照规格书读后缀，不要对照上一单相似料的记录。</li><li>当一颗料同时有固定版和可调版时，只有后缀能区分它们。</li><li>确认后缀是否也改了封装——有些系列里两者一起变。</li></ul>
+<h2>包装后缀：同样的料，不同的交付</h2>
+<p>有些后缀完全不谈晶圆，只谈料怎么到你手上。它们也是 BOM 里最常被丢掉的，因为料到了照样能用。</p>
+<p>AD7124-8BCPZ 和 AD7124-8BCPZ-RL7 是同一颗 LFCSP-32 ADC。-RL7 后缀表示编带包装，而不是托盘或管装。如果你的产线从卷盘供料，托盘版本就意味着要重新包装——而重新包装恰恰是破坏可追溯性、让湿敏器件暴露的那一步。</p>
+<p>1N4148 和 1N4148-TAP 是同一颗 DO-35 开关二极管，-TAP 表示盒装编带格式。料本身没有任何变化，变的只是 handling。</p>
+<p class="note">包装后缀仍然是真实的订购要求。丢掉它通常不会让料失效，所以它能在 BOM 里活很久，远超它该待的时间。</p>
+<h2>无铅与环保后缀</h2>
+<p>PBF 这类后缀出现在原本提供含铅镀层的料上。IRF3205 和 IRF3205PBF 在我们目录里都是 TO-220，PBF 版本是无铅镀层。</p>
+<p>这有两个彼此独立的重要性。如果你的工艺是无铅的，含铅料会污染装配。如果你的客户要求无铅声明，后缀就是证明你到底买了哪种镀层的依据。</p>
+<p>对待无铅后缀要像对待日期码一样：它是证据，应当在随货文件中看得到。</p>
+<h2>原厂名称也是型号的一部分</h2>
+<p>一个连老采购都会踩的坑：同一个基础型号可能出现在两家原厂的目录里，而两家的后缀体系完全不同。</p>
+<p>目录里的 LM358DR 是 Texas Instruments 的 SOIC-8，LM358DT 是 STMicroelectronics 的 SOIC-8。D 后缀在两家目录里含义并不相同，即使功能一致，这两颗料也不保证完全等同。</p>
+<p>LM324DR（Texas Instruments）和 LM324DT（STMicroelectronics）同理。只写 LM324 的 BOM 行是有歧义的，而报出最便宜解释的供应商并非粗心——他回答的就是你问的那个问题。</p>
+<ul><li>型号旁边永远写全原厂名称，不要只写 ERP 里存的那个缩写。</li><li>不要假定同一个后缀在不同原厂那里含义相同。</li><li>如果某一行确实不限原厂，就明确写出来，并列出可接受的范围。</li></ul>
+<h2>怎样写出一条不会被读错的 BOM 行</h2>
+<p>大多数后缀错误是在写 BOM 的那一刻埋下的，不是在下单那一刻。修法便宜而且机械。</p>
+<p>按原厂写法发送完整型号、完整原厂名称，封装单独一列。如果有图纸或合格供应商条目，把编号一并附上。</p>
+<p>如果某个后缀对你确实无所谓——比如手工贴装的料，包装后缀无关紧要——就写明。这样供应商可以报最便宜的可用包装，而不是猜你需要哪种。</p>
+<p>如果你能接受换封装或换原厂，把可接受范围列出来。知道替换规则的供应商一次就能答复；需要反问的供应商要晚一天。</p>
+<ol><li>完整型号，逐字符，包含每一个后缀。</li><li>原厂全称。</li><li>封装单独成字段，让不匹配在报价前就暴露。</li><li>数量，以及目标价（如果有）。</li><li>明确的替换规则，或明确声明不接受替换。</li></ol>
+<h2>到货时该查什么</h2>
+<p>后缀错误在收货环节发现，比在产线上发现便宜得多。这项检查只要几秒，不需要设备。</p>
+<p>把卷盘或管装上的丝印与所订型号逐字符比对，包括后缀。核对封装与 BOM 里的封装字段。核对标签上的原厂名称，而不只是 logo。</p>
+<p>如果标签上的后缀与所订不同，先问清楚再入库。一旦卷盘被拆开混入料箱，这个问题就变得昂贵了。</p>
+<section class="faq">
+<h2>常见问题</h2>
+<details><summary>芯片型号结尾的后缀代表什么？</summary><p>它编码的是与器件功能无关的若干选择：封装、温度档、包装形式、无铅镀层，有时还有晶圆版本。基础型号说明这颗料做什么，后缀说明你实际拿到什么。正确下单两者都需要。</p></details>
+<details><summary>24LC256-I/P 和 24LC256-I/SN 是同一颗料吗？</summary><p>功能相同，封装不同。两者都是 Microchip 的 256Kbit I2C EEPROM，2.5–5.5V，但 -I/P 是 DIP-8，-I/SN 是 SOIC-8。同一焊盘装不下，同一供料器也不能共用。</p></details>
+<details><summary>ATMEGA328P-AU 和 ATmega328P-PU 有什么区别？</summary><p>区别在封装。两者都是 Microchip 的 8 位 AVR，20MHz、32KB flash、2KB SRAM，但 -AU 是 TQFP-32，-PU 是 DIP-28。DIP 插座装不进 TQFP 的料。</p></details>
+<details><summary>PBF 后缀会改变器件性能吗？</summary><p>不会。PBF 表示无铅镀层，不是晶圆变化。它对无铅装配工艺和无铅声明有意义，对电气参数没有影响。</p></details>
+<details><summary>如果不在乎包装，可以不写编带后缀吗？</summary><p>可以，但要明确写出来。写了后缀，供应商就按那个包装供货；不写并声明任何包装都可接受，供应商就能报最经济的可用形式。要避免的是默默省掉后缀、让供应商去猜。</p></details>
+<details><summary>为什么同一个基础型号会出现在两家原厂名下？</summary><p>因为多家原厂用同一个基础型号做等效功能，各自的后缀体系不同。LM358DR 是 Texas Instruments，LM358DT 是 STMicroelectronics，都是 SOIC-8。D 后缀在两家目录里含义不同，所以务必写全原厂名称。</p></details>
+</section>
+<section class="related">
+<h2>相关型号</h2>
+<ul><li><a href="/product/24lc256-i-p/">24LC256-I/P - 存储器</a></li><li><a href="/product/24lc256-i-sn/">24LC256-I/SN - 存储器</a></li><li><a href="/product/atmega328p-au/">ATMEGA328P-AU - 微控制器</a></li><li><a href="/product/atmega328p-pu/">ATmega328P-PU - 微控制器</a></li><li><a href="/product/lm2596s-5-0/">LM2596S-5.0 - 稳压器</a></li><li><a href="/product/irf3205pbf/">IRF3205PBF - MOSFET</a></li></ul>
+<h2>按分类浏览</h2>
+<ul><li><a href="/category/mcu/">微控制器</a></li><li><a href="/category/memory/">存储器</a></li><li><a href="/category/regulator/">稳压器</a></li><li><a href="/category/mosfet/">MOSFET</a></li><li><a href="/category/adc/">ADC</a></li><li><a href="/category/diode/">二极管</a></li></ul>
+</section>
+<section class="related"><h2>更多采购指南</h2><ul class="mguides"><li><a href="/zh/guide/bom-rfq-lead-time/">BOM 询价与交期：如何在 24 小时内拿到准确报价</a><p>完整 BOM 行的字段、可接受替代料如何标注、现货与交期的区别、报价单必须包含的内容，以及元器件采购的贸易条款与付款方式。</p></li><li><a href="/zh/guide/moq-mpq-spq-explained/">MOQ、MPQ、SPQ 是什么：为什么订购数量会改变单价</a><p>SPQ 在制造业中是什么意思？用实例讲清 MOQ、MPQ、SPQ 三者区别：为什么 100 片小批量单价更高，包装量如何决定价格阶梯，以及怎样写 BOM 询价单才能快速拿到准确报价。</p></li><li><a href="/zh/guide/original-components-verification/">如何验证原装正品电子元器件：实用防伪指南</a><p>如何确认 IC、MCU 与被动件为原装正品：包装与标签、日期码、丝印核对、X-ray 与开盖检测、第三方实验室以及供应商尽调清单。</p></li></ul></section><section class="cta">
+<h2>需要报价？</h2>
+<p>发送 BOM 或型号清单，我们 24 小时内回复价格与交期，俄罗斯、哈萨克斯坦及独联体 7-14 天交付。</p>
+<a class="btn" href="mailto:zhouguitao@zrxic-chip.com?subject=RFQ%20-%20part-number-suffix-decoding">邮件发送 BOM</a>
+</section>
+<p style="margin-top:22px;font-size:14px"><a href="https://www.zrxic-chip.com/zh/guide/">&larr; 全部指南</a></p>
+</article>
+</main>
+<footer>ZRXIC — 独立原装元器件分销商，深圳与香港采购。<br><a href="/">首页</a> &middot; <a href="/#catalog">产品目录</a> &middot; <a href="mailto:zhouguitao@zrxic-chip.com">zhouguitao@zrxic-chip.com</a></footer>
+</body>
+</html>

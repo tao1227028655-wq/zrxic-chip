@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- zrxic-ga4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-N1M9GTLXH0"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-N1M9GTLXH0');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Read an IC Part Number: Suffix Meanings and Examples | ZRXIC</title>
+<meta name="description" content="What do the letters at the end of an IC part number mean? Learn how package, temperature, tape-and-reel and RoHS suffixes work, with real examples like 24LC256-I/P vs 24LC256-I/SN and ATMEGA328P-AU vs ATmega328P-PU, and how to write a BOM line that cannot be misread.">
+<meta name="keywords" content="IC part number suffix, how to read part number, package suffix, temperature grade suffix, tape and reel suffix, PBF meaning, 24LC256-I/P vs I/SN, ATMEGA328P-AU vs PU, BOM part number mistake">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.zrxic-chip.com/guide/part-number-suffix-decoding/"/>
+<link rel="alternate" hrefLang="en" href="https://www.zrxic-chip.com/guide/part-number-suffix-decoding/"/>
+<link rel="alternate" hrefLang="ru" href="https://www.zrxic-chip.com/ru/guide/part-number-suffix-decoding/"/>
+<link rel="alternate" hrefLang="zh" href="https://www.zrxic-chip.com/zh/guide/part-number-suffix-decoding/"/>
+<link rel="alternate" hrefLang="x-default" href="https://www.zrxic-chip.com/guide/part-number-suffix-decoding/"/>
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Read an IC Part Number: Suffixes, Packages and Why the Last Characters Decide Your Order">
+<meta property="og:description" content="What do the letters at the end of an IC part number mean? Learn how package, temperature, tape-and-reel and RoHS suffixes work, with real examples like 24LC256-I/P vs 24LC256-I/SN and ATMEGA328P-AU vs ATmega328P-PU, and how to write a BOM line that cannot be misread.">
+<meta property="og:url" content="https://www.zrxic-chip.com/guide/part-number-suffix-decoding/">
+<meta property="og:site_name" content="ZRXIC">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://www.zrxic-chip.com/sites/zrxic/scenes/guide-main.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Read an IC Part Number: Suffixes, Packages and Why the Last Characters Decide Your Order">
+<meta name="twitter:description" content="What do the letters at the end of an IC part number mean? Learn how package, temperature, tape-and-reel and RoHS suffixes work, with real examples like 24LC256-I/P vs 24LC256-I/SN and ATMEGA328P-AU vs ATmega328P-PU, and how to write a BOM line that cannot be misread.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+</head>
+<style>
+:root{--blue:#0b4da2;--blue2:#1e7be0;--ink:#0f1c2e;--muted:#5c6b7f;--line:#e3ebf6;--bg:#f6f9fe}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Microsoft YaHei",sans-serif;
+ color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+header.site{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+header.site .in{max-width:980px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.brand{font-size:20px;font-weight:800;letter-spacing:.14em;color:var(--blue);text-decoration:none}
+header.site nav{display:flex;gap:16px;align-items:center;margin-left:auto;flex-wrap:wrap}
+header.site nav a{font-size:14px;color:var(--muted)}
+header.site nav a.btn{background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;padding:8px 16px;border-radius:8px;font-weight:600}
+.langs{display:flex;gap:6px}
+.langs a{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--muted)}
+.langs a.on{background:var(--blue);border-color:var(--blue);color:#fff}
+main{max-width:820px;margin:0 auto;padding:26px 20px 60px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:18px}
+article{background:#fff;border:1px solid var(--line);border-radius:16px;padding:34px 32px;box-shadow:0 10px 30px rgba(11,77,162,.06)}
+h1{font-size:30px;line-height:1.35;margin:0 0 10px}
+.meta{font-size:13px;color:var(--muted);margin:0 0 20px}
+.lead{font-size:17px;color:#33455e;background:#f2f7ff;border-left:4px solid var(--blue);padding:14px 18px;border-radius:0 10px 10px 0;margin:0 0 24px}
+img.hero{width:100%;height:auto;border-radius:12px;margin:0 0 26px;display:block}
+h2{font-size:21px;margin:32px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+h3{font-size:17px;margin:22px 0 8px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px;padding-left:22px}
+li{margin-bottom:7px}
+table{width:100%;border-collapse:collapse;margin:0 0 20px;font-size:14px}
+th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+th{background:#f2f7ff;font-weight:600}
+.note{background:#fff8e8;border:1px solid #f2e2b8;border-radius:10px;padding:14px 18px;margin:0 0 20px;font-size:14px}
+.faq details{border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin-bottom:10px;background:#fbfdff}
+.faq summary{cursor:pointer;font-weight:600}
+.faq p{margin:10px 0 0;font-size:15px;color:#33455e}
+.related ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.related li{margin:0}
+.related li a{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:14px;background:#fbfdff}
+.mguides{list-style:none;padding:0;margin:0}
+.mguides li{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;background:#fbfdff}
+.mguides li a{font-size:16px;font-weight:600}
+.mguides li p{margin:6px 0 0;font-size:14px;color:var(--muted)}
+.cta{margin-top:34px;background:linear-gradient(135deg,#f2f7ff,#e8f1ff);border:1px solid #d5e4fb;border-radius:14px;padding:24px 26px;text-align:center}
+.cta h2{border:0;margin:0 0 8px;font-size:20px}
+.cta p{margin:0 0 16px;font-size:15px;color:#33455e}
+.cta a.btn{display:inline-block;background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;padding:12px 26px;border-radius:10px;font-weight:600;text-decoration:none}
+footer{max-width:820px;margin:0 auto;padding:0 20px 40px;font-size:13px;color:var(--muted);text-align:center}
+.idx{list-style:none;padding:0}
+.idx li{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px;background:#fbfdff}
+.idx li a{font-size:17px;font-weight:600}
+.idx li p{margin:6px 0 0;font-size:14px;color:var(--muted)}
+.video{margin:26px 0 8px}
+.video h2{margin:0 0 14px}
+.video .wrap{display:flex;justify-content:center}
+.video iframe{width:320px;max-width:100%;aspect-ratio:9/16;border:0;border-radius:14px;background:#000}
+.video .cap{font-size:14px;color:var(--muted);text-align:center;margin-top:10px}
+@media (max-width:640px){article{padding:22px 18px}h1{font-size:24px}table{font-size:13px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to Read an IC Part Number: Suffixes, Packages and Why the Last Characters Decide Your Order", "description": "What do the letters at the end of an IC part number mean? Learn how package, temperature, tape-and-reel and RoHS suffixes work, with real examples like 24LC256-I/P vs 24LC256-I/SN and ATMEGA328P-AU vs ATmega328P-PU, and how to write a BOM line that cannot be misread.", "image": "https://www.zrxic-chip.com/sites/zrxic/scenes/guide-main.jpg", "datePublished": "2026-12-24", "dateModified": "2026-12-24", "inLanguage": "en", "author": {"@type": "Organization", "name": "ZRXIC", "url": "https://www.zrxic-chip.com/"}, "publisher": {"@type": "Organization", "name": "ZRXIC", "url": "https://www.zrxic-chip.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.zrxic-chip.com/guide/part-number-suffix-decoding/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does the suffix at the end of an IC part number mean?", "acceptedAnswer": {"@type": "Answer", "text": "It encodes choices that are separate from the device function: package, temperature grade, packing format, lead-free finish and sometimes die revision. The base number tells you what the part does; the suffix tells you what you physically receive. Both are required to order correctly."}}, {"@type": "Question", "name": "Are 24LC256-I/P and 24LC256-I/SN the same part?", "acceptedAnswer": {"@type": "Answer", "text": "Same function, different package. Both are Microchip 256Kbit I2C EEPROMs rated 2.5-5.5V, but -I/P is DIP-8 and -I/SN is SOIC-8. They cannot be used on the same footprint and cannot run in the same feeder."}}, {"@type": "Question", "name": "What is the difference between ATMEGA328P-AU and ATmega328P-PU?", "acceptedAnswer": {"@type": "Answer", "text": "The package. Both are Microchip 8-bit AVR devices at 20MHz with 32KB flash and 2KB SRAM, but -AU is TQFP-32 and -PU is DIP-28. A DIP socket will not accept the TQFP part."}}, {"@type": "Question", "name": "Does the PBF suffix change how the part performs?", "acceptedAnswer": {"@type": "Answer", "text": "No. PBF indicates a lead-free finish rather than a change in the silicon. It matters for a lead-free assembly process and for a lead-free declaration, not for the electrical specification."}}, {"@type": "Question", "name": "Can I leave off the tape-and-reel suffix if I do not care how it is packed?", "acceptedAnswer": {"@type": "Answer", "text": "You can, but say so explicitly. If you write the suffix, the supplier will supply that packing. If you omit it and state that any packing is acceptable, the supplier can offer the most economical usable format. What you should avoid is omitting it silently and leaving the supplier to guess."}}, {"@type": "Question", "name": "Why does the same base number appear under two manufacturers?", "acceptedAnswer": {"@type": "Answer", "text": "Because several manufacturers make equivalent functions under the same base number, each with its own suffix scheme. LM358DR is Texas Instruments and LM358DT is STMicroelectronics, both SOIC-8. The D suffix does not carry the same meaning in both catalogs, so always state the manufacturer in full."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.zrxic-chip.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://www.zrxic-chip.com/guide/"}, {"@type": "ListItem", "position": 3, "name": "How to Read an IC Part Number: Suffixes, Packages and Why the Last Characters Decide Your Order", "item": "https://www.zrxic-chip.com/guide/part-number-suffix-decoding/"}]}</script>
+<body>
+<header class="site"><div class="in">
+<a class="brand" href="/">ZRXIC</a>
+<nav>
+<a href="/">Home</a>
+<a href="/#catalog">Component catalog</a>
+<a href="https://www.zrxic-chip.com/guide/">Guides</a>
+<a class="btn" href="mailto:zhouguitao@zrxic-chip.com?subject=RFQ">Request a quote</a>
+</nav>
+<div class="langs"><a class="on" href="https://www.zrxic-chip.com/guide/part-number-suffix-decoding/">EN</a><a class="" href="https://www.zrxic-chip.com/ru/guide/part-number-suffix-decoding/">RU</a><a class="" href="https://www.zrxic-chip.com/zh/guide/part-number-suffix-decoding/">中文</a></div>
+</div></header>
+<main>
+<nav class="crumb"><a href="/">Home</a> &rsaquo; <a href="https://www.zrxic-chip.com/guide/">Guides</a> &rsaquo; <span>How to Read an IC Part Number: Suffixes, Packages and Why the Last Characters Decide Your Order</span></nav>
+<article>
+<h1>How to Read an IC Part Number: Suffixes, Packages and Why the Last Characters Decide Your Order</h1>
+<p class="meta">Updated 2026-12-24 &middot; 9 min read</p>
+<p class="lead">Two part numbers that differ only in the last two characters can be the same die in a different package, or a genuinely different part. Order the wrong one and the board will not assemble, or the part will not survive its operating temperature. This guide explains what the suffix actually encodes, with real catalog examples, and how to write a BOM line that a supplier cannot misread.</p>
+<img class="hero" src="/sites/zrxic/scenes/esd-selection.jpg" alt="How to Read an IC Part Number: Suffixes, Packages and Why the Last Characters Decide Your Order" loading="lazy">
+<h2>Why the suffix carries more weight than its length suggests</h2>
+<p>A part number is not a name. It is a compact encoding of several independent choices: what the device is, which package it comes in, what temperature range it is qualified for, how it is packed, and sometimes which revision of the die you are getting.</p>
+<p>The base number identifies the function. The suffix identifies everything else. That is why the base number is the part everyone quotes and the suffix is the part that decides whether the delivery is usable.</p>
+<p>The costly failures are almost never dramatic. They are a reel of SOIC parts arriving where the line is tooled for DIP, or a part qualified for commercial temperature going into an enclosure that sits outdoors in winter.</p>
+<h2>Package suffix: the same die, a different physical part</h2>
+<p>This is the most common suffix trap, because the electrical function is identical and only the footprint differs.</p>
+<p>Our catalog carries both 24LC256-I/P and 24LC256-I/SN. Same manufacturer, same 256Kbit I2C EEPROM, same 2.5-5.5V supply range. The first is DIP-8, the second is SOIC-8. They are not interchangeable on a board, and they are not interchangeable in a feeder.</p>
+<p>The same pattern appears with the ATmega328P: ATMEGA328P-AU is TQFP-32, ATmega328P-PU is DIP-28. Same 8-bit AVR core at 20MHz, same 32KB flash, same 2KB SRAM. A prototype built on a DIP socket will not accept the TQFP part at all.</p>
+<table><thead><tr><th>Part number</th><th>Manufacturer</th><th>Package</th><th>Same function?</th></tr></thead><tbody><tr><td>24LC256-I/P</td><td>Microchip</td><td>DIP-8</td><td>Yes - 256Kbit I2C EEPROM</td></tr><tr><td>24LC256-I/SN</td><td>Microchip</td><td>SOIC-8</td><td>Yes - 256Kbit I2C EEPROM</td></tr><tr><td>ATMEGA328P-AU</td><td>Microchip</td><td>TQFP-32</td><td>Yes - 8-bit AVR, 32KB flash</td></tr><tr><td>ATmega328P-PU</td><td>Microchip</td><td>DIP-28</td><td>Yes - 8-bit AVR, 32KB flash</td></tr></tbody></table>
+<h2>Voltage and function suffix: a different part under a similar name</h2>
+<p>Not every suffix is cosmetic. Sometimes it selects a genuinely different electrical configuration, and reading it as a packaging detail is a design error rather than a purchasing error.</p>
+<p>LM2596S-5.0 is a fixed 5V step-down regulator. LM2596S-ADJ is the adjustable version in the same family. Same 3A rating, same 150kHz switching frequency, same TO-263 footprint - but one needs two external resistors to set its output and the other does not.</p>
+<p>The same holds for the AMS1117 family in our catalog: AMS1117-3.3 is a fixed 3.3V LDO in SOT-223, AMS1117-5.0 is a fixed 5.0V LDO in SOT-89-3. Here both the voltage and the package change at once, so a substitution mistake is visible on inspection rather than at first power-on.</p>
+<ul><li>Read the suffix against the datasheet, not against a previous order of a similar part.</li><li>When a part has both fixed and adjustable variants, the suffix is the only thing that tells them apart.</li><li>Check whether the suffix also changes the package - in some families it changes both at once.</li></ul>
+<h2>Packing suffix: same part, different delivery</h2>
+<p>Some suffixes say nothing about the silicon and everything about how the parts arrive. These are the ones most often dropped from a BOM, because the part still works when it arrives.</p>
+<p>AD7124-8BCPZ and AD7124-8BCPZ-RL7 are the same LFCSP-32 ADC. The -RL7 suffix indicates tape-and-reel packing rather than a tray or tube. If your line is fed from a reel, the tray version costs you a repacking operation, and repacking is exactly the step that breaks traceability and exposes moisture-sensitive parts.</p>
+<p>1N4148 and 1N4148-TAP are the same DO-35 switching diode, where -TAP indicates the ammo-pack tape format. Nothing about the part changes; only the handling does.</p>
+<p class="note">A packing suffix is still a real ordering requirement. Dropping it does not usually stop the part from working, which is why it survives in a BOM long after it should have been corrected.</p>
+<h2>Lead-free and environmental suffixes</h2>
+<p>Suffixes such as PBF appear on parts that were originally offered in a leaded finish. IRF3205 and IRF3205PBF are both in our catalog in TO-220; the PBF version is the lead-free finish.</p>
+<p>This matters for two separate reasons. If your process is lead-free, a leaded part contaminates the assembly. If your customer requires a lead-free declaration, the suffix is what proves which finish you actually bought.</p>
+<p>Treat the lead-free suffix the way you treat the date code: it is evidence, and it should be visible in the documentation that comes with the goods.</p>
+<h2>The manufacturer name is part of the part number too</h2>
+<p>One trap that catches even experienced buyers: the same base number can exist in two manufacturers' catalogs with different suffix schemes.</p>
+<p>LM358DR in our catalog is Texas Instruments in SOIC-8. LM358DT is STMicroelectronics, also SOIC-8. The D suffix does not mean the same thing in both catalogs, and the parts are not guaranteed identical even though the function matches.</p>
+<p>The same applies to LM324DR (Texas Instruments) and LM324DT (STMicroelectronics). A BOM line that says only LM324 is ambiguous, and a supplier who quotes the cheapest available interpretation is not being careless - they are answering the question that was asked.</p>
+<ul><li>Always write the full manufacturer name alongside the part number, not just the brand abbreviation your ERP happens to store.</li><li>Do not assume a suffix means the same thing across manufacturers.</li><li>If a line is genuinely manufacturer-agnostic, say so explicitly and state which manufacturers are acceptable.</li></ul>
+<h2>How to write a BOM line that cannot be misread</h2>
+<p>Most suffix errors are created at the moment the BOM is written, not at the moment the order is placed. The fix is cheap and mechanical.</p>
+<p>Send the full part number exactly as the manufacturer writes it, with the full manufacturer name, and the package as a separate column. If you have a drawing or an approved-vendor entry, include its reference.</p>
+<p>Where a suffix is genuinely irrelevant to you - a packing suffix on a part you will hand-place, for example - say so. That lets the supplier offer the cheapest usable packing instead of guessing which one you need.</p>
+<p>Where you will accept a different package or a different manufacturer, list what is acceptable. A supplier who knows the substitution rules can answer in one pass; a supplier who has to ask comes back a day later.</p>
+<ol><li>Full part number, character for character, including every suffix.</li><li>Manufacturer name in full.</li><li>Package as a separate field, so a mismatch is visible before quoting.</li><li>Quantity and target price if you have one.</li><li>Explicit substitution rules, or an explicit statement that no substitution is allowed.</li></ol>
+<h2>What to check when the parts arrive</h2>
+<p>A suffix error is far cheaper to catch at goods-in than on the line. The check takes seconds and needs no equipment.</p>
+<p>Compare the marking on the reel or tube against the ordered part number, character by character, including the suffix. Check the package against the package field in your BOM. Check the manufacturer name on the label, not just the logo.</p>
+<p>If the label shows a different suffix than the one you ordered, ask before you put the parts into stock. Once a reel is opened and mixed into a bin, the question becomes expensive to answer.</p>
+<section class="faq">
+<h2>Frequently asked questions</h2>
+<details><summary>What does the suffix at the end of an IC part number mean?</summary><p>It encodes choices that are separate from the device function: package, temperature grade, packing format, lead-free finish and sometimes die revision. The base number tells you what the part does; the suffix tells you what you physically receive. Both are required to order correctly.</p></details>
+<details><summary>Are 24LC256-I/P and 24LC256-I/SN the same part?</summary><p>Same function, different package. Both are Microchip 256Kbit I2C EEPROMs rated 2.5-5.5V, but -I/P is DIP-8 and -I/SN is SOIC-8. They cannot be used on the same footprint and cannot run in the same feeder.</p></details>
+<details><summary>What is the difference between ATMEGA328P-AU and ATmega328P-PU?</summary><p>The package. Both are Microchip 8-bit AVR devices at 20MHz with 32KB flash and 2KB SRAM, but -AU is TQFP-32 and -PU is DIP-28. A DIP socket will not accept the TQFP part.</p></details>
+<details><summary>Does the PBF suffix change how the part performs?</summary><p>No. PBF indicates a lead-free finish rather than a change in the silicon. It matters for a lead-free assembly process and for a lead-free declaration, not for the electrical specification.</p></details>
+<details><summary>Can I leave off the tape-and-reel suffix if I do not care how it is packed?</summary><p>You can, but say so explicitly. If you write the suffix, the supplier will supply that packing. If you omit it and state that any packing is acceptable, the supplier can offer the most economical usable format. What you should avoid is omitting it silently and leaving the supplier to guess.</p></details>
+<details><summary>Why does the same base number appear under two manufacturers?</summary><p>Because several manufacturers make equivalent functions under the same base number, each with its own suffix scheme. LM358DR is Texas Instruments and LM358DT is STMicroelectronics, both SOIC-8. The D suffix does not carry the same meaning in both catalogs, so always state the manufacturer in full.</p></details>
+</section>
+<section class="related">
+<h2>Related parts</h2>
+<ul><li><a href="/product/24lc256-i-p/">24LC256-I/P - EEPROM</a></li><li><a href="/product/24lc256-i-sn/">24LC256-I/SN - EEPROM</a></li><li><a href="/product/atmega328p-au/">ATMEGA328P-AU - MCU</a></li><li><a href="/product/atmega328p-pu/">ATmega328P-PU - MCU</a></li><li><a href="/product/lm2596s-5-0/">LM2596S-5.0 - Regulator</a></li><li><a href="/product/irf3205pbf/">IRF3205PBF - MOSFET</a></li></ul>
+<h2>Browse by category</h2>
+<ul><li><a href="/category/mcu/">MCU</a></li><li><a href="/category/memory/">Memory</a></li><li><a href="/category/regulator/">Regulator</a></li><li><a href="/category/mosfet/">MOSFET</a></li><li><a href="/category/adc/">ADC</a></li><li><a href="/category/diode/">Diode</a></li></ul>
+</section>
+<section class="related"><h2>More sourcing guides</h2><ul class="mguides"><li><a href="/guide/bom-rfq-lead-time/">BOM RFQ and Lead Time: How to Get an Accurate Quote in 24 Hours</a><p>What a complete BOM line looks like, how to mark acceptable alternatives, the difference between stock and lead time, what a quotation must contain, Incoterms and payment terms for component sourcing.</p></li><li><a href="/guide/moq-mpq-spq-explained/">MOQ, MPQ and SPQ Explained: Why Your Order Quantity Changes the Price</a><p>What does SPQ mean in manufacturing? MOQ, MPQ and SPQ explained with a worked example: why a 100-piece order costs more per piece, how reel quantity sets your price break, and how to write a BOM request that comes back quoted fast.</p></li><li><a href="/guide/original-components-verification/">How to Verify Original Electronic Components: A Practical Anti-Counterfeit Guide</a><p>Learn how to check that ICs, MCUs and passives are genuine: packaging and labels, date codes, marking, X-ray and decapsulation tests, third-party labs and supplier due diligence.</p></li></ul></section><section class="cta">
+<h2>Need a quotation?</h2>
+<p>Send us your BOM or part list. We reply with price and lead time within 24 hours, with delivery to Russia, Kazakhstan and the CIS in 7-14 days.</p>
+<a class="btn" href="mailto:zhouguitao@zrxic-chip.com?subject=RFQ%20-%20part-number-suffix-decoding">Send BOM by email</a>
+</section>
+<p style="margin-top:22px;font-size:14px"><a href="https://www.zrxic-chip.com/guide/">&larr; All guides</a></p>
+</article>
+</main>
+<footer>ZRXIC - Independent distributor of original electronic components. Shenzhen &amp; Hong Kong sourcing.<br><a href="/">Home</a> &middot; <a href="/#catalog">Component catalog</a> &middot; <a href="mailto:zhouguitao@zrxic-chip.com">zhouguitao@zrxic-chip.com</a></footer>
+</body>
+</html>
