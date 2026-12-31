@@ -32,7 +32,7 @@ gtag('config', 'G-N1M9GTLXH0');
 <meta name="twitter:description" content="What do the letters at the end of an IC part number mean? Learn how package, temperature, tape-and-reel and RoHS suffixes work, with real examples like 24LC256-I/P vs 24LC256-I/SN and ATMEGA328P-AU vs ATmega328P-PU, and how to write a BOM line that cannot be misread.">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
-</head>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "How to Read an IC Part Number: Suffixes Explained #Shorts", "description": "Two part numbers that differ only at the end can be the same chip in a different package. This guide explains what the suffix actually encodes: package, temperature grade, packing format and lead-free finish.", "thumbnailUrl": "https://www.zrxic-chip.com/sites/zrxic/scenes/guide-main.jpg", "uploadDate": "2026-12-31", "duration": "PT2M13S", "embedUrl": "https://www.youtube.com/embed/2KEcb1D-lBw", "contentUrl": "https://www.youtube.com/shorts/2KEcb1D-lBw", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "ZRXIC", "url": "https://www.zrxic-chip.com/"}}</script></head>
 <style>
 :root{--blue:#0b4da2;--blue2:#1e7be0;--ink:#0f1c2e;--muted:#5c6b7f;--line:#e3ebf6;--bg:#f6f9fe}
 *{box-sizing:border-box}
@@ -150,7 +150,7 @@ footer{max-width:820px;margin:0 auto;padding:0 20px 40px;font-size:13px;color:va
 <p>A suffix error is far cheaper to catch at goods-in than on the line. The check takes seconds and needs no equipment.</p>
 <p>Compare the marking on the reel or tube against the ordered part number, character by character, including the suffix. Check the package against the package field in your BOM. Check the manufacturer name on the label, not just the logo.</p>
 <p>If the label shows a different suffix than the one you ordered, ask before you put the parts into stock. Once a reel is opened and mixed into a bin, the question becomes expensive to answer.</p>
-<section class="faq">
+<section class="video"><h2>Watch the short version</h2><div class="wrap"><iframe src="https://www.youtube.com/embed/2KEcb1D-lBw" title="How to Read an IC Part Number: Suffixes Explained #Shorts" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><p class="cap">How to Read an IC Part Number: Suffixes Explained #Shorts</p></section><section class="faq">
 <h2>Frequently asked questions</h2>
 <details><summary>What does the suffix at the end of an IC part number mean?</summary><p>It encodes choices that are separate from the device function: package, temperature grade, packing format, lead-free finish and sometimes die revision. The base number tells you what the part does; the suffix tells you what you physically receive. Both are required to order correctly.</p></details>
 <details><summary>Are 24LC256-I/P and 24LC256-I/SN the same part?</summary><p>Same function, different package. Both are Microchip 256Kbit I2C EEPROMs rated 2.5-5.5V, but -I/P is DIP-8 and -I/SN is SOIC-8. They cannot be used on the same footprint and cannot run in the same feeder.</p></details>
